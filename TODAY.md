@@ -1,199 +1,193 @@
-# GEOPOLITICS DAILY - 2026-11-28
+# GEOPOLITICS DAILY - 2026-11-29
 
-**Research cutoff:** 2026-11-28 02:00:00 America/New_York (07:00:00 UTC)
-**Research window:** approximately 2026-11-26 20:00:00 to 2026-11-28 02:00:00 America/New_York
+**Research cutoff:** 2026-11-29 02:00:00 America/New_York
+**Research window:** approximately 2026-11-27 20:00:00 to 2026-11-29 02:00:00 America/New_York
 
 ## BLUF
 
-- **Washington disabled another merchant ship leaving Iran.** The United States admits it deliberately struck the *Pacific Archer*'s stern; its claims that the ship ignored warnings and ran the blockade remain unverified in public.
-- **A reported Air Force cloud breach carries high consequence but low visibility.** Multiple unnamed sources say hackers reached Cloud One and disrupted administration. No one has established who did it, what they accessed or whether mission systems were affected.
-- **Europe has a Ukraine-financing coalition, not a deal.** Twenty-four EU members backed the proposal, but leaders adopted neither it nor the 2028-2034 budget and will try again in December.
-- **The Türkiye-Pakistan-Saudi defence pact is moving from paper to machinery.** Türkiye completed domestic approval while the three states worked on the alliance secretariat, military coordination and support for Saudi security. No deployment was announced.
-- **Two democracies converted uncertainty into leverage.** New Zealand's official count left the right bloc one seat short, while Australia turned an intelligence judgment about alleged Iranian proxy attacks into named sanctions without releasing the underlying evidence.
+- **Taiwan produced two different signals.** The preliminary local map tightened to KMT 11, DPP 10 and one independent, while voters approved a proposal calling for the nuclear-free energy policy to end. That creates political authority, not an operating reactor.
+- **Israel's government talks changed shape, not outcome.** Benjamin Netanyahu offered Gadi Eisenkot the first turn as prime minister in a unity rotation. Eisenkot opened a 24-hour test; no coalition deal or common programme existed at cutoff.
+- **Argentina failed to freeze Falklands oil work through ITLOS.** The tribunal rejected provisional measures on jurisdictional grounds and expressly did not decide sovereignty. The Sea Lion project remains on its existing path toward 2027 drilling.
+- **Two conflicts produced high-stakes, low-independence evidence.** Saudi and Houthi officials described renewed strikes and a missile aimed at Riyadh; opposition-linked sources reported mass-casualty attacks in Myanmar. The events are serious, but target, damage and toll claims remain unevenly verified.
 
 ## MAJOR DEVELOPMENTS
 
-### 1. The U.S. disabled another merchant ship leaving Iran
+### 1. Taiwan voters tighten the local map and reopen nuclear policy
 
-**What happened:** [U.S. Central Command says](https://www.dvidshub.net/news/printable/580348) an American aircraft fired precision munitions into the stern of the Palau-flagged *Pacific Archer* on November 26, disabling its propulsion in the Gulf of Oman without injuring the civilian crew. CENTCOM says the ship had left Bandar Abbas, ignored multiple warnings and tried to run the U.S. blockade. [AP found](https://apnews.com/article/iran-naval-blockade-us-military-disabled-ship-800620518a351282f098faa9381b3375) public tracking sites listing Singapore as its destination, but that self-reported field neither proves nor disproves the ship's orders.
-
-**Why it matters:**
-
-- Precision disablement is becoming a repeat enforcement method, not a one-off warning. CENTCOM says six ships have been disabled since enforcement resumed; AP counts at least 15 disclosed cases since spring.
-- Avoiding crew casualties may make force easier to repeat while shifting costs to owners, flag states, insurers and commercial crews.
-- Washington still has not put enough evidence in public to test each warning sequence, the vessel's intent or the legal theory behind striking civilian merchant propulsion.
-
-**Context:** CENTCOM says 158 ships have complied with the resumed operation. That denominator covers a different period from AP's 15-ship count, so it cannot support a clean strike or compliance rate.
-
-**Watch next:**
-
-- A crew, owner or flag-state account of the voyage and warnings.
-- Iranian retaliation, a maritime protest or a diplomatic bargain over enforcement.
-- A public U.S. explanation of the rules of engagement and international-law basis.
-
-**Confidence:** High on the strike and disablement; medium on CENTCOM's sequence; low on the ship's intent and legal status.
-
-### 2. Hackers reportedly reached the Air Force's Cloud One control layer
-
-**What happened:** [Reuters reports](https://new.streetinsider.com/Reuters/Hackers%2Bbreach%2BUS%2BAir%2BForce%2Bflagship%2BCloud%2BOne%2Bcomputing%2Bplatform/27405284.html), citing five unnamed people, that hackers breached the U.S. Air Force's Cloud One platform. The discovery reportedly paused migrations, blocked some updates and caused administrator privileges to be revoked; one source said the vulnerability reached a control plane. [Federal News Network](https://federalnewsnetwork.com/air-force/2026/11/hackers-breach-air-forces-cloud-one-computing-environment/) says a separate source confirmed a breach and some disruption, though it credits Reuters with first reporting the story.
+**What happened:** Preliminary [Central Election Commission-linked results](https://focustaiwan.tw/politics/202611290002) put Kuomintang candidates first in 11 of Taiwan's 22 mayoral and county races, Democratic Progressive Party candidates first in 10 and an independent first in one. The DPP gained several jurisdictions, including Taichung, while the KMT held Taipei, New Taipei and Taoyuan. In the separate national vote, yes votes crossed the legal threshold on [Referendum No. 22](https://info.cec.gov.tw/vote2026/static/file/ebook/index.html), a proposal calling for nuclear power to support the economy and the nuclear-free energy policy to be abolished.
 
 **Why it matters:**
 
-- Cloud One hosts personnel, logistics and maintenance workloads, including applications tied to command-and-control feeds and global munitions tracking. That makes the platform sensitive; it does **not** prove those applications were penetrated.
-- Shared cloud administration concentrates risk. A control-plane weakness can affect identity and change management across workloads even when application data stay segmented.
-- The incident is already imposing defensive friction if migrations and administrator access remain restricted.
+- The KMT still holds the largest local bloc, but its geographic advantage narrowed before the 2028 presidential and legislative elections.
+- The referendum changes the political burden of proof on energy. Opponents of nuclear generation can no longer point only to the prior policy; supporters must now identify reactors, safety gates, licences, budgets and timelines.
+- Taiwan's energy choices affect industrial resilience, but a successful referendum does not restart a plant or create capacity by itself.
 
-**Context:** The Air Force declined to discuss operational details and said it takes prudent protective measures. Reuters could not establish the actor, scope or whether any data were stolen. The two reports are partial corroboration, not two fully independent forensic investigations.
+**Context:** The [official CEC portal](https://vote.cec.gov.tw/home/en/) remains the result authority. At cutoff, the local count was preliminary: Yunlin's margin was 173 votes, and candidates in Yunlin and Hualien had announced recount requests. [AP](https://apnews.com/article/e4ca5bd52b6f53aed44626aa22ae4767) independently reported the referendum outcome, but the vote's exact implementation still requires legal and administrative action.
 
 **Watch next:**
 
-- A named Air Force, Cyber Command or CISA confirmation.
-- An affected-application list, congressional notice or contractor disclosure.
-- Evidence of exfiltration, persistence or mission effect.
+- CEC certification and any recounts in Yunlin or Hualien.
+- A cabinet or legislative plan naming reactor sites, safety review, fuel, cost and schedule.
+- Attempts to sell local results as a national mandate on China policy; the ballot did not establish one.
 
-**Confidence:** Medium-high that an intrusion occurred; low on actor, reach, data theft and operational impact.
+**Confidence:** High on the preliminary count and referendum result; medium on political effects; low on reactor timing.
 
-### 3. EU leaders backed more Ukraine financing but did not adopt it
+### 2. Netanyahu makes a real concession in Israel's coalition fight
 
-**What happened:** At the special European Council, [24 member states supported](https://www.consilium.europa.eu/en/meetings/european-council/2026/11/26-27/) the proposal to address Ukraine's 2027 financing needs. Bulgaria said it would join only the non-military component focused on regions with its national minority. Leaders will return to the issue in December. They also failed to agree on the EU's 2028-2034 budget.
+**What happened:** Netanyahu said he would let Eisenkot serve first as prime minister in a unity rotation and begin the term as alternate prime minister. Eisenkot responded by giving Likud 24 hours to show the offer was serious and invited accelerated talks. [The Times of Israel](https://www.timesofisrael.com/in-major-concession-netanyahu-offers-eisenkot-first-turn-as-pm-in-unity-government/) reports the public terms, seat arithmetic and divided reactions inside Eisenkot's prospective bloc; [The Washington Post](https://www.washingtonpost.com/world/2026/11/28/benjamin-netanyahu-offers-let-gadi-eisenkot-lead-first-unity-government/) separately reported the offer before cutoff.
 
 **Why it matters:**
 
-- Political backing does not give Kyiv a funded instrument, legal authority or disbursement schedule.
-- Delay reduces budget and procurement predictability even if Europe eventually supplies the money.
-- Packaging Ukraine support with the long-term budget can expose it to unrelated national bargaining.
+- Netanyahu abandoned his previous insistence on leading first. That changes the bargaining options of Bennett, the Haredi parties and Eisenkot's already-signed partners.
+- Eisenkot can test a broad coalition while preserving his route to a government without Likud, but every path still requires partners with conflicting demands.
+- Rotation sequence is not policy. No common position on Gaza, Iran, military conscription or institutional investigations had been agreed.
 
-**Context:** [AP reports](https://apnews.com/article/europe-budget-ukraine-2028-summit-costa-fd025046850b824b2e62def18408c6b6) that leaders plan another attempt in roughly three weeks. The official result does not give a final amount or mechanism. It should not be blended with previously adopted EU lending to Ukraine.
+**Context:** President Isaac Herzog gave Eisenkot the 28-day government-formation mandate on November 8 after 67 of 120 lawmakers recommended him. Eisenkot has agreements with Yisrael Beytenu and the Democrats but no verified 61-seat coalition. Netanyahu's supporters call the offer unity; several opponents call it sabotage. Neither motive is established by the observable facts.
 
 **Watch next:**
 
-- Whether the Commission presents a legal instrument that can clear the required decision rule.
-- Whether leaders separate Ukraine financing from the seven-year budget.
-- The conditions Bulgaria and other governments demand before December's decision.
+- Written policy terms, not another statement about who serves first.
+- Whether Eisenkot's signed partners approve talks or threaten to leave.
+- A confidence vote, the actual test of government formation.
 
-**Confidence:** High on the summit result; medium on the cost of delay; low on the final design and timing.
+**Confidence:** High on the concession and immediate bargaining effect; low on the coalition outcome.
 
-### 4. Türkiye finishes ratifying the Makkah pact as the alliance builds machinery
+### 3. Argentina fails to win an ITLOS freeze on Sea Lion oil work
 
-**What happened:** Türkiye's [Official Gazette](https://www.resmigazete.gov.tr/eskiler/2026/11/20261127.htm) published President Recep Tayyip Erdogan's approval of the Makkah Joint Defence Agreement with Pakistan and Saudi Arabia on November 27, completing Türkiye's domestic ratification. The same day, the three countries' Strategic Political and Defence Committee said it reviewed the Saudi-based secretariat, military consultations, defence-industry cooperation, training and capacity-building. The [joint statement](https://www.mfa.gov.tr/second-meeting-of-the-strategic-political-and-defence-committee-s-pdc-of-the-makkah-alliance-for-defence-islamabad--27-november-2026.en.mfa) also pledged faster efforts to help Saudi Arabia safeguard its security against Houthi attacks.
+**What happened:** The International Tribunal for the Law of the Sea rejected Argentina's request for provisional measures by 18 votes to 3. The [tribunal's order](https://www.itlos.org/fileadmin/itlos/documents/cases/37/Order_281126/C37_Order_28.11.2026_orig.pdf) says the UNCLOS provisions Argentina invoked did not appear to give an Annex VII tribunal jurisdiction over claims that would require deciding sovereignty over the Falkland Islands/Malvinas. The [official summary](https://www.itlos.org/fileadmin/itlos/documents/press_releases_english/PR_406_en.pdf) records the United Kingdom's assurances that drilling will not begin before March 21, 2027, extraction before March 2028 and no new licences will be issued while licensing is suspended.
 
 **Why it matters:**
 
-- The pact is acquiring institutions and work programs, not merely an attack-on-one slogan.
-- Türkiye brings a large defence industry and NATO experience; Pakistan brings military depth and a long Saudi security relationship; Saudi Arabia supplies the central security demand and financing capacity.
-- The alliance could reshape regional burden-sharing if these assets move under sustained coordination.
+- Argentina did not obtain the emergency legal brake it sought. Sea Lion can continue on its existing commercial and regulatory path.
+- The decision is not legal approval of the project and not a British sovereignty victory. ITLOS stopped at jurisdiction and did not decide the underlying territorial dispute.
+- With this route unavailable at the provisional stage, pressure is more likely to shift toward contractors, finance, sanctions and diplomacy.
 
-**Context:** [Pakistan's foreign ministry says](https://www.mofa.gov.pk/press-releases/message-to-the-nation-on-the-signing-of-the-makkah-joint-defence-agreement) an armed attack on one party is regarded as an attack on all under the U.N. Charter's self-defence framework. That does not establish automatic or identical military action. The committee announced no troop deployment or strike order.
+**Context:** [AP](https://apnews.com/article/0ebac77a05fb8933c371b7c898e80155) describes Sea Lion as a $2.1 billion project led by Navitas Petroleum and Rockhopper Exploration. First oil remains a company plan, not a completed outcome. The dates recorded by ITLOS create visible benchmarks but do not remove political or execution risk.
 
 **Watch next:**
 
-- Completion of entry-into-force notifications and staffing of the secretariat.
-- Exercises, rapid-deployment planning or a formal Saudi request for assistance.
-- Any Turkish parliamentary authorization or Pakistani force movement.
+- The Annex VII tribunal's formation and any reformulated Argentine claims.
+- Contractor, rig and financing milestones before March 21.
+- New Argentine commercial or diplomatic measures aimed at the project.
 
-**Confidence:** High on ratification and institutional work; medium on future capacity; low on near-term combat deployments.
+**Confidence:** High on the holding and procedural effect; medium on commercial and diplomatic consequences.
 
-### 5. New Zealand's official count produces a hung Parliament
+### 4. Saudi-Houthi escalation widens while both sides control the evidence
 
-**What happened:** New Zealand's [Electoral Commission declared](https://elections.nz/media-and-news/2026/2026-general-election-official-results) a 130-seat Parliament with a ten-seat overhang. National won 40 seats, ACT 13 and New Zealand First 12: 65 combined, one short of the 66 needed for a majority. The Opportunity Party won seven seats and is pivotal in the current arithmetic. [AP reports](https://apnews.com/article/new-zealand-election-results-a19a838d8256a0762703ff0572aca3e6) that it is central to the only presently viable government-formation path.
+**What happened:** The Saudi-led coalition said it conducted an air operation in Sanaa, Hodeidah and Saada. Houthi-run authorities reported at least 15 wounded in Sanaa and a power-plant fire in Mokha, while blaming Saudi Arabia. Saudi military spokesman Maj. Gen. Turki al-Malki said air defenses destroyed a Houthi missile aimed at Riyadh. The [AP regional report](https://www.washingtonpost.com/national/2026/11/28/mideast-israel-gaza-ukraine-libya-israel-houthis-november-28-2026/766ce9e4-eb06-11f1-8db0-6f1e3c389e7c_story.html) carries each account; no neutral impact or trajectory evidence was available before cutoff.
 
 **Why it matters:**
 
-- Coalition terms, not the election-night headline, will decide the government.
-- A small party now has outsized bargaining leverage, but that leverage could produce a limited confidence deal rather than a full coalition.
-- New Zealand's role in Five Eyes and Pacific security makes the foreign-policy clauses worth watching, even though no strategic shift is established.
+- The target geography now reaches from Yemeni population and port centers to Saudi energy infrastructure and the capital.
+- Even successful interception consumes readiness and imposes costs on civilians, aviation, insurers and allied defense planning.
+- The weak independent record raises the risk of building policy around combatant messaging rather than observed effects.
 
-**Context:** Labour and the Greens have 53 seats; adding Te Pāti Māori yields 58. Another election is a possible failure mode, not an announced or expected outcome.
+**Context:** This edition can establish that the coalition acknowledged operations and that Saudi and Houthi officials made specific claims. It cannot establish the missile's type, intended aim point, launch site or the reported damage in Yemen. A later Saudi state-media description used different missile terminology but appeared after the fixed cutoff and is not imported here.
 
 **Watch next:**
 
-- Judicial recount applications by December 2 and return of the writ on December 3 if none intervene.
-- Opportunity's terms on confidence, supply and ministerial posts.
-- Any coalition language on China, defence spending, Five Eyes or Pacific partnerships.
+- Geolocated imagery or debris analysis from Sanaa, Mokha and Saudi Arabia.
+- A Houthi statement that matches or contradicts the Riyadh-target account.
+- A formal Saudi request for allied air-defense help or visible partner deployments.
 
-**Confidence:** High on the result and arithmetic; medium on Opportunity's leverage; low on the final coalition and policy effects.
+**Confidence:** High that the coalition acknowledged operations; medium-to-low on specific effects and missile details.
 
-### 6. Australia names two alleged organizers of Iran-linked arson attacks
+### 5. Myanmar's military is accused of separate mass-casualty attacks
 
-**What happened:** Australia imposed counterterrorism-financing sanctions on Zohair Hassib and Kazem Hamad and added them to its [consolidated sanctions list](https://www.dfat.gov.au/international-relations/security/sanctions/consolidated-list). The [foreign minister says](https://www.foreignminister.gov.au/minister/penny-wong/media-release/further-action-against-irans-irgc-attacks-australia) Canberra assesses that the two men used proxies to organize the 2024 arson attacks on Lewis Continental Kitchen in Sydney and the Adass Israel Synagogue in Melbourne for Iran's Islamic Revolutionary Guard Corps.
+**What happened:** Opposition-linked sources told [Reuters](https://www.investing.com/news/world-news/myanmar-military-airstrike-on-village-school-kills-at-least-30-people-opposition-says-5054316) that at least 30 people, including more than 20 civilians and nine resistance fighters, were killed on November 26 in a combined attack on a school-monastery compound in Sinbaungwe Township that included aircraft, artillery and explosive drones. On November 28, witnesses and a local aid group told [AFP](https://www.theguardian.com/world/2026/nov/28/myanmar-military-airstrikes-on-wedding-and-market-kill-dozens) that around 20 or 21 people were killed at a wedding venue in Moe Bye. [AP](https://apnews.com/article/e4d4d09af55efd4dda796f193ec01cea) reported both episodes inside the cutoff with similar source limitations.
 
 **Why it matters:**
 
-- Canberra has converted a general intelligence attribution into named legal action with criminal restrictions on asset dealings.
-- Naming individuals can expose and disrupt proxy networks, but only if Australia and partners can reach their assets, travel or facilitators.
-- The move raises the cost of Australia's accusation: allies, courts and the public will now look for evidence and follow-through.
+- The incidents show the military's continuing ability to impose high costs from the air in opposition-held or contested areas.
+- Opposition groups can build local control and institutions while remaining exposed to a capability they cannot match.
+- The sites and reported child casualties increase legal and diplomatic pressure, but no immediate mechanism was verified that would constrain further sorties.
 
-**Context:** The release supplies no underlying intelligence, charge or court finding. The sanctions are fact; the claimed operational chain remains the Australian government's assessment.
+**Context:** The incidents have separate dates, locations, weapon claims and casualty denominators. They should not be added into one authoritative national total. Reuters, AFP and AP provide professional reporting, but their evidence chains still depend heavily on opposition authorities, local witnesses and aid workers; a reconciled casualty list and military account were unavailable.
 
 **Watch next:**
 
-- Criminal charges, extradition requests, asset freezes or allied designations.
-- Any public evidence linking the men to the attacks and the IRGC.
-- Iran's diplomatic or reciprocal response.
+- Geolocated imagery, named casualty lists and any Myanmar military account of its targets.
+- Whether governments add sanctions, arms restrictions or support for civilian protection.
+- Later reports that preserve, rather than merge, the separate incident records.
 
-**Confidence:** High on the sanctions; low-to-medium on the publicly testable attribution; unknown on material effect.
+**Confidence:** Medium that mass-casualty attacks occurred; low-to-medium on exact tolls, target status and weapon-to-casualty attribution.
 
 ## RAPID FIRE
 
-- **Latvia scrambled a NATO response to an unidentified drone.** Latvia says a drone briefly entered its airspace near Ludza around 02:30 local time on November 27, prompting Baltic Air Policing and a Latvian interceptor drone; origin and intent remain unknown. [Latvian Ministry of Defence](https://www.mod.gov.lv/lv/zinas/nacionalie-brunotie-speki-informe-par-gaisa-telpas-apdraudejumu-ludzas-un-balvu-novados)
-- **China flew a large patrol around Taiwan before local voting.** Taiwan's defence ministry reported 30 PLA aircraft on November 27, 26 of them crossing the median line or its extension. The timing is suggestive, not proof of an election-interference mission. [Ministry-based report](https://taiwandefence.com/article/chinese-warplanes-and-warships-stage-a-joint-patrol-around-taiwan-on-the-eve-of-its-local-elections)
-- **Kyiv put a food-shipping truce back on the table.** Foreign Minister Andrii Sybiha says Ukraine submitted a Black Sea ceasefire proposal focused on navigation and farm exports; he says Russia wants Ukrainian oil strikes included, which Kyiv would discuss only in a broader reciprocal energy deal. No Russian acceptance was found. [Interfax-Ukraine](https://en.interfax.com.ua/news/general/1243781.html)
-- **Lebanon is seeking a bridge after UNIFIL's mandate.** Prime Minister Nawaf Salam says France is preparing a Security Council proposal to preserve mine-clearing, convoy escorts and monitoring during the force's drawdown, and that Washington might consider it. No French draft or U.S. commitment was public. [Associated Press](https://apnews.com/article/lebanon-nawaf-salam-unifil-israel-hezbollah-c758141bda52c64f6d2822048b1c400c)
-- **Mexico formally protested a DEA tip line.** President Claudia Sheinbaum says the anonymous channel seeking information on cartel figures, corrupt officials and supporters interferes in Mexico's internal affairs. The dispute tests the sovereignty boundary in otherwise deep U.S.-Mexico security cooperation. [Associated Press](https://apnews.com/article/mexico-dea-us-tip-line-sheinbaum-cartel-sinaloa-5c00a0448b600fae2e4ae4e2f08f0425)
+- **Russia claimed an extraordinary Ukrainian drone wave without giving the denominator.** Moscow said it downed 1,246 drones overnight; it did not report how many were launched, how decoys or electronic suppression were counted or what reached targets. Ukrainian and Russian authorities also reported civilian deaths and infrastructure strikes. No defensible interception rate can be calculated. [Associated Press](https://apnews.com/article/russia-ukraine-war-drones-kyiv-moscow-strike-attack-7b90073462b64e1936285ec6bcf62cd2)
+- **Israel and MSF agree on the strike, not the identity of the dead.** [MSF says](https://www.msf.org/msf-condemns-israeli-drone-strike-killed-two-staff-working-gaza-city) an Israeli drone killed two unarmed watchmen working at its marked Gaza City clinic. Israel said they were Hamas militants who worked as guards but supplied no evidence in the [report inspected](https://www.washingtonpost.com/national/2026/11/28/mideast-israel-gaza-ukraine-libya-israel-houthis-november-28-2026/766ce9e4-eb06-11f1-8db0-6f1e3c389e7c_story.html). Employment does not resolve affiliation.
+- **Armed men briefly seized a UAE-owned ship in the Gulf of Aden.** Six men boarded the Panama-flagged *Marsa Virgo* near Yemen and Somalia, then left and allowed it to continue. No group claimed responsibility, and there is no evidence tying the incident to the Houthis or a state. [Associated Press](https://apnews.com/article/somalia-piracy-uae-19eb404b1863bb84773a81a64eb307d1)
+- **Britain's welfare department confirmed an attempted intrusion.** The Department for Work and Pensions took services offline after an unauthorized-access attempt; payments continued, and DWP said it had found no evidence of compromised personal data by cutoff. Actor and scope remain unknown. [Associated Press](https://apnews.com/article/britain-cyberattack-welfare-pensions-department-dwp-7ea75dd0b1b54f2ec7242cb9b8fa6c1d)
+- **Costa Rica denied U.N. expert Francesca Albanese entry.** The government said an international alert and national-security concern applied, but the underlying alert was not public in the evidence inspected. The denial is established; the asserted terrorism-linked basis is not independently demonstrated. [Associated Press](https://apnews.com/article/3014d21d2d581af166a2fdbe201c978f)
 
 ## CONTESTED CLAIMS / NARRATIVES
 
-### CENTCOM says the *Pacific Archer* ran the Iran blockade after repeated warnings
+### Taiwan's referendum restarted nuclear power
 
-**Who is making it:** U.S. Central Command.
-**Evidence supporting it:** CENTCOM gives a specific origin, warning sequence and strike method, and places the event within a larger enforcement campaign.
-**Evidence against / missing:** No warning log, cargo record, voyage order, crew account or flag-state finding is public. A Singapore AIS destination is weak counterevidence because the field is self-reported and can change.
-**Assessment:** **Plausible, not independently verified.** The strike is confirmed; the vessel's intent is not.
+**Who is making it:** Political supporters who describe the result as an immediate restart mandate.
+**Evidence supporting it:** Voters approved a proposal calling for nuclear power use and abolition of the nuclear-free policy.
+**Evidence against / missing:** No reactor-specific safety approval, licence, fuel plan, budget or restart order was verified.
+**Assessment:** **Qualified / misleading.** The vote changes political authority; it does not create operating capacity.
 
-### Hackers reached a Cloud One control plane
+### ITLOS settled Falkland sovereignty for Britain
 
-**Who is making it:** An unnamed source cited by Reuters; other unnamed sources support a breach and disruption more generally.
-**Evidence supporting it:** Reported migration pauses, blocked updates and administrator-rights revocation fit a control-layer incident. Federal News Network obtained partial separate confirmation.
-**Evidence against / missing:** No public forensic report, named official, affected tenancy, entry point or data-loss finding. The Air Force will not confirm operational details.
-**Assessment:** **Supported at the platform-breach level; unclear at the control-plane and mission-impact level.**
+**Who is making it:** A possible political or headline reading of Argentina's 18-3 loss.
+**Evidence supporting it:** Argentina's provisional-measures request was rejected and the project was not frozen.
+**Evidence against / missing:** The tribunal said deciding the claims would require a sovereignty ruling outside the UNCLOS jurisdictional basis it was examining.
+**Assessment:** **False.** The order is about provisional jurisdiction, not sovereignty.
 
-### A Taiz explosion was either a Saudi airstrike or Houthi fire
+### A Houthi missile was aimed at Riyadh and coalition strikes caused the reported Yemen damage
 
-**Who is making it:** Houthi authorities blame a Saudi airstrike; Saudi-aligned local authorities deny air operations and blame Houthi shelling.
-**Evidence supporting it:** Both sides describe a lethal event in Turbah, and Houthi authorities report at least 11 deaths.
-**Evidence against / missing:** [AP could verify neither attribution](https://apnews.com/article/saudi-iran-yemen-israel-november-27-2026-dbb2c950f5cd991a52f3a065b6325535); no independent weapon, flight or impact analysis is public.
-**Assessment:** **Unclear.** Treat the deaths as reported and the perpetrator as unresolved.
+**Who is making it:** Saudi military officials on the missile; Houthi authorities and media on damage in Yemen.
+**Evidence supporting it:** Each side gave a specific public account, and the coalition acknowledged an air operation.
+**Evidence against / missing:** No independent trajectory, debris, target list or impact analysis was inspected before cutoff.
+**Assessment:** **Plausible but not independently verified.** Keep the two directions and claimants separate.
+
+### The two MSF guards were Hamas militants
+
+**Who is making it:** Israeli military.
+**Evidence supporting it:** Israel asserted membership and noted that the men worked as security guards.
+**Evidence against / missing:** Israel released no supporting evidence in the report inspected. MSF identifies them as unarmed employees on duty; that establishes employment, not organizational affiliation.
+**Assessment:** **Unsupported at cutoff; status unresolved.**
+
+### Netanyahu's rotation offer is either guaranteed unity or a pure stalling trick
+
+**Who is making it:** Netanyahu allies advance the unity reading; several rivals advance the sabotage reading.
+**Evidence supporting it:** The sequence concession is real and talks were accepted. The timing also followed Eisenkot's coalition progress.
+**Evidence against / missing:** No agreement or direct evidence of private motive exists. Self-preservation and genuine bargaining can coexist.
+**Assessment:** **Both categorical narratives exceed the evidence.** Judge the offer by written terms and a confidence vote.
 
 ## UPCOMING EVENTS
 
-- **2026-11-28:** Taiwan holds local elections and a nationwide nuclear-energy referendum. This edition contains no voting-day developments after the fixed cutoff. [Central Election Commission](https://info.cec.gov.tw/vote2026/question/)
-- **2026-11-29:** OPEC and non-OPEC Declaration of Cooperation states hold their 42nd ministerial meeting; watch 2027 baselines and production guidance. [OPEC](https://www.opec.org/pr-detail/605-7-june-2026.html)
-- **2026-11-30:** The first Review Conference of the Treaty on the Prohibition of Nuclear Weapons opens in New York and runs through December 4. [U.N. Office for Disarmament Affairs](https://docs-library.unoda.org/Treaty_on_the_Prohibition_of_Nuclear_Weapons_-ThirdMeeting_of_States_Parties_(2025)/TPNW_MSP_2025_CRP.3_Draft_decisions.pdf)
-- **2026-11-30:** EU trade ministers discuss EU-U.S. trade, economic security, diversification and CPTPP relations. [Council of the EU](https://www.consilium.europa.eu/en/press/press-releases/2026/11/27/forward-look-2026/pdf/)
+- **2026-11-29:** Spain elects both chambers. Watch whether the result produces a governing majority or extended coalition bargaining. [Official election decree](https://infoelectoral.interior.gob.es/export/sites/default/pdf/procesos_electorales/Elecciones-Generales-29-N/RD-convocatoria-BOE-06-10-2026.pdf)
+- **2026-11-29:** OPEC and non-OPEC Declaration of Cooperation states hold their 42nd ministerial meeting. Watch production guidance and 2027 baselines rather than headline language alone. [OPEC](https://www.opec.org/pr-detail/605-7-june-2026.html)
+- **2026-11-30:** Rodrigo Duterte's ICC trial opens in The Hague. The charges are allegations to be tested at trial, not convictions. [International Criminal Court](https://www.icc-cpi.int/philippines/duterte)
+- **2026-11-30:** The first Review Conference of the Treaty on the Prohibition of Nuclear Weapons opens in New York and runs through December 4. [U.N. Office for Disarmament Affairs](https://docs-library.unoda.org/Treaty_on_the_Prohibition_of_Nuclear_Weapons_-FirstReview_Conference_%282026%29/%5BADVANCE_UNEDITED%5D_TPNW_2026_5_-_Report_of_the_SAG_annual_activities.pdf)
+- **2026-11-30:** EU trade ministers discuss EU-U.S. trade, economic security and diversification; USTR Jamieson Greer is scheduled to join by video. [Council of the EU](https://www.consilium.europa.eu/en/meetings/fac/2026/11/30/)
 - **2026-12-02:** NATO foreign ministers meet in Brussels, including a NATO-Ukraine Council session. [NATO](https://www.nato.int/en/news-and-events/events/event-programmes/2026/12/meeting-of-nato-ministers-of-foreign-affairs)
-- **2026-12-02:** New Zealand's deadline for judicial recount applications expires. [Electoral Commission](https://elections.nz/media-and-news/2026/2026-general-election-official-results)
-- **2026-12-03:** New Zealand's writ is due to be returned if no judicial recount intervenes. [Electoral Commission](https://elections.nz/media-and-news/2026/2026-general-election-official-results)
-- **2026-12-04:** The TPNW Review Conference is scheduled to close, testing whether members can translate disarmament norms into practical commitments. [U.N. Office for Disarmament Affairs](https://docs-library.unoda.org/Treaty_on_the_Prohibition_of_Nuclear_Weapons_-ThirdMeeting_of_States_Parties_(2025)/TPNW_MSP_2025_CRP.3_Draft_decisions.pdf)
+- **2026-12-02:** New Zealand's deadline for judicial-recount applications expires. [Elections NZ](https://elections.nz/media-and-news/2026/2026-general-election-official-results)
+- **2026-12-03:** If no recount intervenes, New Zealand's Electoral Commission returns the writ and allocates list seats. [Elections NZ](https://elections.nz/media-and-news/2026/2026-general-election-official-results)
+- **2026-12-04:** The TPNW Review Conference is scheduled to close, testing whether members can turn disarmament norms into practical commitments. [U.N. Office for Disarmament Affairs](https://docs-library.unoda.org/Treaty_on_the_Prohibition_of_Nuclear_Weapons_-FirstReview_Conference_%282026%29/%5BADVANCE_UNEDITED%5D_TPNW_2026_5_-_Report_of_the_SAG_annual_activities.pdf)
 
 ## SHOW FODDER
 
-### When does calibrated blockade enforcement become uncontrolled escalation?
+### When does a referendum become real energy capacity?
 
-**Central question:** Does disabling merchant propulsion without killing crews create a sustainable coercive middle ground, or does repetition make a U.S.-Iran clash more likely?
-**Competing interpretations:** One reading sees precise, warning-backed enforcement that has produced broad compliance. The other sees an opaque campaign against civilian shipping whose cumulative legal and commercial costs invite retaliation.
-**Key fact:** The United States confirms the strike and says this is the sixth disablement since resumed enforcement; the public record still cannot test the ship's orders or warning sequence.
-**Bad argument to avoid:** “No one died, so the strike was not escalatory.” Escalation depends on precedent, interests and response, not casualties alone.
+**Central question:** Did Taiwan's nuclear vote solve an energy-security problem, or only reopen the political option?
+**Competing interpretations:** One view sees a democratic mandate for reliable baseload power and industrial resilience. The other sees a broad ballot question that leaves the hard safety, cost and site decisions untouched.
+**Key fact:** The yes side crossed the threshold, but no reactor-specific restart approval or schedule was verified.
+**Bad argument to avoid:** “Voters backed nuclear power, therefore reactors can restart now.” Political authority and operating capability are different claims.
 
-### Is the Makkah alliance a deterrent, an arms-and-training club, or an entanglement machine?
+### Is Israel's unity offer stabilizing or a way to preserve incumbency?
 
-**Central question:** What observable step would show that the pact has become a real combined-defence structure rather than a political promise?
-**Competing interpretations:** The secretariat, consultations and industrial cooperation can build credible burden-sharing; equally, no common command, deployment or automatic response has been shown.
-**Key fact:** Türkiye completed ratification as the committee linked alliance work to Saudi security under Houthi pressure, but it announced no combat deployment.
-**Bad argument to avoid:** “Attack on one means all three are automatically at war.” Collective-defence language still passes through treaty terms and domestic authority.
+**Central question:** What evidence would show that Netanyahu's rotation concession is a serious governing offer rather than leverage against Eisenkot's emerging coalition?
+**Competing interpretations:** A broad coalition could reduce dependence on narrower factions during war; it could also preserve Netanyahu's influence and split the bloc trying to replace him.
+**Key fact:** Netanyahu conceded the first turn and Eisenkot accepted talks, but they had no common programme or confidence vote at cutoff.
+**Bad argument to avoid:** “We know his motive from the timing.” Timing supports an inference; written terms and behavior test it.
 
-### How much proof should the public demand during a high-consequence cyber incident?
+### What did Argentina actually lose at ITLOS?
 
-**Central question:** Can the Air Force contain and disclose a platform breach without helping the attacker, while still giving Congress and users enough evidence to judge the damage?
-**Competing interpretations:** Silence may protect an active investigation and reflect cautious containment; it may also conceal the breadth of a shared-platform failure.
-**Key fact:** Multiple sources support a breach and administrative disruption, but actor, data theft and mission effect remain unknown.
-**Bad argument to avoid:** “Cloud One hosts sensitive systems, therefore hackers compromised those systems.” Hosting context is not breach scope.
+**Central question:** Does failure to obtain an emergency freeze materially weaken Argentina's sovereignty campaign, or merely close one procedural route?
+**Competing interpretations:** The order gives Sea Lion time and commercial momentum; equally, it avoids sovereignty and leaves Argentina free to raise costs elsewhere.
+**Key fact:** ITLOS rejected provisional measures because the UNCLOS claims lacked a prima facie jurisdictional basis as framed, not because it awarded sovereignty to Britain.
+**Bad argument to avoid:** “An 18-3 vote means the sovereignty issue is settled.” The vote count cannot expand the legal holding.
