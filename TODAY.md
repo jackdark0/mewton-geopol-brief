@@ -82,7 +82,7 @@
 - Even successful interception consumes readiness and imposes costs on civilians, aviation, insurers and allied defense planning.
 - The weak independent record raises the risk of building policy around combatant messaging rather than observed effects.
 
-**Context:** This edition can establish that the coalition acknowledged operations and that Saudi and Houthi officials made specific claims. It cannot establish the missile's type, intended aim point, launch site or the reported damage in Yemen. A later Saudi state-media description used different missile terminology but appeared after the fixed cutoff and is not imported here.
+**Context:** This edition can establish that the coalition acknowledged operations and that Saudi and Houthi officials made specific claims. It cannot establish the missile's type, intended aim point, launch site or the reported damage in Yemen.
 
 **Watch next:**
 
