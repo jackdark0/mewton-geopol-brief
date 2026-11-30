@@ -1,193 +1,197 @@
-# GEOPOLITICS DAILY - 2026-11-29
+# GEOPOLITICS DAILY - 2026-11-30
 
-**Research cutoff:** 2026-11-29 02:00:00 America/New_York
-**Research window:** approximately 2026-11-27 20:00:00 to 2026-11-29 02:00:00 America/New_York
+**Research cutoff:** 2026-11-30 02:00:00 America/New_York
+**Research window:** approximately 2026-11-28 20:00:00 to 2026-11-30 02:00:00 America/New_York
 
 ## BLUF
 
-- **Taiwan produced two different signals.** The preliminary local map tightened to KMT 11, DPP 10 and one independent, while voters approved a proposal calling for the nuclear-free energy policy to end. That creates political authority, not an operating reactor.
-- **Israel's government talks changed shape, not outcome.** Benjamin Netanyahu offered Gadi Eisenkot the first turn as prime minister in a unity rotation. Eisenkot opened a 24-hour test; no coalition deal or common programme existed at cutoff.
-- **Argentina failed to freeze Falklands oil work through ITLOS.** The tribunal rejected provisional measures on jurisdictional grounds and expressly did not decide sovereignty. The Sea Lion project remains on its existing path toward 2027 drilling.
-- **Two conflicts produced high-stakes, low-independence evidence.** Saudi and Houthi officials described renewed strikes and a missile aimed at Riyadh; opposition-linked sources reported mass-casualty attacks in Myanmar. The events are serious, but target, damage and toll claims remain unevenly verified.
+- **Spain's right won a provisional governing majority, not a government yet.** PP and Vox hold 184 of 350 Congress seats on the Interior Ministry-sourced count; Pedro Sánchez conceded and resigned as PSOE leader. Coalition terms, cabinet posts and an investiture remain ahead.
+- **Israel removed one barrier to Gaza's international force.** The security cabinet approved an initial pilot with Hamas disarmament as its public mission. No troop movement, entry date, rules of engagement or successful disarmament was verified by cutoff.
+- **Netanyahu's unity route narrowed.** His meeting with Gadi Eisenkot ended without agreement or a planned follow-up, while Eisenkot still lacked a verified 61-seat coalition.
+- **China and North Korea elevated the ceremony before revealing the substance.** Both announced Kim Jong Un's first China trip formally classified as a state visit since he took power, but gave no date, agenda or deal.
+- **OPEC+ postponed the part markets wanted most.** It endorsed capacity-assessment work for future baselines but adopted no new 2027 production level.
 
 ## MAJOR DEVELOPMENTS
 
-### 1. Taiwan voters tighten the local map and reopen nuclear policy
+### 1. Spain gives PP and Vox a majority path; Sánchez exits
 
-**What happened:** Preliminary [Central Election Commission-linked results](https://focustaiwan.tw/politics/202611290002) put Kuomintang candidates first in 11 of Taiwan's 22 mayoral and county races, Democratic Progressive Party candidates first in 10 and an independent first in one. The DPP gained several jurisdictions, including Taichung, while the KMT held Taipei, New Taipei and Taoyuan. In the separate national vote, yes votes crossed the legal threshold on [Referendum No. 22](https://info.cec.gov.tw/vote2026/static/file/ebook/index.html), a proposal calling for nuclear power to support the economy and the nuclear-free energy policy to be abolished.
-
-**Why it matters:**
-
-- The KMT still holds the largest local bloc, but its geographic advantage narrowed before the 2028 presidential and legislative elections.
-- The referendum changes the political burden of proof on energy. Opponents of nuclear generation can no longer point only to the prior policy; supporters must now identify reactors, safety gates, licences, budgets and timelines.
-- Taiwan's energy choices affect industrial resilience, but a successful referendum does not restart a plant or create capacity by itself.
-
-**Context:** The [official CEC portal](https://vote.cec.gov.tw/home/en/) remains the result authority. At cutoff, the local count was preliminary: Yunlin's margin was 173 votes, and candidates in Yunlin and Hualien had announced recount requests. [AP](https://apnews.com/article/e4ca5bd52b6f53aed44626aa22ae4767) independently reported the referendum outcome, but the vote's exact implementation still requires legal and administrative action.
-
-**Watch next:**
-
-- CEC certification and any recounts in Yunlin or Hualien.
-- A cabinet or legislative plan naming reactor sites, safety review, fuel, cost and schedule.
-- Attempts to sell local results as a national mandate on China policy; the ballot did not establish one.
-
-**Confidence:** High on the preliminary count and referendum result; medium on political effects; low on reactor timing.
-
-### 2. Netanyahu makes a real concession in Israel's coalition fight
-
-**What happened:** Netanyahu said he would let Eisenkot serve first as prime minister in a unity rotation and begin the term as alternate prime minister. Eisenkot responded by giving Likud 24 hours to show the offer was serious and invited accelerated talks. [The Times of Israel](https://www.timesofisrael.com/in-major-concession-netanyahu-offers-eisenkot-first-turn-as-pm-in-unity-government/) reports the public terms, seat arithmetic and divided reactions inside Eisenkot's prospective bloc; [The Washington Post](https://www.washingtonpost.com/world/2026/11/28/benjamin-netanyahu-offers-let-gadi-eisenkot-lead-first-unity-government/) separately reported the offer before cutoff.
+**What happened:** Spain's provisional, Interior Ministry-sourced count gives PP 132 seats, PSOE 116 and Vox 52. PP and Vox therefore hold 184 of 350 seats, above the 176-seat absolute-majority threshold; UPN-PP's two seats take the displayed right bloc to 186. Turnout reached 79.5% on the provisional count. [RTVE's results portal](https://resultados-elecciones.rtve.es/generales/2026/congreso/) carries the ministry data. Sánchez conceded and then [resigned as PSOE leader](https://apnews.com/article/a28f1964d1f2be3d8231b1cec95be3b3) before cutoff.
 
 **Why it matters:**
 
-- Netanyahu abandoned his previous insistence on leading first. That changes the bargaining options of Bennett, the Haredi parties and Eisenkot's already-signed partners.
-- Eisenkot can test a broad coalition while preserving his route to a government without Likud, but every path still requires partners with conflicting demands.
-- Rotation sequence is not policy. No common position on Gaza, Iran, military conscription or institutional investigations had been agreed.
+- PP has a viable investiture route without a cross-bloc bargain, which makes Vox's 52 seats valuable leverage over programme and posts.
+- The election can change Spain's positions on migration, EU policy, defense and the Middle East, but none of those changes exists until a government publishes terms and acts.
+- Sánchez's resignation opens a second contest inside the opposition while Feijóo tries to turn arithmetic into authority.
 
-**Context:** President Isaac Herzog gave Eisenkot the 28-day government-formation mandate on November 8 after 67 of 120 lawmakers recommended him. Eisenkot has agreements with Yisrael Beytenu and the Democrats but no verified 61-seat coalition. Netanyahu's supporters call the offer unity; several opponents call it sabotage. Neither motive is established by the observable facts.
+**Context:** The [election result](https://apnews.com/article/f05f82bccd96dde2c6a22c2eef3ccdcc) is provisional. Overseas votes and the formal general count remain ahead. An election majority is not an investiture, and Vox has not entered cabinet merely because PP and Vox can together reach 176.
 
 **Watch next:**
 
-- Written policy terms, not another statement about who serves first.
-- Whether Eisenkot's signed partners approve talks or threaten to leave.
-- A confidence vote, the actual test of government formation.
+- A written PP-Vox coalition or support agreement and any demand for cabinet posts.
+- The formal count and investiture schedule.
+- Who controls foreign affairs, defense, interior and EU portfolios.
+- Specific policy language on migration, NATO spending, Ukraine and Israel/Gaza.
 
-**Confidence:** High on the concession and immediate bargaining effect; low on the coalition outcome.
+**Confidence:** High on the provisional arithmetic and Sánchez resignation; medium-low on the government's form and policy.
 
-### 3. Argentina fails to win an ITLOS freeze on Sea Lion oil work
+### 2. Israel authorizes a Gaza force pilot—but entry and authority remain unknown
 
-**What happened:** The International Tribunal for the Law of the Sea rejected Argentina's request for provisional measures by 18 votes to 3. The [tribunal's order](https://www.itlos.org/fileadmin/itlos/documents/cases/37/Order_281126/C37_Order_28.11.2026_orig.pdf) says the UNCLOS provisions Argentina invoked did not appear to give an Annex VII tribunal jurisdiction over claims that would require deciding sovereignty over the Falkland Islands/Malvinas. The [official summary](https://www.itlos.org/fileadmin/itlos/documents/press_releases_english/PR_406_en.pdf) records the United Kingdom's assurances that drilling will not begin before March 21, 2027, extraction before March 2028 and no new licences will be issued while licensing is suspended.
+**What happened:** Israel's security cabinet approved an initial pilot of the International Stabilization Force in Gaza. The Prime Minister's Office described its mission as “to disarm Hamas.” The decision follows a July approval that Israel later suspended, according to [Axios](https://www.axios.com/2026/11/29/israel-approves-deployment-gaza-international-force). No physical entry, troop count, deployment map or rules of engagement was verified by cutoff.
 
 **Why it matters:**
 
-- Argentina did not obtain the emergency legal brake it sought. Sea Lion can continue on its existing commercial and regulatory path.
-- The decision is not legal approval of the project and not a British sovereignty victory. ITLOS stopped at jurisdiction and did not decide the underlying territorial dispute.
-- With this route unavailable at the provisional stage, pressure is more likely to shift toward contractors, finance, sanctions and diplomacy.
+- Israeli permission was a key block in the U.S.-backed transition plan; the cabinet has now removed that political barrier for a pilot.
+- Disarmament is the hardest part of the plan. A force that lacks coercive authority, local legitimacy or contributing states willing to accept risk may change the paperwork without changing control on the ground.
+- The force is supposed to operate alongside Palestinian governance and police structures. A disarmament-only public frame could clash with the wider sequencing needed for a durable transfer of authority.
 
-**Context:** [AP](https://apnews.com/article/0ebac77a05fb8933c371b7c898e80155) describes Sea Lion as a $2.1 billion project led by Navitas Petroleum and Rockhopper Exploration. First oil remains a company plan, not a completed outcome. The dates recorded by ITLOS create visible benchmarks but do not remove political or execution risk.
+**Context:** U.N. Security Council Resolution 2803 authorized the force and a Palestinian technocratic administration. A [November 17 Board of Peace report](https://static-cdn.toi-media.com/www/uploads/2026/11/BoPNov2026reportUNSC.pdf) said neither the force nor the Gaza administration had deployed as of November 16 because implementation decisions remained. The report is a primary institutional record, but the Board of Peace is also an interested implementing body.
 
 **Watch next:**
 
-- The Annex VII tribunal's formation and any reformulated Argentine claims.
-- Contractor, rig and financing milestones before March 21.
-- New Argentine commercial or diplomatic measures aimed at the project.
+- Verified units crossing into Gaza, named contributors and a public command structure.
+- Rules of engagement, Israeli deconfliction and the force's geographic footprint.
+- Entry of the Palestinian technocratic administration or police.
+- Hamas's response and independently observed weapons surrender—not another statement of intent.
 
-**Confidence:** High on the holding and procedural effect; medium on commercial and diplomatic consequences.
+**Confidence:** High on cabinet authorization; low-to-medium on physical deployment or mission success.
 
-### 4. Saudi-Houthi escalation widens while both sides control the evidence
+### 3. Netanyahu and Eisenkot fail to turn a rotation offer into unity
 
-**What happened:** The Saudi-led coalition said it conducted an air operation in Sanaa, Hodeidah and Saada. Houthi-run authorities reported at least 15 wounded in Sanaa and a power-plant fire in Mokha, while blaming Saudi Arabia. Saudi military spokesman Maj. Gen. Turki al-Malki said air defenses destroyed a Houthi missile aimed at Riyadh. The [AP regional report](https://www.washingtonpost.com/national/2026/11/28/mideast-israel-gaza-ukraine-libya-israel-houthis-november-28-2026/766ce9e4-eb06-11f1-8db0-6f1e3c389e7c_story.html) carries each account; no neutral impact or trajectory evidence was available before cutoff.
+**What happened:** Netanyahu and Eisenkot held a two-hour meeting that ended without agreement. No additional meeting was planned in the inspected report. Eisenkot returned to trying to build a government without Netanyahu, but neither side had independently secured the 61 seats needed in the 120-member Knesset. [Associated Press](https://apnews.com/article/israel-netanyahu-eisenkot-elections-ab7a16233495af365228392d626d5dfb)
 
 **Why it matters:**
 
-- The target geography now reaches from Yemeni population and port centers to Saudi energy infrastructure and the capital.
-- Even successful interception consumes readiness and imposes costs on civilians, aviation, insurers and allied defense planning.
-- The weak independent record raises the risk of building policy around combatant messaging rather than observed effects.
+- Netanyahu's offer to let Eisenkot serve first created a real bargaining route; its first test failed.
+- The value of Arab-led, ultra-Orthodox and other pivotal parties rises as Eisenkot tries to complete his arithmetic.
+- Leadership change and policy change are different. A coalition built mainly to replace Netanyahu could still split on Gaza, Iran, conscription and institutional investigations.
 
-**Context:** This edition can establish that the coalition acknowledged operations and that Saudi and Houthi officials made specific claims. It cannot establish the missile's type, intended aim point, launch site or the reported damage in Yemen.
+**Context:** The meeting narrows the unity route for now; it does not permanently close it. Political talks can restart. Nor does the timing prove Netanyahu's private motive: preserving power, seeking stability and splitting an opposing bloc are compatible incentives.
 
 **Watch next:**
 
-- Geolocated imagery or debris analysis from Sanaa, Mokha and Saudi Arabia.
-- A Houthi statement that matches or contradicts the Riyadh-target account.
-- A formal Saudi request for allied air-defense help or visible partner deployments.
+- Signed coalition agreements totaling at least 61 seats.
+- A common programme and portfolio allocation.
+- A confidence vote, the only clean test of who can govern.
+- Whether a new government keeps or reverses the Gaza-force decision.
 
-**Confidence:** High that the coalition acknowledged operations; medium-to-low on specific effects and missile details.
+**Confidence:** High on the meeting outcome; low on the next government.
 
-### 5. Myanmar's military is accused of separate mass-casualty attacks
+### 4. Xi invites Kim for a state visit with no date or bargain attached
 
-**What happened:** Opposition-linked sources told [Reuters](https://www.investing.com/news/world-news/myanmar-military-airstrike-on-village-school-kills-at-least-30-people-opposition-says-5054316) that at least 30 people, including more than 20 civilians and nine resistance fighters, were killed on November 26 in a combined attack on a school-monastery compound in Sinbaungwe Township that included aircraft, artillery and explosive drones. On November 28, witnesses and a local aid group told [AFP](https://www.theguardian.com/world/2026/nov/28/myanmar-military-airstrikes-on-wedding-and-market-kill-dozens) that around 20 or 21 people were killed at a wedding venue in Moe Bye. [AP](https://apnews.com/article/e4d4d09af55efd4dda796f193ec01cea) reported both episodes inside the cutoff with similar source limitations.
+**What happened:** Chinese and North Korean state media announced that Kim Jong Un will visit China at Xi Jinping's invitation. Xinhua classified it as a state visit—the first China trip at that protocol level since Kim took power. China's Foreign Ministry said Xi would hold a welcome ceremony, talks and a banquet. Neither government announced a date or agenda. [Associated Press](https://apnews.com/article/north-korea-china-kim-jong-un-xi-jinping-d9b01e30b718a21fc57fc0971faea288)
 
 **Why it matters:**
 
-- The incidents show the military's continuing ability to impose high costs from the air in opposition-held or contested areas.
-- Opposition groups can build local control and institutions while remaining exposed to a capability they cannot match.
-- The sites and reported child casualties increase legal and diplomatic pressure, but no immediate mechanism was verified that would constrain further sorties.
+- The protocol upgrade signals that both leaders want to display priority and access, even before they reveal substance.
+- Closer China trade or financial access could give Pyongyang more options alongside its relationship with Russia; Beijing could gain another channel into nuclear and U.S. diplomacy.
+- Those are bargaining mechanisms, not outcomes. No aid, sanctions, energy, weapons or nuclear agreement was announced.
 
-**Context:** The incidents have separate dates, locations, weapon claims and casualty denominators. They should not be added into one authoritative national total. Reuters, AFP and AP provide professional reporting, but their evidence chains still depend heavily on opposition authorities, local witnesses and aid workers; a reconciled casualty list and military account were unavailable.
+**Context:** A recently opened New Yalu River Bridge can handle heavy cargo and is expected to support continuous two-way traffic, according to the same report. That creates logistical capacity; it does not prove a trade expansion or sanctions exception.
 
 **Watch next:**
 
-- Geolocated imagery, named casualty lists and any Myanmar military account of its targets.
-- Whether governments add sanctions, arms restrictions or support for civilian protection.
-- Later reports that preserve, rather than merge, the separate incident records.
+- Visit dates, delegation and signed documents.
+- Border freight, energy flows and banking arrangements.
+- Joint language on nuclear weapons, Russia, sanctions and the United States.
+- Any measurable change in North Korean military support to Russia.
 
-**Confidence:** Medium that mass-casualty attacks occurred; low-to-medium on exact tolls, target status and weapon-to-casualty attribution.
+**Confidence:** High on the state-visit announcement; low on its substance or effects.
+
+### 5. OPEC+ settles a capacity process and punts on 2027 barrels
+
+**What happened:** OPEC+ participants endorsed a maximum-sustainable-production-capacity assessment as a reference for determining 2027 production baselines. Some states requested more work with independent consultants through March. The group deferred required production levels until its June 6, 2027 meeting—or an earlier decision if market conditions allow. [OPEC communique](https://www.opec.org/pr-detail/628-29-november-2026.html)
+
+**Why it matters:**
+
+- Capacity assessments shape each producer's claim on future quota shares even when no new output level is set.
+- Deferring volumes preserves flexibility amid war, disrupted shipping and volatile prices.
+- The unresolved consultant work shows that distributional bargaining continues beneath the appearance of consensus.
+
+**Context:** The meeting did **not** adopt a new 2027 cut, increase or full target schedule. [AP](https://apnews.com/article/e5c80bd54ebd8c28e051ccdc209a0baa) correctly reports that major producers ended the meeting without disclosing 2027 production targets. Capacity, baselines and required production levels are three different things.
+
+**Watch next:**
+
+- Which states contest the assessment and what changes by March.
+- Compliance with current voluntary adjustments and physical export data.
+- An early ministerial meeting triggered by market disruption.
+- Final 2027 baselines and the later volume decision.
+
+**Confidence:** High on the procedural decision; medium on quota politics and market effects.
 
 ## RAPID FIRE
 
-- **Russia claimed an extraordinary Ukrainian drone wave without giving the denominator.** Moscow said it downed 1,246 drones overnight; it did not report how many were launched, how decoys or electronic suppression were counted or what reached targets. Ukrainian and Russian authorities also reported civilian deaths and infrastructure strikes. No defensible interception rate can be calculated. [Associated Press](https://apnews.com/article/russia-ukraine-war-drones-kyiv-moscow-strike-attack-7b90073462b64e1936285ec6bcf62cd2)
-- **Israel and MSF agree on the strike, not the identity of the dead.** [MSF says](https://www.msf.org/msf-condemns-israeli-drone-strike-killed-two-staff-working-gaza-city) an Israeli drone killed two unarmed watchmen working at its marked Gaza City clinic. Israel said they were Hamas militants who worked as guards but supplied no evidence in the [report inspected](https://www.washingtonpost.com/national/2026/11/28/mideast-israel-gaza-ukraine-libya-israel-houthis-november-28-2026/766ce9e4-eb06-11f1-8db0-6f1e3c389e7c_story.html). Employment does not resolve affiliation.
-- **Armed men briefly seized a UAE-owned ship in the Gulf of Aden.** Six men boarded the Panama-flagged *Marsa Virgo* near Yemen and Somalia, then left and allowed it to continue. No group claimed responsibility, and there is no evidence tying the incident to the Houthis or a state. [Associated Press](https://apnews.com/article/somalia-piracy-uae-19eb404b1863bb84773a81a64eb307d1)
-- **Britain's welfare department confirmed an attempted intrusion.** The Department for Work and Pensions took services offline after an unauthorized-access attempt; payments continued, and DWP said it had found no evidence of compromised personal data by cutoff. Actor and scope remain unknown. [Associated Press](https://apnews.com/article/britain-cyberattack-welfare-pensions-department-dwp-7ea75dd0b1b54f2ec7242cb9b8fa6c1d)
-- **Costa Rica denied U.N. expert Francesca Albanese entry.** The government said an international alert and national-security concern applied, but the underlying alert was not public in the evidence inspected. The denial is established; the asserted terrorism-linked basis is not independently demonstrated. [Associated Press](https://apnews.com/article/3014d21d2d581af166a2fdbe201c978f)
+- **Sudan's army has momentum in Kordofan, but this is an accumulated November trend—not a fresh 30-hour breakthrough.** AP reports senior RSF defections and cites ACLED for more than 30 localities retaken by the army and allies this month. The RSF remains capable: it took Bau and pushed toward Damazin in Blue Nile. “Balance shifting” is supportable; “RSF collapse” is not. [Associated Press](https://apnews.com/article/sudan-war-rsf-defections-genocide-9d7176b0cfeef0ddb0e668709f8f6488)
+- **The Iran-Starlink story became more contested, not more certain.** The [Washington Post](https://www.washingtonpost.com/national-security/2026/11/28/iran-used-elon-musks-starlink-internet-satellite-system-attack-us/) cites four anonymous sources for Iranian military use; the Pentagon disputes the described report trail, and SpaceX says it has no evidence. In the [press-gaggle transcript](https://rollcall.com/factbase/trump/transcript/donald-trump-press-gaggle-after-marine-one-arrival-november-29-2026/), Trump said Iranian use was possible; he did not confirm it. No public device, network or named-attack evidence resolves it.
+- **China's official manufacturing PMI stayed below 50 for a second month.** The index edged from 49.3 to 49.4, while high-tech manufacturing registered 50.9 and equipment manufacturing 50.3. The mixed diffusion indexes do not support “all Chinese manufacturing contracted.” [Associated Press](https://apnews.com/article/21710f07118ff4fbe4eb261eff941948)
+- **The ICC's annual governance meeting opens under direct U.S. pressure.** The Assembly of States Parties runs November 30-December 7 in The Hague after relocation from New York. AP reports 13 current and former court staff under U.S. sanctions; the run did not establish that sanctions formally caused the venue change. [ICC notice](https://www.icc-cpi.int/news/twenty-fifth-session-assembly-states-parties-be-held-hague) [Associated Press](https://apnews.com/article/7a064d2a7f458974bceaf5dbd83f6063)
 
 ## CONTESTED CLAIMS / NARRATIVES
 
-### Taiwan's referendum restarted nuclear power
+### Israel has deployed a force that will disarm Hamas
 
-**Who is making it:** Political supporters who describe the result as an immediate restart mandate.
-**Evidence supporting it:** Voters approved a proposal calling for nuclear power use and abolition of the nuclear-free policy.
-**Evidence against / missing:** No reactor-specific safety approval, licence, fuel plan, budget or restart order was verified.
-**Assessment:** **Qualified / misleading.** The vote changes political authority; it does not create operating capacity.
+**Who is making it:** Strong readings of the cabinet's “initial deployment” announcement.
+**Evidence supporting it:** Israel approved a pilot and assigned Hamas disarmament as the public mission; the wider force already has a Security Council-backed framework.
+**Evidence against / missing:** No physical entry, unit list, rules of engagement, map, weapons transfer or achieved disarmament was verified by cutoff.
+**Assessment:** **Qualified / misleading.** Authorization is established; entry and success are not.
 
-### ITLOS settled Falkland sovereignty for Britain
+### Vox is already in Spain's government
 
-**Who is making it:** A possible political or headline reading of Argentina's 18-3 loss.
-**Evidence supporting it:** Argentina's provisional-measures request was rejected and the project was not frozen.
-**Evidence against / missing:** The tribunal said deciding the claims would require a sovereignty ruling outside the UNCLOS jurisdictional basis it was examining.
-**Assessment:** **False.** The order is about provisional jurisdiction, not sovereignty.
+**Who is making it:** Commentary that converts the PP-Vox majority into a completed coalition.
+**Evidence supporting it:** PP and Vox have a provisional 184 seats together, enough for an investiture.
+**Evidence against / missing:** No coalition agreement, cabinet or investiture existed at cutoff.
+**Assessment:** **Premature / unsupported.** Vox has leverage and a viable path to power, not verified office.
 
-### A Houthi missile was aimed at Riyadh and coalition strikes caused the reported Yemen damage
+### Iran used Starlink to direct drone attacks on U.S. forces
 
-**Who is making it:** Saudi military officials on the missile; Houthi authorities and media on damage in Yemen.
-**Evidence supporting it:** Each side gave a specific public account, and the coalition acknowledged an air operation.
-**Evidence against / missing:** No independent trajectory, debris, target list or impact analysis was inspected before cutoff.
-**Assessment:** **Plausible but not independently verified.** Keep the two directions and claimants separate.
+**Who is making it:** The Washington Post, citing four anonymous people familiar with operations.
+**Evidence supporting it:** Multiple anonymous sources describe military communications and drone oversight; one describes a classified CENTCOM update.
+**Evidence against / missing:** No telemetry, terminal identifiers, declassified report or named-attack linkage is public. The Pentagon disputes the described report trail, and SpaceX denies having evidence. Those responses do not all address the same atomic proposition.
+**Assessment:** **Disputed / unclear.** The reporting is serious but not independently established.
 
-### The two MSF guards were Hamas militants
+### The RSF is collapsing across Sudan
 
-**Who is making it:** Israeli military.
-**Evidence supporting it:** Israel asserted membership and noted that the men worked as security guards.
-**Evidence against / missing:** Israel released no supporting evidence in the report inspected. MSF identifies them as unarmed employees on duty; that establishes employment, not organizational affiliation.
-**Assessment:** **Unsupported at cutoff; status unresolved.**
+**Who is making it:** Strong interpretations of army gains and commander defections.
+**Evidence supporting it:** The army and allies retook territory in Kordofan, and senior RSF figures defected.
+**Evidence against / missing:** The RSF still controls its Darfur base, retains operational capacity and advanced in Blue Nile. No complete force-strength or logistics audit was inspected.
+**Assessment:** **Unsupported as a national claim.** Localized pressure and cohesion problems are supported.
 
-### Netanyahu's rotation offer is either guaranteed unity or a pure stalling trick
+### OPEC+ adopted new 2027 production targets
 
-**Who is making it:** Netanyahu allies advance the unity reading; several rivals advance the sabotage reading.
-**Evidence supporting it:** The sequence concession is real and talks were accepted. The timing also followed Eisenkot's coalition progress.
-**Evidence against / missing:** No agreement or direct evidence of private motive exists. Self-preservation and genuine bargaining can coexist.
-**Assessment:** **Both categorical narratives exceed the evidence.** Judge the offer by written terms and a confidence vote.
+**Who is making it:** Market shorthand around the scheduled ministerial meeting.
+**Evidence supporting it:** OPEC+ endorsed a capacity assessment that will inform future baselines.
+**Evidence against / missing:** The official communique explicitly defers required production levels until June or an earlier meeting.
+**Assessment:** **False.** It advanced the baseline process; it did not set 2027 volumes.
 
 ## UPCOMING EVENTS
 
-- **2026-11-29:** Spain elects both chambers. Watch whether the result produces a governing majority or extended coalition bargaining. [Official election decree](https://infoelectoral.interior.gob.es/export/sites/default/pdf/procesos_electorales/Elecciones-Generales-29-N/RD-convocatoria-BOE-06-10-2026.pdf)
-- **2026-11-29:** OPEC and non-OPEC Declaration of Cooperation states hold their 42nd ministerial meeting. Watch production guidance and 2027 baselines rather than headline language alone. [OPEC](https://www.opec.org/pr-detail/605-7-june-2026.html)
-- **2026-11-30:** Rodrigo Duterte's ICC trial opens in The Hague. The charges are allegations to be tested at trial, not convictions. [International Criminal Court](https://www.icc-cpi.int/philippines/duterte)
-- **2026-11-30:** The first Review Conference of the Treaty on the Prohibition of Nuclear Weapons opens in New York and runs through December 4. [U.N. Office for Disarmament Affairs](https://docs-library.unoda.org/Treaty_on_the_Prohibition_of_Nuclear_Weapons_-FirstReview_Conference_%282026%29/%5BADVANCE_UNEDITED%5D_TPNW_2026_5_-_Report_of_the_SAG_annual_activities.pdf)
-- **2026-11-30:** EU trade ministers discuss EU-U.S. trade, economic security and diversification; USTR Jamieson Greer is scheduled to join by video. [Council of the EU](https://www.consilium.europa.eu/en/meetings/fac/2026/11/30/)
+- **2026-11-30:** Rodrigo Duterte's ICC trial opens at 10:00 The Hague time. The crimes-against-humanity counts are charges to be tested at trial, not convictions. [International Criminal Court](https://www.icc-cpi.int/news/opening-duterte-trial-30-november-2026-practical-information)
+- **2026-11-30:** The first Review Conference of the Treaty on the Prohibition of Nuclear Weapons opens in New York and runs through December 4. Watch for an outcome on treaty implementation rather than symbolic restatements alone. [U.N. General Assembly Resolution 80/54](https://digitallibrary.un.org/record/4095930/files/A_RES_80_54-EN.pdf)
+- **2026-11-30:** EU trade ministers meet on EU-U.S. trade, economic security and diversification; USTR Jamieson Greer is scheduled to join by video. [Council of the EU](https://www.consilium.europa.eu/en/meetings/fac/2026/11/30/)
+- **2026-11-30:** The ICC Assembly of States Parties begins its session in The Hague, running through December 7, with budget, judges and institutional protection under scrutiny. [International Criminal Court](https://www.icc-cpi.int/news/twenty-fifth-session-assembly-states-parties-be-held-hague)
 - **2026-12-02:** NATO foreign ministers meet in Brussels, including a NATO-Ukraine Council session. [NATO](https://www.nato.int/en/news-and-events/events/event-programmes/2026/12/meeting-of-nato-ministers-of-foreign-affairs)
-- **2026-12-02:** New Zealand's deadline for judicial-recount applications expires. [Elections NZ](https://elections.nz/media-and-news/2026/2026-general-election-official-results)
-- **2026-12-03:** If no recount intervenes, New Zealand's Electoral Commission returns the writ and allocates list seats. [Elections NZ](https://elections.nz/media-and-news/2026/2026-general-election-official-results)
-- **2026-12-04:** The TPNW Review Conference is scheduled to close, testing whether members can turn disarmament norms into practical commitments. [U.N. Office for Disarmament Affairs](https://docs-library.unoda.org/Treaty_on_the_Prohibition_of_Nuclear_Weapons_-FirstReview_Conference_%282026%29/%5BADVANCE_UNEDITED%5D_TPNW_2026_5_-_Report_of_the_SAG_annual_activities.pdf)
+- **2026-12-02:** New Zealand's deadline for judicial-recount applications expires. [Elections New Zealand](https://elections.nz/media-and-news/2026/2026-general-election-official-results)
+- **2026-12-03:** If no recount application intervenes, New Zealand's Electoral Commission will return the writ and allocate list seats. [Elections New Zealand](https://elections.nz/media-and-news/2026/2026-general-election-official-results)
+- **2026-12-04:** The TPNW Review Conference is scheduled to close, testing whether states can agree practical implementation steps. [U.N. conference information](https://indico.un.org/event/1021647/)
 
 ## SHOW FODDER
 
-### When does a referendum become real energy capacity?
+### Does Spain's majority create a mandate—or a bargaining market?
 
-**Central question:** Did Taiwan's nuclear vote solve an energy-security problem, or only reopen the political option?
-**Competing interpretations:** One view sees a democratic mandate for reliable baseload power and industrial resilience. The other sees a broad ballot question that leaves the hard safety, cost and site decisions untouched.
-**Key fact:** The yes side crossed the threshold, but no reactor-specific restart approval or schedule was verified.
-**Bad argument to avoid:** “Voters backed nuclear power, therefore reactors can restart now.” Political authority and operating capability are different claims.
+**Central question:** How much of Spain's next direction did voters decide, and how much will PP and Vox decide behind closed doors?
+**Competing interpretations:** One view sees a clear right-wing mandate after eight years of Sánchez. The other sees a seat majority that leaves programme, cabinet and the price of Vox support unresolved.
+**Key fact:** PP and Vox have 184 provisional seats against a 176 threshold, but no coalition agreement or investiture was verified.
+**Bad argument to avoid:** “The result proves Spain has already adopted Vox's foreign-policy agenda.” Arithmetic creates leverage; policy needs terms and acts.
 
-### Is Israel's unity offer stabilizing or a way to preserve incumbency?
+### Can a Gaza disarmament force work before its authority is defined?
 
-**Central question:** What evidence would show that Netanyahu's rotation concession is a serious governing offer rather than leverage against Eisenkot's emerging coalition?
-**Competing interpretations:** A broad coalition could reduce dependence on narrower factions during war; it could also preserve Netanyahu's influence and split the bloc trying to replace him.
-**Key fact:** Netanyahu conceded the first turn and Eisenkot accepted talks, but they had no common programme or confidence vote at cutoff.
-**Bad argument to avoid:** “We know his motive from the timing.” Timing supports an inference; written terms and behavior test it.
+**Central question:** Is Israel's pilot approval the missing step toward a Palestinian transition, or permission for a mission that contributing states may be unable or unwilling to execute?
+**Competing interpretations:** Approval can unlock a stalled U.N.-backed structure and provide security for governance. It can also produce a small symbolic presence trapped between Israeli control, Hamas weapons and unclear local legitimacy.
+**Key fact:** The cabinet authorized the pilot, but no physical entry, force size or rules of engagement was verified by cutoff.
+**Bad argument to avoid:** “Peacekeepers were approved, so Hamas will be disarmed.” Mission statements are not capabilities or outcomes.
 
-### What did Argentina actually lose at ITLOS?
+### Who controls a private communications network in wartime?
 
-**Central question:** Does failure to obtain an emergency freeze materially weaken Argentina's sovereignty campaign, or merely close one procedural route?
-**Competing interpretations:** The order gives Sea Lion time and commercial momentum; equally, it avoids sovereignty and leaves Argentina free to raise costs elsewhere.
-**Key fact:** ITLOS rejected provisional measures because the UNCLOS claims lacked a prima facie jurisdictional basis as framed, not because it awarded sovereignty to Britain.
-**Bad argument to avoid:** “An 18-3 vote means the sovereignty issue is settled.” The vote count cannot expand the legal holding.
+**Central question:** What evidence and governance should be required when a commercial satellite network becomes critical infrastructure for allies, the U.S. military and alleged adversary operations?
+**Competing interpretations:** The Post's multi-source account points to a real control failure; the missing telemetry and direct denials leave the core claim unproved. Both can be true: the governance risk can be serious even while this specific allegation remains unresolved.
+**Key fact:** Affirmative reporting traces to anonymous sources; the public record contains no terminal or network evidence tying Iranian use to a named attack.
+**Bad argument to avoid:** “The Pentagon denied the report, therefore Iran could not have used Starlink.” A denial about one report's trail does not settle every underlying-use proposition.
