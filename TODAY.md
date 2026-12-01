@@ -1,197 +1,192 @@
-# GEOPOLITICS DAILY - 2026-11-30
+# GEOPOLITICS DAILY - 2026-12-01
 
-**Research cutoff:** 2026-11-30 02:00:00 America/New_York
-**Research window:** approximately 2026-11-28 20:00:00 to 2026-11-30 02:00:00 America/New_York
+**Research cutoff:** 2026-12-01 02:00:00 America/New_York
+**Research window:** approximately 2026-11-29 20:00:00 through 2026-12-01 02:00:00 America/New_York
 
 ## BLUF
 
-- **Spain's right won a provisional governing majority, not a government yet.** PP and Vox hold 184 of 350 Congress seats on the Interior Ministry-sourced count; Pedro Sánchez conceded and resigned as PSOE leader. Coalition terms, cabinet posts and an investiture remain ahead.
-- **Israel removed one barrier to Gaza's international force.** The security cabinet approved an initial pilot with Hamas disarmament as its public mission. No troop movement, entry date, rules of engagement or successful disarmament was verified by cutoff.
-- **Netanyahu's unity route narrowed.** His meeting with Gadi Eisenkot ended without agreement or a planned follow-up, while Eisenkot still lacked a verified 61-seat coalition.
-- **China and North Korea elevated the ceremony before revealing the substance.** Both announced Kim Jong Un's first China trip formally classified as a state visit since he took power, but gave no date, agenda or deal.
-- **OPEC+ postponed the part markets wanted most.** It endorsed capacity-assessment work for future baselines but adopted no new 2027 production level.
+- **Trump put a public brake on an Israeli strike against Iran—for now.** He said Israel should wait until Iran's next government is known. That is a verified sequencing objection, not proof that Washington stopped a specific operation or opposes one later.
+- **Nine states signed the founding agreement for a new defence bank.** The DSRB is designed around €100 billion in authorized capital, but it is not yet operational and reportedly has only a little over €4 billion pledged toward a €20 billion paid-in target.
+- **A UN investigation exposed how occupation is becoming a property system.** More than 56,400 Ukrainian homes have been listed as potentially “ownerless”; at least 6,500 properties were documented as transferred through courts. Those are different denominators.
+- **Rwanda-backed rebels reportedly took Luvungi in eastern Congo.** Multiple local source chains support the report, but durable control is unconfirmed. The town matters because it lies on the approach to Uvira near Burundi.
+- **Two strategic-risk warnings landed without clear attribution or consequences.** Washington told U.S. firms that Chinese law has made operating in China riskier, while Canada disclosed unauthorized access to its export-permit system and a broader intrusion apparently involving automated or AI-enabled tools.
 
 ## MAJOR DEVELOPMENTS
 
-### 1. Spain gives PP and Vox a majority path; Sánchez exits
+### 1. Trump tells Israel to wait before striking Iran
 
-**What happened:** Spain's provisional, Interior Ministry-sourced count gives PP 132 seats, PSOE 116 and Vox 52. PP and Vox therefore hold 184 of 350 seats, above the 176-seat absolute-majority threshold; UPN-PP's two seats take the displayed right bloc to 186. Turnout reached 79.5% on the provisional count. [RTVE's results portal](https://resultados-elecciones.rtve.es/generales/2026/congreso/) carries the ministry data. Sánchez conceded and then [resigned as PSOE leader](https://apnews.com/article/a28f1964d1f2be3d8231b1cec95be3b3) before cutoff.
-
-**Why it matters:**
-
-- PP has a viable investiture route without a cross-bloc bargain, which makes Vox's 52 seats valuable leverage over programme and posts.
-- The election can change Spain's positions on migration, EU policy, defense and the Middle East, but none of those changes exists until a government publishes terms and acts.
-- Sánchez's resignation opens a second contest inside the opposition while Feijóo tries to turn arithmetic into authority.
-
-**Context:** The [election result](https://apnews.com/article/f05f82bccd96dde2c6a22c2eef3ccdcc) is provisional. Overseas votes and the formal general count remain ahead. An election majority is not an investiture, and Vox has not entered cabinet merely because PP and Vox can together reach 176.
-
-**Watch next:**
-
-- A written PP-Vox coalition or support agreement and any demand for cabinet posts.
-- The formal count and investiture schedule.
-- Who controls foreign affairs, defense, interior and EU portfolios.
-- Specific policy language on migration, NATO spending, Ukraine and Israel/Gaza.
-
-**Confidence:** High on the provisional arithmetic and Sánchez resignation; medium-low on the government's form and policy.
-
-### 2. Israel authorizes a Gaza force pilot—but entry and authority remain unknown
-
-**What happened:** Israel's security cabinet approved an initial pilot of the International Stabilization Force in Gaza. The Prime Minister's Office described its mission as “to disarm Hamas.” The decision follows a July approval that Israel later suspended, according to [Axios](https://www.axios.com/2026/11/29/israel-approves-deployment-gaza-international-force). No physical entry, troop count, deployment map or rules of engagement was verified by cutoff.
+**What happened:** President Donald Trump [told Axios](https://www.axios.com/2026/11/30/trump-netanyahu-iran-strikes-new-government) that Israel should first learn who will form Iran's government before considering a strike. AP separately [reported](https://apnews.com/article/28df857a8d51388d7fc00c06fbdd1bd7), citing two unnamed officials from Middle Eastern countries, that Prime Minister Benjamin Netanyahu had sought U.S. backing for a near-term operation and backed off after Washington objected. The first proposition is direct and verified; the second is consequential but unconfirmed.
 
 **Why it matters:**
 
-- Israeli permission was a key block in the U.S.-backed transition plan; the cabinet has now removed that political barrier for a pilot.
-- Disarmament is the hardest part of the plan. A force that lacks coercive authority, local legitimacy or contributing states willing to accept risk may change the paperwork without changing control on the ground.
-- The force is supposed to operate alongside Palestinian governance and police structures. A disarmament-only public frame could clash with the wider sequencing needed for a durable transfer of authority.
+- U.S. intelligence, logistics, air defence, diplomacy, and escalation management affect the cost of a large Israeli operation even if Israel can act alone.
+- A public U.S. sequencing objection raises the near-term political cost of striking during Iran's uncertain transition.
+- This is not a permanent veto. Trump's words leave open what Washington would support after a new Iranian government forms.
 
-**Context:** U.N. Security Council Resolution 2803 authorized the force and a Palestinian technocratic administration. A [November 17 Board of Peace report](https://static-cdn.toi-media.com/www/uploads/2026/11/BoPNov2026reportUNSC.pdf) said neither the force nor the Gaza administration had deployed as of November 16 because implementation decisions remained. The report is a primary institutional record, but the Board of Peace is also an interested implementing body.
+**Context:** A related Israeli report alleged internal pressure for an imminent strike without U.S. participation; Netanyahu's office rejected that account. No inspected source provided an on-record confirmation, target set, attack date, or formal request.
 
 **Watch next:**
 
-- Verified units crossing into Gaza, named contributors and a public command structure.
-- Rules of engagement, Israeli deconfliction and the force's geographic footprint.
-- Entry of the Palestinian technocratic administration or police.
-- Hamas's response and independently observed weapons surrender—not another statement of intent.
+- Who forms Iran's government and how Washington describes its policy afterward.
+- Israeli force posture, U.S. regional air-defence moves, senior travel, and any on-record evidence of a strike request.
 
-**Confidence:** High on cabinet authorization; low-to-medium on physical deployment or mission success.
+**Confidence:** High on Trump's public position; Low on the alleged request and retreat
 
-### 3. Netanyahu and Eisenkot fail to turn a rotation offer into unity
+### 2. A new defence bank gets signatures, not yet firepower
 
-**What happened:** Netanyahu and Eisenkot held a two-hour meeting that ended without agreement. No additional meeting was planned in the inspected report. Eisenkot returned to trying to build a government without Netanyahu, but neither side had independently secured the 61 seats needed in the 120-member Knesset. [Associated Press](https://apnews.com/article/israel-netanyahu-eisenkot-elections-ab7a16233495af365228392d626d5dfb)
+**What happened:** Albania, Belgium, Canada, Greece, Latvia, Luxembourg, Romania, Türkiye, and Ukraine [signed the founding Articles](https://www.canada.ca/en/department-finance/news/2026/11/minister-champagne-signs-the-articles-of-agreement-to-establish-the-dsrb-and-strengthens-economic-ties-with-europe.html) of the Defence, Security and Resilience Bank. Canada will host its headquarters, Luxembourg a European hub, and Lithuania intends to join after internal steps. The design has **€100 billion in authorized capital**, a target AAA rating, and a 2027 operating target. Reuters [reported](https://www.investing.com/news/economy-news/global-defence-bank-launched-as-other-nations-given-extra-time-to-join-5056390) a little over €4 billion initially pledged toward a €20 billion paid-in goal.
 
 **Why it matters:**
 
-- Netanyahu's offer to let Eisenkot serve first created a real bargaining route; its first test failed.
-- The value of Arab-led, ultra-Orthodox and other pivotal parties rises as Eisenkot tries to complete his arithmetic.
-- Leadership change and policy change are different. A coalition built mainly to replace Netanyahu could still split on Gaza, Iran, conscription and institutional investigations.
+- A highly rated multilateral lender could lower financing costs for governments, smaller defence firms, production capacity, and resilient supply chains.
+- Pooling demand and financing could help states buy at a scale their annual budgets cannot support.
+- The gap between authorization, paid-in capital, borrowing, and actual lending is the whole story. €100 billion is not cash available today.
 
-**Context:** The meeting narrows the unity route for now; it does not permanently close it. Political talks can restart. Nor does the timing prove Netanyahu's private motive: preserving power, seeking stability and splitting an opposing bloc are compatible incentives.
+**Context:** The [transition phase](https://gouvernement.lu/en/gouvernement/gilles-roth/actualites.gouvernement2024%2Bfr%2Bactualites%2Btoutes_actualites%2Bcommuniques%2B2026%2B11-novembre%2B30-frieden-roth-dbrs.html) still has to bring the Articles into force, open offices, hire staff, appoint management, secure a rating, and define lending rules. Additional founding members can join through January 31, 2027.
 
 **Watch next:**
 
-- Signed coalition agreements totaling at least 61 seats.
-- A common programme and portfolio allocation.
-- A confidence vote, the only clean test of who can govern.
-- Whether a new government keeps or reverses the Gaza-force decision.
+- Ratifications, capital-call schedules, credit rating, eligible assets, and the first approved project.
+- Whether a major European economy joins; that would say more about scale than another authorized-capital headline.
 
-**Confidence:** High on the meeting outcome; low on the next government.
+**Confidence:** High on the founding terms; Medium on eventual capability
 
-### 4. Xi invites Kim for a state visit with no date or bargain attached
+### 3. UN maps Russia's occupied-Ukraine property ratchet
 
-**What happened:** Chinese and North Korean state media announced that Kim Jong Un will visit China at Xi Jinping's invitation. Xinhua classified it as a state visit—the first China trip at that protocol level since Kim took power. China's Foreign Ministry said Xi would hold a welcome ceremony, talks and a banquet. Neither government announced a date or agenda. [Associated Press](https://apnews.com/article/north-korea-china-kim-jong-un-xi-jinping-d9b01e30b718a21fc57fc0971faea288)
+**What happened:** A UN Human Rights Monitoring Mission [fact sheet released November 30](https://ukraine.ohchr.org/en/Illegal-confiscation-of-property-in-occupied-territory-of-Ukraine), covering evidence through October 15, found more than **56,400 unique addresses** listed as potentially “ownerless” in occupied parts of Donetsk, Kherson, Luhansk, and Zaporizhzhia. That is an at-risk count. The mission separately documented **at least 6,500 properties transferred through court proceedings**, including more than 2,200 in Mariupol.
 
 **Why it matters:**
 
-- The protocol upgrade signals that both leaders want to display priority and access, even before they reveal substance.
-- Closer China trade or financial access could give Pyongyang more options alongside its relationship with Russia; Beijing could gain another channel into nuclear and U.S. diplomacy.
-- Those are bargaining mechanisms, not outcomes. No aid, sanctions, energy, weapons or nuclear agreement was announced.
+- Displaced owners can be required to appear within 30 days with Russian citizenship and property documents—conditions many cannot safely meet.
+- A simplified framework effective in 2026 allows transfers without a court decision, making the process faster and harder to monitor.
+- Lost housing can obstruct return and load any future settlement with restitution, compensation, and competing-occupancy disputes.
 
-**Context:** A recently opened New Yalu River Bridge can handle heavy cargo and is expected to support continuous two-way traffic, according to the same report. That creates logistical capacity; it does not prove a trade expansion or sanctions exception.
+**Context:** The UN [calls the system unlawful](https://ukraine.un.org/en/326834-more-56400-ukrainian-homes-occupied-territory-are-risk-confiscations-russia) under international humanitarian law. Its public-data limits cut both ways: the 56,400 figure cannot be called completed confiscations, while the 6,500 court cases are not a complete total because newer non-judicial transfers and informal seizures are harder to see.
 
 **Watch next:**
 
-- Visit dates, delegation and signed documents.
-- Border freight, energy flows and banking arrangements.
-- Joint language on nuclear weapons, Russia, sanctions and the United States.
-- Any measurable change in North Korean military support to Russia.
+- Evidence of non-judicial transfers and allocation of homes to Russian citizens.
+- Ukrainian claims registries, sanctions, and any restitution mechanism tied to future negotiations.
 
-**Confidence:** High on the state-visit announcement; low on its substance or effects.
+**Confidence:** High on the documented rules and counts; Medium on the full scale and long-term effects
 
-### 5. OPEC+ settles a capacity process and punts on 2027 barrels
+### 4. Rebels reportedly seize a town on the approach to Uvira
 
-**What happened:** OPEC+ participants endorsed a maximum-sustainable-production-capacity assessment as a reference for determining 2027 production baselines. Some states requested more work with independent consultants through March. The group deferred required production levels until its June 6, 2027 meeting—or an earlier decision if market conditions allow. [OPEC communique](https://www.opec.org/pr-detail/628-29-november-2026.html)
+**What happened:** Residents cited by AP and a local witness and senior rebel source cited by Reuters said the Congo River Alliance/FRN, which includes Rwanda-backed M23, took Luvungi on November 30. AP [described civilian flight](https://apnews.com/article/738449e8ff9db1deac9edf910e26e348); Reuters [placed the town](https://www.investing.com/news/world-news/rebels-take-key-town-in-eastern-congo-in-renewed-push-against-army-5056076) roughly 65 kilometres north of government-held Uvira and reported people gathering at the Burundi border. The Congolese military had not confirmed the loss in the inspected reporting.
 
 **Why it matters:**
 
-- Capacity assessments shape each producer's claim on future quota shares even when no new output level is set.
-- Deferring volumes preserves flexibility amid war, disrupted shipping and volatile prices.
-- The unresolved consultant work shows that distributional bargaining continues beneath the appearance of consensus.
+- Luvungi's importance is geographic: a sustained rebel position could pressure movement toward Uvira and a cross-border route into Burundi.
+- Civilian flight can quickly turn a tactical advance into a regional humanitarian and political problem.
+- Durable control is the threshold. A raid or short-lived entry would matter much less than a consolidated position.
 
-**Context:** The meeting did **not** adopt a new 2027 cut, increase or full target schedule. [AP](https://apnews.com/article/e5c80bd54ebd8c28e051ccdc209a0baa) correctly reports that major producers ended the meeting without disclosing 2027 production targets. Capacity, baselines and required production levels are three different things.
+**Context:** AP and Reuters provide separate reporting chains and multiple local sources, which is better than one belligerent's claim. They do not provide official confirmation, geolocated proof, force strength, or evidence that Uvira is the next target.
 
 **Watch next:**
 
-- Which states contest the assessment and what changes by March.
-- Compliance with current voluntary adjustments and physical export data.
-- An early ministerial meeting triggered by market disruption.
-- Final 2027 baselines and the later volume decision.
+- Geolocated evidence, road access, a Congolese military response, and whether FRN/M23 consolidates or moves south.
+- Burundi border flows and any expansion of Burundian involvement.
 
-**Confidence:** High on the procedural decision; medium on quota politics and market effects.
+**Confidence:** Medium
+
+### 5. Washington tells U.S. firms that China risk has worsened—but adds no sanctions
+
+**What happened:** The State Department, Department of Homeland Security, and U.S. Trade Representative issued a [joint advisory](https://www.pubt.io/view/095C7C8641E73C39BA46DA7471FB17EA16DDB944) warning that six Chinese legal measures create greater exposure for U.S. companies. The listed risks include conflicts between U.S. and Chinese law, interference with supply-chain diversification, property and intellectual-property exposure, and executive travel. The advisory imposed **no new sanction, prohibition, or legal ban**, and the cited Chinese measures were enacted earlier in 2026. [AP](https://apnews.com/article/15c8a251dd64e1de31eb6e3f72e9b8a0) and [Reuters](https://www.investing.com/news/economic-indicators/us-issues-advisory-saying-china-is-riskier-for-business-5056654) independently confirmed the release and its scope.
+
+**Why it matters:**
+
+- Formal guidance can change board risk models, insurance, staff travel, data architecture, and supplier choices without a new legal restriction.
+- Competing U.S. and Chinese obligations raise the cost of remaining integrated in both systems.
+- The practical effect is not yet established. Companies may exit, diversify, localize compliance, or change little.
+
+**Context:** The risk categories are U.S. government assessments made in a strategic competition. The new event is Washington's sharper warning, not new Chinese legislation or proof that every warned-of harm has occurred.
+
+**Watch next:**
+
+- Corporate disclosures, new travel or data controls, supplier shifts, and Chinese enforcement.
+- Whether Beijing offers reassurance, retaliates, or uses the cited laws against a prominent firm.
+
+**Confidence:** High on what the advisory does; Medium on its commercial effect
+
+### 6. Canada confirms access to its export-permit system; breach scope remains unknown
+
+**What happened:** Canada disclosed unauthorized activity across federal networks and said the activity apparently used automated or AI-enabled tools. Global Affairs Canada separately detected unauthorized access to **NEXCOL**, its online export-permit application system, on November 25 and restored it on November 28. [AP](https://apnews.com/article/6414f4539cba0da4a2fa724f6e36a37) and [Reuters](https://www.investing.com/news/economy-news/canada-detects-aienabled-cyber-intrusion-may-take-public-websites-offline-5057294) reported planned temporary website outages for emergency patching. No attacker or data-loss scope was established.
+
+**Why it matters:**
+
+- Export-control applications can contain information about firms, products, destinations, and licensing decisions.
+- Access to those records would be strategically useful—but access and theft are not the same, and no exfiltration is public.
+- The operational response shows a real federal security problem even if the “AI-enabled” label proves less novel than the headlines suggest.
+
+**Context:** Canada's Cyber Centre [says](https://www.cyber.gc.ca/en/news-events/cyber-threat-actors-increasingly-use-automated-ai-enabled-tools-cyber-attacks) current tools automate or accelerate parts of an intrusion while humans still choose targets and objectives. It has not attributed the relevant activity, and the public record does not explicitly tie every affected system to one actor.
+
+**Watch next:**
+
+- Forensic scope, breach notices, partner notifications, attribution, and evidence of data exfiltration.
+- Any sustained delay to export licensing or remediation across other federal systems.
+
+**Confidence:** High on the unauthorized access and response; Low on actor, method, and consequences
 
 ## RAPID FIRE
 
-- **Sudan's army has momentum in Kordofan, but this is an accumulated November trend—not a fresh 30-hour breakthrough.** AP reports senior RSF defections and cites ACLED for more than 30 localities retaken by the army and allies this month. The RSF remains capable: it took Bau and pushed toward Damazin in Blue Nile. “Balance shifting” is supportable; “RSF collapse” is not. [Associated Press](https://apnews.com/article/sudan-war-rsf-defections-genocide-9d7176b0cfeef0ddb0e668709f8f6488)
-- **The Iran-Starlink story became more contested, not more certain.** The [Washington Post](https://www.washingtonpost.com/national-security/2026/11/28/iran-used-elon-musks-starlink-internet-satellite-system-attack-us/) cites four anonymous sources for Iranian military use; the Pentagon disputes the described report trail, and SpaceX says it has no evidence. In the [press-gaggle transcript](https://rollcall.com/factbase/trump/transcript/donald-trump-press-gaggle-after-marine-one-arrival-november-29-2026/), Trump said Iranian use was possible; he did not confirm it. No public device, network or named-attack evidence resolves it.
-- **China's official manufacturing PMI stayed below 50 for a second month.** The index edged from 49.3 to 49.4, while high-tech manufacturing registered 50.9 and equipment manufacturing 50.3. The mixed diffusion indexes do not support “all Chinese manufacturing contracted.” [Associated Press](https://apnews.com/article/21710f07118ff4fbe4eb261eff941948)
-- **The ICC's annual governance meeting opens under direct U.S. pressure.** The Assembly of States Parties runs November 30-December 7 in The Hague after relocation from New York. AP reports 13 current and former court staff under U.S. sanctions; the run did not establish that sanctions formally caused the venue change. [ICC notice](https://www.icc-cpi.int/news/twenty-fifth-session-assembly-states-parties-be-held-hague) [Associated Press](https://apnews.com/article/7a064d2a7f458974bceaf5dbd83f6063)
+- **Gaza force still lacks a start date:** Israel named Morocco and Uganda as contributors to an initial International Stabilization Force pilot, but no entry date, size, command arrangement, or rules of engagement were announced. Board of Peace chief Nickolay Mladenov blamed both Israel and Hamas for delays; Israel disputed his account and blamed Hamas. [AP](https://apnews.com/article/ad677780bf755628174b988c788afc92) [UN meeting record](https://main.un.org/securitycouncil/en/events/10279th-meeting-middle-east)
+- **Gagauzia reports a preliminary winner:** With all 67 local reports counted, Alexandr Stoianoglo had 58.71% to 41.29%, on 33.65% turnout. The former Moldovan prosecutor general and national rival of President Maia Sandu says he supports Moldova's EU bid; the result was not yet final at the cutoff. [IPN](https://ipn.md/en/alexandr-stoianoglo-has-won-the-election-for-governor-of-gagauzia/) [AP](https://apnews.com/article/dff549bc635fffd7a73293bc74ffe372)
+- **U.S. strike kills six in the Caribbean:** SOUTHCOM [released a ten-second video](https://www.dvidshub.net/video/1031361/lethal-kinetic-strike-november-30-2026) and said it struck a go-fast vessel, killing six. It provided no names, group, cargo evidence, precise location, or public intelligence supporting its “narco-terrorist” label.
+- **Saudi coalition alleges another Houthi drone attack:** The coalition said a Houthi drone caused a limited fire at a private gas station in Khamis Mushait, with no casualties or operational impact. [Reuters](https://www.internazionale.it/ultime-notizie-reuters/2026/11/30/saudi-led-coalition-says-yemen-s-houthis-attacked-gas-facility) and Arab News relied on that same coalition source; no Houthi claim or independent attribution was available.
+- **Ukraine security talks produce planning, not a guarantee:** President Volodymyr Zelenskyy met NATO's Supreme Allied Commander Europe and EU foreign-policy advisers about security guarantees and postwar reconstruction. [No binding package, force level, or deadline was announced](https://apnews.com/article/8cc882d6e15214e161dbd3990936a6f3).
 
 ## CONTESTED CLAIMS / NARRATIVES
 
-### Israel has deployed a force that will disarm Hamas
+### Israel asked Washington to back an imminent Iran strike
 
-**Who is making it:** Strong readings of the cabinet's “initial deployment” announcement.
-**Evidence supporting it:** Israel approved a pilot and assigned Hamas disarmament as the public mission; the wider force already has a Security Council-backed framework.
-**Evidence against / missing:** No physical entry, unit list, rules of engagement, map, weapons transfer or achieved disarmament was verified by cutoff.
-**Assessment:** **Qualified / misleading.** Authorization is established; entry and success are not.
+**Who is making it:** Two unnamed officials from Middle Eastern countries cited by AP.
+**Evidence supporting it:** AP says both officials had knowledge of the matter; Trump's direct statement independently confirms opposition to striking before Iran's next government forms.
+**Evidence against / missing:** No formal request, target, date, on-record U.S. confirmation, or on-record Israeli confirmation. Netanyahu's office denied a related account of internal pressure for an imminent unilateral operation.
+**Assessment:** Unclear. The U.S. sequencing position is confirmed; the specific request and retreat are not.
 
-### Vox is already in Spain's government
+### SOUTHCOM proved the six dead were “narco-terrorists”
 
-**Who is making it:** Commentary that converts the PP-Vox majority into a completed coalition.
-**Evidence supporting it:** PP and Vox have a provisional 184 seats together, enough for an investiture.
-**Evidence against / missing:** No coalition agreement, cabinet or investiture existed at cutoff.
-**Assessment:** **Premature / unsupported.** Vox has leverage and a viable path to power, not verified office.
+**Who is making it:** U.S. Southern Command.
+**Evidence supporting it:** SOUTHCOM says confirmed intelligence linked the vessel to trafficking and published video of the strike.
+**Evidence against / missing:** No public identities, affiliation, cargo, location, intelligence basis, or evidence of an imminent threat. The video shows a strike, not the target's legal or factual status.
+**Assessment:** Unsupported in the public evidence.
 
-### Iran used Starlink to direct drone attacks on U.S. forces
+### A Houthi drone hit the Saudi gas station
 
-**Who is making it:** The Washington Post, citing four anonymous people familiar with operations.
-**Evidence supporting it:** Multiple anonymous sources describe military communications and drone oversight; one describes a classified CENTCOM update.
-**Evidence against / missing:** No telemetry, terminal identifiers, declassified report or named-attack linkage is public. The Pentagon disputes the described report trail, and SpaceX denies having evidence. Those responses do not all address the same atomic proposition.
-**Assessment:** **Disputed / unclear.** The reporting is serious but not independently established.
-
-### The RSF is collapsing across Sudan
-
-**Who is making it:** Strong interpretations of army gains and commander defections.
-**Evidence supporting it:** The army and allies retook territory in Kordofan, and senior RSF figures defected.
-**Evidence against / missing:** The RSF still controls its Darfur base, retains operational capacity and advanced in Blue Nile. No complete force-strength or logistics audit was inspected.
-**Assessment:** **Unsupported as a national claim.** Localized pressure and cohesion problems are supported.
-
-### OPEC+ adopted new 2027 production targets
-
-**Who is making it:** Market shorthand around the scheduled ministerial meeting.
-**Evidence supporting it:** OPEC+ endorsed a capacity assessment that will inform future baselines.
-**Evidence against / missing:** The official communique explicitly defers required production levels until June or an earlier meeting.
-**Assessment:** **False.** It advanced the baseline process; it did not set 2027 volumes.
+**Who is making it:** Saudi-led coalition spokesperson.
+**Evidence supporting it:** The coalition reported the cause and a limited fire.
+**Evidence against / missing:** No Houthi claim, independently verified imagery, debris assessment, or separate attribution. Multiple articles repeat one provenance chain.
+**Assessment:** Plausible but unverified.
 
 ## UPCOMING EVENTS
 
-- **2026-11-30:** Rodrigo Duterte's ICC trial opens at 10:00 The Hague time. The crimes-against-humanity counts are charges to be tested at trial, not convictions. [International Criminal Court](https://www.icc-cpi.int/news/opening-duterte-trial-30-november-2026-practical-information)
-- **2026-11-30:** The first Review Conference of the Treaty on the Prohibition of Nuclear Weapons opens in New York and runs through December 4. Watch for an outcome on treaty implementation rather than symbolic restatements alone. [U.N. General Assembly Resolution 80/54](https://digitallibrary.un.org/record/4095930/files/A_RES_80_54-EN.pdf)
-- **2026-11-30:** EU trade ministers meet on EU-U.S. trade, economic security and diversification; USTR Jamieson Greer is scheduled to join by video. [Council of the EU](https://www.consilium.europa.eu/en/meetings/fac/2026/11/30/)
-- **2026-11-30:** The ICC Assembly of States Parties begins its session in The Hague, running through December 7, with budget, judges and institutional protection under scrutiny. [International Criminal Court](https://www.icc-cpi.int/news/twenty-fifth-session-assembly-states-parties-be-held-hague)
-- **2026-12-02:** NATO foreign ministers meet in Brussels, including a NATO-Ukraine Council session. [NATO](https://www.nato.int/en/news-and-events/events/event-programmes/2026/12/meeting-of-nato-ministers-of-foreign-affairs)
-- **2026-12-02:** New Zealand's deadline for judicial-recount applications expires. [Elections New Zealand](https://elections.nz/media-and-news/2026/2026-general-election-official-results)
-- **2026-12-03:** If no recount application intervenes, New Zealand's Electoral Commission will return the writ and allocate list seats. [Elections New Zealand](https://elections.nz/media-and-news/2026/2026-general-election-official-results)
-- **2026-12-04:** The TPNW Review Conference is scheduled to close, testing whether states can agree practical implementation steps. [U.N. conference information](https://indico.un.org/event/1021647/)
+- **2026-12-01:** EU foreign and development ministers meet in Brussels with [Sudan, Gaza before winter, development policy, and African access to finance](https://www.consilium.europa.eu/it/press/press-releases/2026/11/30/media-advisory-foreign-affairs-council-development-of-1-december-2026/) on the agenda.
+- **2026-12-02:** NATO foreign ministers meet in Brussels. The [official pre-meeting advisory](https://www.nato.int/en/news-and-events/events/media-advisories/2026/11/13/meeting-of-nato-ministers-of-foreign-affairs) confirms the date; watch allied language on Ukraine, burden-sharing, and force posture.
+- **2026-12-02 to 2026-12-03:** The ICC Assembly of States Parties holds its ministerial segment during a session focused on the court's budget, cooperation, non-cooperation, and six judicial elections. [ICC session notice](https://www.icc-cpi.int/news/25th-session-assembly-states-parties-opens-hague)
+- **2026-12-04:** The first Review Conference of the Treaty on the Prohibition of Nuclear Weapons is scheduled to close at 18:00 New York time. [UN event record](https://indico.un.org/event/1021647/)
+- **2026-12-05:** The Gambia holds its presidential election after a campaign ending December 3 and a cooling-off day on December 4. The election commission [accepted nine candidates](https://iec.gm/presidential-election-2026-status-of-nomination-of-candidates-media-briefing/) and [lists December 5 as election day](https://iec.gm/electoral-calendar-2026-2027/).
+- **2026-12-07:** The ICC Assembly of States Parties' 25th session is scheduled to close in The Hague; watch the adopted budget, cooperation measures, and judicial election results. [ICC session notice](https://www.icc-cpi.int/news/25th-session-assembly-states-parties-opens-hague)
+- **2026-12-08:** Saxony-Anhalt's state parliament meets at 09:30 to elect a minister-president, with AfD candidate Ulrich Siegmund and Left candidate Eva von Angern formally proposed. [Landtag notice](https://www.landtag.sachsen-anhalt.de/artikel/wahl-des-ministerpraesidenten-am-8-dezember-2026)
 
 ## SHOW FODDER
 
-### Does Spain's majority create a mandate—or a bargaining market?
+### Is Trump's Iran-strike objection a real constraint or just a short delay?
 
-**Central question:** How much of Spain's next direction did voters decide, and how much will PP and Vox decide behind closed doors?
-**Competing interpretations:** One view sees a clear right-wing mandate after eight years of Sánchez. The other sees a seat majority that leaves programme, cabinet and the price of Vox support unresolved.
-**Key fact:** PP and Vox have 184 provisional seats against a 176 threshold, but no coalition agreement or investiture was verified.
-**Bad argument to avoid:** “The result proves Spain has already adopted Vox's foreign-policy agenda.” Arithmetic creates leverage; policy needs terms and acts.
+**Central question:** How much does Israel's freedom of action depend on U.S. support, and does Washington object to the operation or only its timing?
+**Competing interpretations:** One reading is that Trump imposed a meaningful brake during an unstable Iranian transition. The other is that he merely asked Israel to wait, preserving the same option once Tehran's government is known.
+**Key fact:** Trump's direct statement establishes a sequencing objection; it does not establish that the U.S. stopped a specific attack.
+**Bad argument to avoid:** “Israel was hours from war and Trump vetoed it.” The public evidence does not show that.
 
-### Can a Gaza disarmament force work before its authority is defined?
+### Can a defence bank create weapons before governments create orders?
 
-**Central question:** Is Israel's pilot approval the missing step toward a Palestinian transition, or permission for a mission that contributing states may be unable or unwilling to execute?
-**Competing interpretations:** Approval can unlock a stalled U.N.-backed structure and provide security for governance. It can also produce a small symbolic presence trapped between Israeli control, Hamas weapons and unclear local legitimacy.
-**Key fact:** The cabinet authorized the pilot, but no physical entry, force size or rules of engagement was verified by cutoff.
-**Bad argument to avoid:** “Peacekeepers were approved, so Hamas will be disarmed.” Mission statements are not capabilities or outcomes.
+**Central question:** Is the DSRB a serious capacity tool or an elegant way to announce money that is not there yet?
+**Competing interpretations:** A AAA-rated multilateral lender could unlock long-term capital for production and smaller states. Or it could remain a thinly capitalized institution without large members, firm orders, or useful lending terms.
+**Key fact:** €100 billion is authorized capital; Reuters reports a little over €4 billion initially pledged toward a €20 billion paid-in goal.
+**Bad argument to avoid:** “Europe just created a €100 billion defence fund.” It did not.
 
-### Who controls a private communications network in wartime?
+### Are property rules making occupation harder to reverse than front-line maps show?
 
-**Central question:** What evidence and governance should be required when a commercial satellite network becomes critical infrastructure for allies, the U.S. military and alleged adversary operations?
-**Competing interpretations:** The Post's multi-source account points to a real control failure; the missing telemetry and direct denials leave the core claim unproved. Both can be true: the governance risk can be serious even while this specific allegation remains unresolved.
-**Key fact:** Affirmative reporting traces to anonymous sources; the public record contains no terminal or network evidence tying Iranian use to a named attack.
-**Bad argument to avoid:** “The Pentagon denied the report, therefore Iran could not have used Starlink.” A denial about one report's trail does not settle every underlying-use proposition.
+**Central question:** Does systematic transfer of displaced owners' homes create a durable political fact even if territory changes hands later?
+**Competing interpretations:** The rules can block return, redistribute assets, and create new stakeholders. But titles can be challenged, records reconstructed, and restitution negotiated; the evidence does not prove irreversibility.
+**Key fact:** More than 56,400 addresses were listed as potentially ownerless, while at least 6,500 court transfers were documented; newer non-judicial transfers are less visible.
+**Bad argument to avoid:** “The UN says Russia has already confiscated 56,400 homes.” That confuses an at-risk list with completed transfers.
