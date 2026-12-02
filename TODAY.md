@@ -1,192 +1,226 @@
-# GEOPOLITICS DAILY - 2026-12-01
+# GEOPOLITICS DAILY - 2026-12-02
 
-**Research cutoff:** 2026-12-01 02:00:00 America/New_York
-**Research window:** approximately 2026-11-29 20:00:00 through 2026-12-01 02:00:00 America/New_York
+**Research cutoff:** 2026-12-02 02:00:00 America/New_York
+**Research window:** approximately 2026-11-30 20:00:00 through 2026-12-02 02:00:00 America/New_York
 
 ## BLUF
 
-- **Trump put a public brake on an Israeli strike against Iran—for now.** He said Israel should wait until Iran's next government is known. That is a verified sequencing objection, not proof that Washington stopped a specific operation or opposes one later.
-- **Nine states signed the founding agreement for a new defence bank.** The DSRB is designed around €100 billion in authorized capital, but it is not yet operational and reportedly has only a little over €4 billion pledged toward a €20 billion paid-in target.
-- **A UN investigation exposed how occupation is becoming a property system.** More than 56,400 Ukrainian homes have been listed as potentially “ownerless”; at least 6,500 properties were documented as transferred through courts. Those are different denominators.
-- **Rwanda-backed rebels reportedly took Luvungi in eastern Congo.** Multiple local source chains support the report, but durable control is unconfirmed. The town matters because it lies on the approach to Uvira near Burundi.
-- **Two strategic-risk warnings landed without clear attribution or consequences.** Washington told U.S. firms that Chinese law has made operating in China riskier, while Canada disclosed unauthorized access to its export-permit system and a broader intrusion apparently involving automated or AI-enabled tools.
+- **NATO has an interception problem, not just a messaging problem.** Three Russian Kh-101 missiles fell inside Poland; NATO moved an AWACS aircraft forward and may add assets, but allies still do not agree on intercepting threats over Ukraine.
+- **Trump publicly said Washington is no longer seeking an Iran agreement.** That is a clear public posture while he resists an immediate Israeli strike. It does not prove all backchannels are closed—or that Israel was literally one step from attacking.
+- **Israel may be close to changing governments, but the votes are not locked.** Gadi Eisenkot finished deals inside his 48-seat bloc and still needs outside support or abstentions to beat Benjamin Netanyahu's 53-seat bloc.
+- **A UN investigation created a serious Lebanon accountability record.** OHCHR says it has reasonable grounds to believe Israeli forces committed war crimes and crimes against humanity and Hezbollah committed war crimes. This is not a court judgment.
+- **Two democratic systems are rewriting important rules.** India's lower house advanced a huge representation package; Congress sent a sweeping U.S. permitting and grid bill to the president. Neither package's promised outcomes are established.
 
 ## MAJOR DEVELOPMENTS
 
-### 1. Trump tells Israel to wait before striking Iran
+### 1. NATO still has no agreed answer for missiles approaching allied territory
 
-**What happened:** President Donald Trump [told Axios](https://www.axios.com/2026/11/30/trump-netanyahu-iran-strikes-new-government) that Israel should first learn who will form Iran's government before considering a strike. AP separately [reported](https://apnews.com/article/28df857a8d51388d7fc00c06fbdd1bd7), citing two unnamed officials from Middle Eastern countries, that Prime Minister Benjamin Netanyahu had sought U.S. backing for a near-term operation and backed off after Washington objected. The first proposition is direct and verified; the second is consequential but unconfirmed.
-
-**Why it matters:**
-
-- U.S. intelligence, logistics, air defence, diplomacy, and escalation management affect the cost of a large Israeli operation even if Israel can act alone.
-- A public U.S. sequencing objection raises the near-term political cost of striking during Iran's uncertain transition.
-- This is not a permanent veto. Trump's words leave open what Washington would support after a new Iranian government forms.
-
-**Context:** A related Israeli report alleged internal pressure for an imminent strike without U.S. participation; Netanyahu's office rejected that account. No inspected source provided an on-record confirmation, target set, attack date, or formal request.
-
-**Watch next:**
-
-- Who forms Iran's government and how Washington describes its policy afterward.
-- Israeli force posture, U.S. regional air-defence moves, senior travel, and any on-record evidence of a strike request.
-
-**Confidence:** High on Trump's public position; Low on the alleged request and retreat
-
-### 2. A new defence bank gets signatures, not yet firepower
-
-**What happened:** Albania, Belgium, Canada, Greece, Latvia, Luxembourg, Romania, Türkiye, and Ukraine [signed the founding Articles](https://www.canada.ca/en/department-finance/news/2026/11/minister-champagne-signs-the-articles-of-agreement-to-establish-the-dsrb-and-strengthens-economic-ties-with-europe.html) of the Defence, Security and Resilience Bank. Canada will host its headquarters, Luxembourg a European hub, and Lithuania intends to join after internal steps. The design has **€100 billion in authorized capital**, a target AAA rating, and a 2027 operating target. Reuters [reported](https://www.investing.com/news/economy-news/global-defence-bank-launched-as-other-nations-given-extra-time-to-join-5056390) a little over €4 billion initially pledged toward a €20 billion paid-in goal.
+**What happened:** Polish prosecutors say three Russian-produced Kh-101 cruise missiles fell in southeastern Poland on November 20, about 35 kilometres from allied exercises. NATO Secretary General Mark Rutte said the alliance has since [forward-deployed an AWACS aircraft and is examining additional assets](https://nato.int/en/news-and-events/events/transcripts/2026/12/01/pre-ministerial-press-conference-by-the-nato-secretary-general). He also said there is **no allied consensus** on shooting Russian missiles or drones down over Ukraine. [AP reports](https://apnews.com/article/nato-poland-missiles-russia-ukraine-war-shootdown-b751ea532fdf05c091c37fc63a3) that Poland called the incident a probable intentional provocation; the public evidence inspected establishes origin and impact, not Russian intent.
 
 **Why it matters:**
 
-- A highly rated multilateral lender could lower financing costs for governments, smaller defence firms, production capacity, and resilient supply chains.
-- Pooling demand and financing could help states buy at a scale their annual budgets cannot support.
-- The gap between authorization, paid-in capital, borrowing, and actual lending is the whole story. €100 billion is not cash available today.
+- NATO's guarantee begins at allied territory, but an inbound weapon can cross the border before political agreement or an interceptor arrives.
+- Extra sensors and interceptors can reduce the technical gap; they do not answer who may engage a weapon over Ukraine.
+- Poland's defence minister separately [promised to recommend immediate help](https://www.investing.com/news/world-news/poland-to-provide-immediate-support-if-nato-eastern-flank-attacked-defence-minister-says-5058889) to an attacked eastern-flank ally even if NATO did not mobilize immediately. He announced political intent, not a public standing troop plan.
 
-**Context:** The [transition phase](https://gouvernement.lu/en/gouvernement/gilles-roth/actualites.gouvernement2024%2Bfr%2Bactualites%2Btoutes_actualites%2Bcommuniques%2B2026%2B11-novembre%2B30-frieden-roth-dbrs.html) still has to bring the Articles into force, open offices, hire staff, appoint management, secure a rating, and define lending rules. Additional founding members can join through January 31, 2027.
+**Context:** Russia could have intended a provocation, but malfunction, navigation error, electronic interference, or other spillover remain possible on the public record. Treating ambiguity as certainty would make escalation management worse.
 
 **Watch next:**
 
-- Ratifications, capital-call schedules, credit rating, eligible assets, and the first approved project.
-- Whether a major European economy joins; that would say more about scale than another authorized-capital headline.
+- SACEUR's additional deployments and changes to Polish air-defence posture.
+- Public route, guidance, target, or command evidence that clarifies intent.
+- Any actual Polish-Baltic rapid-response agreement with forces and authority attached.
 
-**Confidence:** High on the founding terms; Medium on eventual capability
+**Confidence:** High on the impacts and NATO response; Low on intent
 
-### 3. UN maps Russia's occupied-Ukraine property ratchet
+### 2. Trump says Washington is not looking for an Iran agreement
 
-**What happened:** A UN Human Rights Monitoring Mission [fact sheet released November 30](https://ukraine.ohchr.org/en/Illegal-confiscation-of-property-in-occupied-territory-of-Ukraine), covering evidence through October 15, found more than **56,400 unique addresses** listed as potentially “ownerless” in occupied parts of Donetsk, Kherson, Luhansk, and Zaporizhzhia. That is an at-risk count. The mission separately documented **at least 6,500 properties transferred through court proceedings**, including more than 2,200 in Mariupol.
+**What happened:** Trump told reporters, “We don't think we need an agreement any longer” and “We're not looking for an agreement in any way, shape, or form.” In the same appearance, he said he and Israeli opposition leader Gadi Eisenkot were aligned on preventing an Iranian nuclear weapon. [AP carries the direct remarks](https://apnews.com/article/trump-israel-eisenkot-iran-858cc414150f2b9197cdc28c7e804a08). Washington is also resisting renewed Israeli action before Israel forms a government.
 
 **Why it matters:**
 
-- Displaced owners can be required to appear within 30 days with Russian citizenship and property documents—conditions many cannot safely meet.
-- A simplified framework effective in 2026 allows transfers without a court decision, making the process faster and harder to monitor.
-- Lost housing can obstruct return and load any future settlement with restitution, compensation, and competing-occupancy disputes.
+- The public U.S. position narrows the visible path from military restraint to a durable settlement.
+- If Tehran believes delay cannot produce a bargain, it has less incentive to preserve one.
+- Israel may read Washington's objection as a timing constraint tied to government formation—not a permanent veto.
 
-**Context:** The UN [calls the system unlawful](https://ukraine.un.org/en/326834-more-56400-ukrainian-homes-occupied-territory-are-risk-confiscations-russia) under international humanitarian law. Its public-data limits cut both ways: the 56,400 figure cannot be called completed confiscations, while the 6,500 court cases are not a complete total because newer non-judicial transfers and informal seizures are harder to see.
+**Context:** AP also reports, through two unnamed regional officials, that Israel sought U.S. defensive help for a near-term strike and was “one step away” from acting. Netanyahu's office called that report fake news. Trump's verified sequencing objection does not independently prove the request, readiness, or retreat.
 
 **Watch next:**
 
-- Evidence of non-judicial transfers and allocation of homes to Russian citizens.
-- Ukrainian claims registries, sanctions, and any restitution mechanism tied to future negotiations.
+- Evidence of intermediated talks, nuclear messages, prisoner channels, or sanctions bargaining.
+- U.S. language and Israeli force posture after Israel's government-formation deadline.
 
-**Confidence:** High on the documented rules and counts; Medium on the full scale and long-term effects
+**Confidence:** High on Trump's words; Medium on the policy's durability; Low on the alleged strike timeline
 
-### 4. Rebels reportedly seize a town on the approach to Uvira
+### 3. Eisenkot completes his internal coalition deals—then hits the arithmetic wall
 
-**What happened:** Residents cited by AP and a local witness and senior rebel source cited by Reuters said the Congo River Alliance/FRN, which includes Rwanda-backed M23, took Luvungi on November 30. AP [described civilian flight](https://apnews.com/article/738449e8ff9db1deac9edf910e26e348); Reuters [placed the town](https://www.investing.com/news/world-news/rebels-take-key-town-in-eastern-congo-in-renewed-push-against-army-5056076) roughly 65 kilometres north of government-held Uvira and reported people gathering at the Burundi border. The Congolese military had not confirmed the loss in the inspected reporting.
+**What happened:** Eisenkot announced a coalition agreement with former Prime Minister Naftali Bennett's party after earlier deals with Israel Our Home and the Democrats. His four-party bloc has **48 of 120 seats**. Netanyahu's expected bloc has 53; Arab-led parties have 19. [Reuters lays out the agreements and numbers](https://www.investing.com/news/world-news/israels-eisenkot-closer-to-ousting-netanyahu-after-clinching-key-coalition-deal-5058630).
 
 **Why it matters:**
 
-- Luvungi's importance is geographic: a sustained rebel position could pressure movement toward Uvira and a cross-border route into Burundi.
-- Civilian flight can quickly turn a tactical advance into a regional humanitarian and political problem.
-- Durable control is the threshold. A raid or short-lived entry would matter much less than a consolidated position.
+- The internal opposition bargain is largely done; the decisive negotiation now concerns outside votes or abstentions.
+- A 48-seat minority government could remove Israel's longest-serving prime minister, but it would begin fragile.
+- UTJ's seven seats and the Arab-led parties can demand influence without necessarily joining the cabinet.
 
-**Context:** AP and Reuters provide separate reporting chains and multiple local sources, which is better than one belligerent's claim. They do not provide official confirmation, geolocated proof, force strength, or evidence that Uvira is the next target.
+**Context:** Eisenkot must win more votes in favour than against. Reuters reports that Arab-led parties have said they would back him, while talks with UTJ remain complicated by ultra-Orthodox conscription exemptions. Public support is not the same as a complete signed voting arrangement.
 
 **Watch next:**
 
-- Geolocated evidence, road access, a Congolese military response, and whether FRN/M23 consolidates or moves south.
-- Burundi border flows and any expansion of Burundian involvement.
+- A written UTJ or Arab-party deal and the final confidence-vote count.
+- Whether Eisenkot meets the December 6 deadline or seeks a 14-day extension.
+- Coalition clauses on Iran, Gaza, conscription, and judicial policy.
 
-**Confidence:** Medium
+**Confidence:** High on the agreements and arithmetic; Medium on government formation
 
-### 5. Washington tells U.S. firms that China risk has worsened—but adds no sanctions
+### 4. OHCHR says it has reasonable grounds for grave-crimes findings in Lebanon
 
-**What happened:** The State Department, Department of Homeland Security, and U.S. Trade Representative issued a [joint advisory](https://www.pubt.io/view/095C7C8641E73C39BA46DA7471FB17EA16DDB944) warning that six Chinese legal measures create greater exposure for U.S. companies. The listed risks include conflicts between U.S. and Chinese law, interference with supply-chain diversification, property and intellectual-property exposure, and executive travel. The advisory imposed **no new sanction, prohibition, or legal ban**, and the cited Chinese measures were enacted earlier in 2026. [AP](https://apnews.com/article/15c8a251dd64e1de31eb6e3f72e9b8a0) and [Reuters](https://www.investing.com/news/economic-indicators/us-issues-advisory-saying-china-is-riskier-for-business-5056654) independently confirmed the release and its scope.
+**What happened:** A new [OHCHR assessment](https://www.rte.ie/documents/news/2026/12/ohchr-lebanon-assessment-mission-report-2026.pdf) says there are reasonable grounds to believe Israeli forces committed war crimes and crimes against humanity during the 2026 Lebanon war, including forcible transfer and murders through unlawful airstrikes or other intentional killings. It also found that indiscriminate and targeted Hezbollah attacks on population centres in northern Israel amounted to war crimes. [AP explains the report's non-binding legal posture](https://apnews.com/article/israel-un-lebanon-war-crimes-humanity-d0929ea4a3ae6535abea25f3bd1d3b8c).
 
 **Why it matters:**
 
-- Formal guidance can change board risk models, insurance, staff travel, data architecture, and supplier choices without a new legal restriction.
-- Competing U.S. and Chinese obligations raise the cost of remaining integrated in both systems.
-- The practical effect is not yet established. Companies may exit, diversify, localize compliance, or change little.
+- OHCHR preserved an incident-level evidence record that prosecutors, sanctions authorities, and arms-transfer reviewers can use.
+- Lebanon can decide whether to accept ICC jurisdiction for alleged crimes on its territory.
+- Scrutiny cuts both ways: Beirut cannot credibly demand accountability for Israeli conduct while treating Hezbollah's attacks as outside the same legal frame.
 
-**Context:** The risk categories are U.S. government assessments made in a strategic competition. The new event is Washington's sharper warning, not new Chinese legislation or proof that every warned-of harm has occurred.
+**Context:** This is an investigative assessment under a **reasonable-grounds** standard—not a conviction, merits judgment, or binding court order. OHCHR says Israel did not respond to its requests for information, cooperation, or access to northern Israel; that is an evidence limitation, not an automatic refutation.
 
 **Watch next:**
 
-- Corporate disclosures, new travel or data controls, supplier shifts, and Chinese enforcement.
-- Whether Beijing offers reassurance, retaliates, or uses the cited laws against a prominent firm.
+- Lebanese action on ICC jurisdiction or domestic investigations.
+- Arms-transfer, sanctions, or visa decisions citing the report.
+- A substantive Israeli response to the documented incidents.
 
-**Confidence:** High on what the advisory does; Medium on its commercial effect
+**Confidence:** High on the report's findings and legal posture; Medium on policy consequences
 
-### 6. Canada confirms access to its export-permit system; breach scope remains unknown
+### 5. Canada's export-control breach now has a 125,000-document scope
 
-**What happened:** Canada disclosed unauthorized activity across federal networks and said the activity apparently used automated or AI-enabled tools. Global Affairs Canada separately detected unauthorized access to **NEXCOL**, its online export-permit application system, on November 25 and restored it on November 28. [AP](https://apnews.com/article/6414f4539cba0da4a2fa724f6e36a37) and [Reuters](https://www.investing.com/news/economy-news/canada-detects-aienabled-cyber-intrusion-may-take-public-websites-offline-5057294) reported planned temporary website outages for emergency patching. No attacker or data-loss scope was established.
+**What happened:** Canadian ministers said data were stolen in the NEXCOL cyberattack, about **125,000 documents were affected**, and roughly **4,600 people and organizations** were notified. The government had previously confirmed unauthorized access to the export-permit system, its temporary shutdown, and restoration on November 28. [Canada's statement](https://www.canada.ca/en/global-affairs/news/2026/11/statement-by-minister-of-foreign-affairs-on-cyber-security-breach.html) establishes the response; [AP reports the new scope disclosures](https://apnews.com/article/canada-cyberattack-carney-artificial-intelligence-ai-data-compromised-4cc18333bebf1a7a27f72a5de243c35c).
 
 **Why it matters:**
 
-- Export-control applications can contain information about firms, products, destinations, and licensing decisions.
-- Access to those records would be strategically useful—but access and theft are not the same, and no exfiltration is public.
-- The operational response shows a real federal security problem even if the “AI-enabled” label proves less novel than the headlines suggest.
+- Export-permit applications can expose firms, controlled products, destinations, and enforcement judgements.
+- Such a map could support procurement targeting or sanctions evasion even if the attacker never altered a licence.
+- “AI-enabled” says little by itself. Officials have not shown that AI chose targets or acted autonomously.
 
-**Context:** Canada's Cyber Centre [says](https://www.cyber.gc.ca/en/news-events/cyber-threat-actors-increasingly-use-automated-ai-enabled-tools-cyber-attacks) current tools automate or accelerate parts of an intrusion while humans still choose targets and objectives. It has not attributed the relevant activity, and the public record does not explicitly tie every affected system to one actor.
+**Context:** The two denominators must stay separate: officials said **data were stolen** and **125,000 documents were affected**. They did not say every affected document was copied, unique, sensitive, or a distinct secret. The attacker remains unidentified.
 
 **Watch next:**
 
-- Forensic scope, breach notices, partner notifications, attribution, and evidence of data exfiltration.
-- Any sustained delay to export licensing or remediation across other federal systems.
+- Document categories, time range, exfiltration evidence, and partner notices.
+- Attribution and evidence that exposed information was used.
+- Any continuing export-licensing disruption.
 
-**Confidence:** High on the unauthorized access and response; Low on actor, method, and consequences
+**Confidence:** High on the disclosed scope; Low on actor and consequences
+
+### 6. India advances an 824-seat first expansion under an 850-seat ceiling
+
+**What happened:** India's Lok Sabha passed the Constitution (132nd Amendment) Bill **363-166**. The package would raise the constitutional maximum from 550 to **850**, while the mandated first 50% increase over today's 543 elected seats is expected to yield **824 after state-by-state rounding**. It would also activate one-third women's reservation after delimitation and keep states' relative shares broadly frozen until 2051. [AP confirms the lower-house vote](https://apnews.com/article/india-parliament-reform-modi-expand-lok-sabha-053a707b12e36b66d565e14feedeecd4); [PRS reconciles the numbers and mechanics](https://prsindia.org/billtrack/the-constitution-132nd-amendment-bill-2026).
+
+**Why it matters:**
+
+- It could rapidly expand women's representation and reduce the size of India's enormous constituencies.
+- The interstate freeze postpones the north-south fight over population-based allocation, but it preserves wide differences in voters per seat.
+- The Rajya Sabha remains unchanged, increasing the Lok Sabha's relative weight in joint sittings and presidential electoral arithmetic.
+
+**Context:** The package is not law. Rajya Sabha action, commencement, delimitation, boundaries, and possible litigation remain ahead. The government says the design implements women's reservation; claims of durable partisan advantage are not established.
+
+**Watch next:**
+
+- The Rajya Sabha vote and any ratification dispute.
+- The commencement date, which affects which census is used within states.
+- Delimitation Commission membership, draft boundaries, and court challenges.
+
+**Confidence:** High on the bill's mechanics; Low-Medium on electoral effects
+
+### 7. Congress passes BAAJA; the capacity-versus-review fight moves to implementation
+
+**What happened:** The House [accepted the Senate amendment](https://clerk.house.gov/evs/2026/roll332) to H.R. 2347 by **249-176**, completing congressional passage of the Bipartisan American Affordability and Jobs Act. The [official text](https://www.govinfo.gov/content/pkg/BILLS-119hr2347eas/html/BILLS-119hr2347eas.htm) spans grid and transmission rules, environmental and water review, endangered-species consultation, nuclear licensing, historic preservation, and judicial-review deadlines. Presidential signature was not verified by cutoff.
+
+**Why it matters:**
+
+- Transmission-pricing rules are designed to make large data centres bear costs tied to grid service and added infrastructure.
+- Faster approvals could expand energy and industrial capacity—but only if permits, not financing, equipment, or local constraints, are the binding bottleneck.
+- Shorter and narrower review can also reduce the time and leverage available to tribes, communities, and preservation bodies.
+
+**Context:** Sponsor claims that the package will lower bills, create more than 100,000 jobs, or reduce emissions are forecasts. Opponents' predicted harms are also prospective. The concrete change is the statutory machinery Congress passed, not the outcomes both sides promise.
+
+**Watch next:**
+
+- Signature and the enrolled text.
+- FERC cost-allocation rules and agency implementation guidance.
+- Measured project timelines, household rates, consultation disputes, and litigation.
+
+**Confidence:** High on passage and content; Low-Medium on outcomes
 
 ## RAPID FIRE
 
-- **Gaza force still lacks a start date:** Israel named Morocco and Uganda as contributors to an initial International Stabilization Force pilot, but no entry date, size, command arrangement, or rules of engagement were announced. Board of Peace chief Nickolay Mladenov blamed both Israel and Hamas for delays; Israel disputed his account and blamed Hamas. [AP](https://apnews.com/article/ad677780bf755628174b988c788afc92) [UN meeting record](https://main.un.org/securitycouncil/en/events/10279th-meeting-middle-east)
-- **Gagauzia reports a preliminary winner:** With all 67 local reports counted, Alexandr Stoianoglo had 58.71% to 41.29%, on 33.65% turnout. The former Moldovan prosecutor general and national rival of President Maia Sandu says he supports Moldova's EU bid; the result was not yet final at the cutoff. [IPN](https://ipn.md/en/alexandr-stoianoglo-has-won-the-election-for-governor-of-gagauzia/) [AP](https://apnews.com/article/dff549bc635fffd7a73293bc74ffe372)
-- **U.S. strike kills six in the Caribbean:** SOUTHCOM [released a ten-second video](https://www.dvidshub.net/video/1031361/lethal-kinetic-strike-november-30-2026) and said it struck a go-fast vessel, killing six. It provided no names, group, cargo evidence, precise location, or public intelligence supporting its “narco-terrorist” label.
-- **Saudi coalition alleges another Houthi drone attack:** The coalition said a Houthi drone caused a limited fire at a private gas station in Khamis Mushait, with no casualties or operational impact. [Reuters](https://www.internazionale.it/ultime-notizie-reuters/2026/11/30/saudi-led-coalition-says-yemen-s-houthis-attacked-gas-facility) and Arab News relied on that same coalition source; no Houthi claim or independent attribution was available.
-- **Ukraine security talks produce planning, not a guarantee:** President Volodymyr Zelenskyy met NATO's Supreme Allied Commander Europe and EU foreign-policy advisers about security guarantees and postwar reconstruction. [No binding package, force level, or deadline was announced](https://apnews.com/article/8cc882d6e15214e161dbd3990936a6f3).
+- **Estonia closes the road border:** All five road crossings with Russia shut on December 1 for at least six months. Tallinn says the move targets security threats, recruitment, and sanctions evasion; that rationale is a government assessment, while the [closure itself is confirmed](https://www.valitsus.ee/en/news/government-suspend-crossings-estonia-russia-road-border).
+- **Kim reaches Beijing, commitments still unknown at cutoff:** Xi Jinping formally welcomed Kim Jong Un for his first state visit to China. [Yonhap confirms the talks](https://en.yna.co.kr/view/AEN20261201000357315?section=national%2Fdiplomacy); detailed Chinese readouts first published after cutoff are for the next edition.
+- **Greece points tentatively at China:** Greece's cybersecurity authority head said Chinese hackers **may** be behind intrusions into its foreign and justice ministries. Reuters and Greek outlets trace to the same official source; no public forensic report establishes attribution. [Reuters](https://www.aol.com/articles/greek-agency-says-chinese-group-103031000.html)
+- **Shadow-fleet enforcement may get more physical:** France and Britain will convene a December 4 ministerial on sanctions evasion, and a meeting note says allies will consider more boardings and inspections. That is a proposal, not adopted policy. [French defence ministry notice](https://www.defense.gouv.fr/sites/default/files/ministere-armees/Note%20aux%20r%C3%A9dactions_A_Conf%C3%A9rence%20minist%C3%A9rielle%20sur%20la%20lutte%20contre%20la%20flotte%20fant%C3%B4me%20et%20le%20contournement%20des%20sanctions.pdf)
+- **Venezuela promises pardons without names:** Acting President Delcy Rodríguez said protest participants would receive pardons in December. No list, number, eligibility rule, or release schedule was published in the [inspected report](https://apnews.com/article/10aa01b8ce96a76814fdc2947d2ddc44).
+- **Gulf oil has partly adapted, not normalized:** Rystad Energy estimates November Gulf crude flows around 13 million barrels per day—roughly 80% of its 15-16 million prewar baseline. The [AP analysis](https://apnews.com/article/a91bc13d2af0266fc0dcfb4344165481) describes escorted transits and costly workarounds; the proprietary denominator was not independently audited.
 
 ## CONTESTED CLAIMS / NARRATIVES
 
-### Israel asked Washington to back an imminent Iran strike
+### Israel was one step from striking Iran and asked Washington to shield the response
 
-**Who is making it:** Two unnamed officials from Middle Eastern countries cited by AP.
-**Evidence supporting it:** AP says both officials had knowledge of the matter; Trump's direct statement independently confirms opposition to striking before Iran's next government forms.
-**Evidence against / missing:** No formal request, target, date, on-record U.S. confirmation, or on-record Israeli confirmation. Netanyahu's office denied a related account of internal pressure for an imminent unilateral operation.
-**Assessment:** Unclear. The U.S. sequencing position is confirmed; the specific request and retreat are not.
+**Who is making it:** Two unnamed regional officials cited by AP.
+**Evidence supporting it:** The two-source account; Trump's independently verified objection to striking before Israel forms a government.
+**Evidence against / missing:** Netanyahu's office denied the report. There is no public request, target set, attack date, operational order, or on-record confirmation.
+**Assessment:** **Unclear.** Washington's sequencing objection is confirmed; the specific request and operational readiness are not.
 
-### SOUTHCOM proved the six dead were “narco-terrorists”
+### Russia intentionally sent the three Kh-101s into Poland
 
-**Who is making it:** U.S. Southern Command.
-**Evidence supporting it:** SOUTHCOM says confirmed intelligence linked the vessel to trafficking and published video of the strike.
-**Evidence against / missing:** No public identities, affiliation, cargo, location, intelligence basis, or evidence of an imminent threat. The video shows a strike, not the target's legal or factual status.
-**Assessment:** Unsupported in the public evidence.
+**Who is making it:** Polish Prime Minister Donald Tusk said an intentional provocation was probable.
+**Evidence supporting it:** Three Russian-produced missiles landed inside Poland near allied exercises.
+**Evidence against / missing:** Origin and impact do not establish command intent. No public target coordinates, guidance data, or command record excludes malfunction or spillover.
+**Assessment:** **Plausible but unestablished.**
 
-### A Houthi drone hit the Saudi gas station
+### OHCHR issued a final legal judgment against Israel and Hezbollah
 
-**Who is making it:** Saudi-led coalition spokesperson.
-**Evidence supporting it:** The coalition reported the cause and a limited fire.
-**Evidence against / missing:** No Houthi claim, independently verified imagery, debris assessment, or separate attribution. Multiple articles repeat one provenance chain.
-**Assessment:** Plausible but unverified.
+**Who is making it:** Overstated summaries of the UN report.
+**Evidence supporting it:** OHCHR made detailed findings under a reasonable-grounds standard.
+**Evidence against / missing:** OHCHR is not a court, and the report is non-binding.
+**Assessment:** **False as phrased.** The investigative findings are real and serious; final adjudication has not occurred.
+
+### China is proven responsible for the Greek ministry hacks
+
+**Who is making it:** Strong versions of the Greek cybersecurity chief's tentative public assessment.
+**Evidence supporting it:** The official said a Chinese group may be responsible.
+**Evidence against / missing:** No public indicators, named group, independent technical replication, or evidence of state direction.
+**Assessment:** **Plausible but unverified.**
 
 ## UPCOMING EVENTS
 
-- **2026-12-01:** EU foreign and development ministers meet in Brussels with [Sudan, Gaza before winter, development policy, and African access to finance](https://www.consilium.europa.eu/it/press/press-releases/2026/11/30/media-advisory-foreign-affairs-council-development-of-1-december-2026/) on the agenda.
-- **2026-12-02:** NATO foreign ministers meet in Brussels. The [official pre-meeting advisory](https://www.nato.int/en/news-and-events/events/media-advisories/2026/11/13/meeting-of-nato-ministers-of-foreign-affairs) confirms the date; watch allied language on Ukraine, burden-sharing, and force posture.
-- **2026-12-02 to 2026-12-03:** The ICC Assembly of States Parties holds its ministerial segment during a session focused on the court's budget, cooperation, non-cooperation, and six judicial elections. [ICC session notice](https://www.icc-cpi.int/news/25th-session-assembly-states-parties-opens-hague)
-- **2026-12-04:** The first Review Conference of the Treaty on the Prohibition of Nuclear Weapons is scheduled to close at 18:00 New York time. [UN event record](https://indico.un.org/event/1021647/)
-- **2026-12-05:** The Gambia holds its presidential election after a campaign ending December 3 and a cooling-off day on December 4. The election commission [accepted nine candidates](https://iec.gm/presidential-election-2026-status-of-nomination-of-candidates-media-briefing/) and [lists December 5 as election day](https://iec.gm/electoral-calendar-2026-2027/).
-- **2026-12-07:** The ICC Assembly of States Parties' 25th session is scheduled to close in The Hague; watch the adopted budget, cooperation measures, and judicial election results. [ICC session notice](https://www.icc-cpi.int/news/25th-session-assembly-states-parties-opens-hague)
-- **2026-12-08:** Saxony-Anhalt's state parliament meets at 09:30 to elect a minister-president, with AfD candidate Ulrich Siegmund and Left candidate Eva von Angern formally proposed. [Landtag notice](https://www.landtag.sachsen-anhalt.de/artikel/wahl-des-ministerpraesidenten-am-8-dezember-2026)
+- **2026-12-02:** NATO foreign ministers meet in Brussels, including a NATO-Ukraine Council session. Watch additional air-defence assets and language on intercepting threats before they cross allied borders. [NATO programme](https://www.nato.int/en/news-and-events/events/event-programmes/2026/12/meeting-of-nato-ministers-of-foreign-affairs)
+- **2026-12-02 to 2026-12-03:** The ICC Assembly of States Parties holds judicial elections and its ministerial/general debate in The Hague. [Official session notice](https://www.icc-cpi.int/news/25th-session-assembly-states-parties-opens-hague)
+- **2026-12-04:** The first Treaty on the Prohibition of Nuclear Weapons Review Conference is scheduled to close at 18:00 New York time. [UN event record](https://indico.un.org/event/1021647/)
+- **2026-12-04:** France and Britain host a Paris ministerial on Russia's shadow fleet and sanctions evasion; watch whether proposed boardings become policy. [French notice](https://www.defense.gouv.fr/sites/default/files/ministere-armees/Note%20aux%20r%C3%A9dactions_A_Conf%C3%A9rence%20minist%C3%A9rielle%20sur%20la%20lutte%20contre%20la%20flotte%20fant%C3%B4me%20et%20le%20contournement%20des%20sanctions.pdf)
+- **2026-12-05:** The Gambia holds its presidential election. [Independent Electoral Commission calendar](https://iec.gm/electoral-calendar-2026-2027/)
+- **2026-12-06:** Eisenkot's initial mandate to form an Israeli government expires; the president may grant up to 14 more days. [AP](https://apnews.com/article/trump-israel-eisenkot-iran-858cc414150f2b9197cdc28c7e804a08)
+- **2026-12-07:** The ICC Assembly of States Parties is scheduled to close after work on the budget, cooperation, and six judicial elections. [ICC documentation](https://asp.icc-cpi.int/sessions/documentation/25th-session)
+- **2026-12-08:** Saxony-Anhalt's parliament meets at 09:30 to elect a minister-president. [Landtag notice](https://www.landtag.sachsen-anhalt.de/artikel/wahl-des-ministerpraesidenten-am-8-dezember-2026)
 
 ## SHOW FODDER
 
-### Is Trump's Iran-strike objection a real constraint or just a short delay?
+### When does NATO defence begin?
 
-**Central question:** How much does Israel's freedom of action depend on U.S. support, and does Washington object to the operation or only its timing?
-**Competing interpretations:** One reading is that Trump imposed a meaningful brake during an unstable Iranian transition. The other is that he merely asked Israel to wait, preserving the same option once Tehran's government is known.
-**Key fact:** Trump's direct statement establishes a sequencing objection; it does not establish that the U.S. stopped a specific attack.
-**Bad argument to avoid:** “Israel was hours from war and Trump vetoed it.” The public evidence does not show that.
+**Central question:** Should allies intercept a Russian missile over Ukraine once its path toward NATO territory is credible?
+**Competing interpretations:** Forward interception closes a dangerous defence gap and protects civilians; it also creates attribution, debris, authority, and escalation risks before a weapon crosses the border.
+**Key fact:** NATO moved AWACS forward and may add assets, but Rutte says there is no consensus on shootdowns over Ukraine.
+**Bad argument to avoid:** “Three missiles in Poland prove Russia deliberately attacked NATO.” The impacts are established; intent is not.
 
-### Can a defence bank create weapons before governments create orders?
+### Is Trump's Iran posture restraint—or a dead end?
 
-**Central question:** Is the DSRB a serious capacity tool or an elegant way to announce money that is not there yet?
-**Competing interpretations:** A AAA-rated multilateral lender could unlock long-term capital for production and smaller states. Or it could remain a thinly capitalized institution without large members, firm orders, or useful lending terms.
-**Key fact:** €100 billion is authorized capital; Reuters reports a little over €4 billion initially pledged toward a €20 billion paid-in goal.
-**Bad argument to avoid:** “Europe just created a €100 billion defence fund.” It did not.
+**Central question:** Can Washington deter another strike while publicly saying it no longer wants an agreement?
+**Competing interpretations:** Refusing a weak deal preserves leverage and prevents Tehran from buying time; removing the visible bargaining path leaves pressure and force as the only credible tools.
+**Key fact:** Trump directly disavowed seeking an agreement while Washington continued to resist an Israeli strike during government formation.
+**Bad argument to avoid:** “Trump ended the war track.” He delayed one possible escalation; no settlement followed.
 
-### Are property rules making occupation harder to reverse than front-line maps show?
+### Can India expand representation without deepening inequality between voters?
 
-**Central question:** Does systematic transfer of displaced owners' homes create a durable political fact even if territory changes hands later?
-**Competing interpretations:** The rules can block return, redistribute assets, and create new stakeholders. But titles can be challenged, records reconstructed, and restitution negotiated; the evidence does not prove irreversibility.
-**Key fact:** More than 56,400 addresses were listed as potentially ownerless, while at least 6,500 court transfers were documented; newer non-judicial transfers are less visible.
-**Bad argument to avoid:** “The UN says Russia has already confiscated 56,400 homes.” That confuses an at-risk list with completed transfers.
+**Central question:** Is a uniform 50% seat increase a fair compromise, or a 25-year extension of unequal vote value?
+**Competing interpretations:** The package implements women's reservation and gives huge constituencies more representatives without punishing slower-growth states; the 2051 freeze preserves large interstate differences in voters per seat and weakens the Rajya Sabha's relative weight.
+**Key fact:** The ceiling rises to 850, the expected first chamber size is 824, and states' relative shares remain broadly frozen.
+**Bad argument to avoid:** “India just created an 850-seat lower house.” The bill passed only the lower house, and 850 is the ceiling—not the expected first post-delimitation total.
