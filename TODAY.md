@@ -1,226 +1,235 @@
-# GEOPOLITICS DAILY - 2026-12-06
+# GEOPOLITICS DAILY - 2026-12-07
 
-**Research cutoff:** 2026-12-06 02:00 America/New_York
+**Research cutoff:** 2026-12-07 02:00 America/New_York
 
-**Research window:** approximately 2026-12-04 20:00 to 2026-12-06 02:00 America/New_York
+**Research window:** approximately 2026-12-05 20:00 to 2026-12-07 02:00 America/New_York
 
 ## BLUF
 
-- Eight workers were killed at Pakistan's Reko Diq mine, and Barrick suspended operations. The immediate disruption is verified; Pakistan's claim of foreign sponsorship is not.
-- US senators are trying to attach limits on offensive operations against Iran to the funding fight before money expires after 11 December. The leverage is real, but no limit has passed.
-- Ukraine's partners publicly aligned on a talks format that would include Ukraine, Russia, the US, and Europe. Russia has not accepted the format or a date.
-- A US F-16 loss near Oman is confirmed. Iran's five-tanker account and its friendly-fire explanation for the aircraft are not. Do not turn simultaneous reports into one proven escalation chain.
-- CIA Director John Ratcliffe newly disclosed a warning he says he delivered to Cuba in May. It sharpens the public signal, but it is not a new ultimatum or evidence of an imminent US operation.
+- The United States used aircraft-delivered munitions to disable a commercial tanker it said was defying the Iran blockade. Washington has not published the communications record or legal analysis needed to test that justification.
+- CENTCOM also acknowledged that another US aircraft incorrectly targeted the F-16 lost near Oman. The investigation remains open. This was a separate event, not a proven part of the tanker-strike chain.
+- A Houthi drone directly hit Riyadh's Faisaliah Tower after the group threatened it. Saudi authorities reported limited damage and no injuries, but reaching a named civilian landmark is the strategic signal.
+- Gadi Eisenkot formally told Israel's president that he had formed a government. He has not taken office: the Knesset must still approve the cabinet and complete the handoff.
+- Adama Barrow won a third Gambian term, while Baidoa and Nigeria's Plateau State produced two different warnings about state security: an armed intra-Somali power struggle and a large, still-unattributed attack sequence.
 
 ## MAJOR DEVELOPMENTS
 
-### 1. Reko Diq attack kills eight and stops work at a flagship mine
+### 1. US aircraft disables a commercial tanker as CENTCOM admits an unrelated targeting failure
 
-**What happened:** Barrick said four employees and four contractors were killed in the 5 December attack at Pakistan's Reko Diq copper-gold project and [suspended all operations](https://www.barrick.com/English/news/news-details/2026/barrick-confirms-fatalities-following-attack-at-reko-diq/default.aspx). Pakistan said security forces killed seven attackers, evacuated more than 1,000 people, and lost one soldier; those operational figures remain the [state's account](https://www.radio.gov.pk/05-12-2026/reko-diq-rescue-operation-successfully-concluded). The Baloch Liberation Front claimed the assault, according to [AP](https://apnews.com/article/pakistan-mine-attack-balochistan-foreign-hostages-4ff3de6b25722bbe7c1442e28301a68b).
+**What happened:** CENTCOM said a US aircraft used precision munitions to disable the Angola-flagged M/T *Fogas* in the Gulf of Oman on 6 December. The command said the crew had repeatedly ignored directions after leaving an Iranian port and reported no injuries; that conduct narrative has no independent crew, owner, or flag-state confirmation in the inspected record. [CENTCOM's release](https://www.dvidshub.net/news/580826/us-disables-commercial-tanker-attempting-violate-blockade-against-iran) proves what the United States said and did, not the still-unpublished communications record or legal basis.
 
-**Why it matters:**
-
-- The attack produced a direct operational interruption at a project central to Pakistan's strategy for attracting mining capital.
-- The next question is duration. A short security pause and a prolonged schedule disruption have very different strategic meanings.
-- Tighter security may protect workers while increasing costs and friction with nearby communities. That is a risk to watch, not an outcome established by this attack.
-
-**Context:** Pakistan blamed an India-sponsored network and alleged Afghan facilitation, but the inspected official account offered no public evidence. Accounts also differed on the exact number of people initially held. The strongest common denominator is eight dead workers, a mass evacuation, and suspended operations.
-
-**Watch next:**
-
-- Barrick's restart date, any revised construction schedule, and changes to staffing or access.
-- Public evidence for Pakistan's sponsorship allegation rather than another repetition of it.
-- Whether security changes alter local access, compensation, or project costs.
-
-**Confidence:** High on the deaths and suspension; Medium on longer-term project effects.
-
-### 2. Congress tests war-funding leverage before an 11 December deadline
-
-**What happened:** Democratic senators proposed barring funds for offensive operations against Iran without congressional authorization while preserving defensive, intelligence, evacuation, and nonoperational support. [AP reported](https://apnews.com/article/government-funding-shutdown-deadline-trump-iran-war-eeccad52e4d6cdebb884339ee8b438ba) that some Republican senators were open to discussing limits. The current stopgap funds the government only through [11 December](https://www.govinfo.gov/content/pkg/PLAW-119publ103/html/PLAW-119publ103.htm).
+Separately, CENTCOM acknowledged that another US aircraft had [incorrectly targeted the F-16](https://apnews.com/article/iran-hormuz-f16-friendly-fire-e422e4a81b3ca927623fa991d94f8b6c) lost on 4 December. The pilot survived, and the investigation remained open. Nothing inspected links that error causally to the *Fogas* strike.
 
 **Why it matters:**
 
-- A must-pass funding deadline gives congressional war-powers language leverage that a stand-alone bill may not have.
-- The exceptions matter as much as the headline ban. Broad definitions of defense or intelligence could preserve substantial executive freedom.
-- Even if the language fails, votes and negotiated text would reveal whether a durable oversight coalition exists.
+- Kinetic enforcement against a named commercial vessel raises the cost of defying the blockade, but its effect on routing, insurance, and crew behavior is a forecast until those actors respond.
+- The F-16 admission shows identification and command risk in a crowded theater where US forces are tracking missiles, drones, aircraft, and commercial shipping.
+- A targeting failure can narrow operational tolerance for error just as Washington is demonstrating a willingness to strike noncompliant ships.
 
-**Context:** Nothing in the inspected record shows that the restriction has passed or that negotiators agree on its wording. Cross-party conversation is not a coalition, and a deadline is not a forecast of a shutdown.
+**Context:** CENTCOM also claimed its blockade had prevented more than $35 billion in Iranian crude exports in 2026. The [official release](https://www.dvidshub.net/news/580826/us-disables-commercial-tanker-attempting-violate-blockade-against-iran) publishes no cargo ledger, price basis, period definition, or counterfactual, so that figure is not a verified performance metric.
 
 **Watch next:**
 
-- Actual legislative text, especially the definitions of “offensive” and “defensive.”
-- Amendment votes, whip counts, or a short-term extension that postpones the fight.
-- Whether any enacted reporting or authorization requirement has an enforcement mechanism.
+- *Fogas* crew, owner, Angolan, insurer, AIS, or imagery evidence.
+- A public US legal explanation for attacking the vessel.
+- The F-16 investigation's firing platform, command chain, and corrective actions.
+- Iranian retaliation or new maritime restrictions explicitly linked to the strike.
 
-**Confidence:** High that the funding deadline creates a real institutional contest; Low on the final outcome.
+**Confidence:** High on both US actions; Medium on the official account of the tanker's conduct; Low on market and escalation effects.
 
-### 3. Ukraine's partners align on a talks format that Russia has not accepted
+### 2. A Houthi drone reaches Faisaliah Tower in central Riyadh
 
-**What happened:** The EU, five European governments, NATO, Ukraine, and US envoys said they were aligned on diplomatic, military, and economic efforts and postwar security guarantees. Their [joint statement](https://www.consilium.europa.eu/fr/press/press-releases/2026/12/04/statement-by-the-eu-e5-nato-and-ukraine-on-today-s-ukraine-peace-and-security-consultation/) called for envoy-level talks involving Ukraine, Russia, the United States, and Europe as soon as possible. Russia responded that European governments should clarify their position before the format changes, according to [Reuters](https://theprint.in/world/kremlin-says-it-wants-europeans-to-clarify-their-position-on-ukraine-talks-state-media-report/3118663/).
+**What happened:** A Houthi UAV directly hit Faisaliah Tower on 6 December after the group threatened the building and Aramco headquarters. [Saudi Civil Defense reported](https://www.spa.gov.sa/en/N2744619) limited damage and no injuries; [AP reported](https://apnews.com/article/saudi-arabia-riyadh-attack-skyscraper-houthi-7aa5e55a1a1823ea39ca9d250a9d82da) that the mixed-use tower contains offices, a hotel, and a shopping mall. The English Saudi release contains an apparent clerical date error inside the text, so AP is the cleaner source for the event date.
 
 **Why it matters:**
 
-- Ukraine and European governments now have a public procedural position and a common demand that Moscow agree a date.
-- That coordination can reduce opportunities to split the coalition over who gets a seat.
-- It does not resolve the substantive fights over territory, sequencing, or how any security guarantee would be enforced.
+- The strategic change is a successful penetration to a publicly threatened landmark, not the size of the blast.
+- One hit does not prove systemic Saudi air-defense failure, but it identifies a protection gap worth testing.
+- Low-cost attacks on commercial and symbolic sites can force expensive, dispersed defense and create propaganda value even without mass casualties.
 
-**Context:** This is agenda coordination, not a peace breakthrough. Russia has not accepted the four-party format, and the joint statement does not publish common negotiating terms.
+**Context:** The Houthis called the strike retaliation for a Saudi attack on Sanaa. Saudi envoy Manal Radwan said Iranian support enables Houthi capacity, while an Iranian deputy foreign minister denied the group was anyone's puppet. The inspected record supports a general Iran-Houthi relationship but does not establish Iranian command of this operation. [AP](https://apnews.com/article/saudi-arabia-riyadh-attack-skyscraper-houthi-7aa5e55a1a1823ea39ca9d250a9d82da)
 
 **Watch next:**
 
-- A Russian acceptance, counterproposal, or meeting date.
-- Concrete guarantee commitments rather than another statement of general alignment.
-- Signs that disagreement shifts from representation to sequencing and enforcement.
+- Independent imagery and a building-management damage assessment.
+- Interception data, air-defense redeployments, flight restrictions, or business advisories.
+- Saudi retaliation and the content of the Houthi proposal sent through Oman.
+- Evidence specific to Iranian direction of this strike.
 
-**Confidence:** High on the coalition's stated position; Medium-Low that it produces talks soon.
+**Confidence:** High on the hit; Medium on damage; Low on command attribution and the next escalation step.
 
-### 4. A confirmed F-16 loss sits inside a much murkier Hormuz story
+### 3. Eisenkot says he has formed a government; the decisive vote is still ahead
 
-**What happened:** A US F-16 was lost near Oman, and its pilot was rescued; the cause was unresolved at the cutoff. Separately, Iran's Revolutionary Guard Navy said five tankers exploded during unauthorized ship-to-ship crude transfers. Iranian television showed footage that appeared to depict burning vessels, but AP could not verify the footage, vessel count, or cause. Iranian officials also blamed the F-16 loss on friendly fire, again without public proof. All of those distinctions matter in [AP's account](https://apnews.com/article/saudi-houthis-f16-doha-forum-gaza-december-5-2026-9e75a295d3fb01036a73ab0c8fd96e6c).
+**What happened:** Gadi Eisenkot formally notified President Isaac Herzog under Israel's Basic Law that he had [succeeded in forming a government](https://www.president.gov.il/en/gadi-eisenkot-mk-informs-president-herzog-he-has-succeeded-in-forming-a-government/). The Knesset must still approve the government before swearing-in and a handoff. [AP reported](https://apnews.com/article/israel-eisenkot-netanyahu-elections-government-knesset-7b8a0feab90305813016c9265ea93165) that the vote must occur within seven days of the notification.
 
 **Why it matters:**
 
-- The aircraft loss is a real operational event even without a verified cause.
-- Burning-vessel reports in a constrained shipping corridor can raise insurance, routing, and force-protection costs before the facts settle.
-- The verification gap rewards actors who can attach a favorable story to an ambiguous event. That makes disciplined separation of claims part of the strategic analysis.
+- Israel has moved from open-ended coalition bargaining to an investiture test that could end Benjamin Netanyahu's premiership.
+- A minority emergency cabinet can win office through outside support without producing a cohesive long-term governing bloc.
+- The first roll call tests whether the anti-Netanyahu majority is operational; budgets, conscription, Iran, Gaza, settlements, and institutional inquiries test whether it can govern.
 
-**Context:** No inspected evidence links the reported vessel fires to the aircraft loss. It is possible that the vessel count is wrong, that the incidents are unrelated, or that the F-16 suffered an accident. Simultaneity is not causation.
+**Context:** Earlier consultations produced recommendations for Eisenkot from factions totaling 67 lawmakers, but a recommendation is not a confidence vote. No final public whip count, outside-support agreement, cabinet list, or fixed vote date was available at the cutoff.
 
 **Watch next:**
 
-- Named vessels, owner statements, satellite imagery, insurer notices, or port records.
-- A US accident or engagement report on the F-16.
-- Independent evidence that links the events or establishes that they were separate.
+- Formal notice to lawmakers and the exact vote date.
+- Coalition, outside-support, cabinet, budget, and conscription agreements.
+- Defections, abstentions, or procedural delay.
+- The first binding policy decisions, not campaign assurances.
 
-**Confidence:** High on the F-16 loss and rescue; Low on the tanker count and aircraft cause; Medium that uncertainty itself raises risk.
+**Confidence:** High on the procedural milestone; Medium that Eisenkot wins confidence; Low on government durability.
 
-### 5. Ratcliffe publicizes a warning he says he gave Cuba in May
+### 4. Barrow wins a third Gambian term with a plurality
 
-**What happened:** CIA Director John Ratcliffe said he personally warned Cuba in May: “Don't let what happened to Maduro happen to you.” He linked the message to Iranian, Russian, and Chinese activity on the island. The [new disclosure](https://apnews.com/article/john-ratcliffe-cia-interview-trump-putin-iran-c94182c9d487e53d61d7f8af4516e247) concerns an earlier private exchange; it is not a new ultimatum issued during this research window.
+**What happened:** Gambia's electoral commission announced President Adama Barrow as the winner of the 5 December election. [AP reported](https://apnews.com/article/gambia-election-bb0f65c7554772af2c37189d6b6f079f) about 39% for Barrow, roughly 34% for Ousainou Darboe, and turnout near 69%. The reported one-round plurality rule makes the lead decisive without a runoff; a constituency-based compilation gives 309,774 votes to 272,222, but the commission had not posted one consolidated downloadable national table located in this run. [ElectioMap](https://electiomap.com/gambia/presidential/2026)
 
 **Why it matters:**
 
-- The public wording puts regime-security ambiguity behind US objections to rival powers' activity in Cuba.
-- Publishing a private threat can amplify deterrence, but it also raises the reputational cost of quiet compromise for both sides.
-- Rivals will watch for a concrete US threshold: sanctions, force posture, intelligence restrictions, or diplomatic demands.
+- Barrow extends his rule even though attempts to enact a two-term limit failed in 2020 and 2025.
+- A legal plurality is not a majority mandate; the margin leaves a large opposition electorate.
+- Peaceful voting is encouraging, but it does not settle campaign fairness, tabulation quality, or the full observer judgment.
 
-**Context:** Ratcliffe is a direct participant describing his own conduct, but Cuba did not confirm the exchange in the sources inspected. His account shows the message Washington wanted to send; it does not establish Havana's response or an imminent operation.
+**Context:** Barrow first took office after defeating Yahya Jammeh and was reelected in 2021. A third five-year term makes constitutional reform a test of whether the post-Jammeh democratic transition is deepening or consolidating around another long presidency. [AP](https://apnews.com/article/gambia-election-bb0f65c7554772af2c37189d6b6f079f)
 
 **Watch next:**
 
-- A Cuban account of the meeting.
-- Specific US demands or measures tied to foreign military and intelligence activity.
-- Whether the administration clarifies or preserves the threat's ambiguity.
+- A consolidated certified results table.
+- Direct concession statements or legal petitions from losing candidates.
+- AU, ECOWAS, and Commonwealth findings on the full process.
+- Actual term-limit legislation rather than another pledge.
 
-**Confidence:** Medium. The disclosure is direct but uncorroborated, and its policy consequences are unclear.
+**Confidence:** High on the announced winner; Medium on the exact final table and full process assessment.
 
-### 6. Gambia finishes voting; the result belongs beyond this cutoff
+### 5. Baidoa's intra-Somali power struggle reaches the hospital
 
-**What happened:** Polls closed on 5 December in Gambia's single-round presidential election, with roughly 1.15 million registered voters and President Adama Barrow facing six challengers. [AP reported](https://apnews.com/article/gambia-president-election-marbles-83fafad617e61a00124e8229472a4306) that results were expected Sunday. No national final result was available by this edition's 02:00 New York cutoff.
+**What happened:** Forces aligned with former South West state president Abdiaziz Hassan Mohamed Laftagareen fought current state forces in Baidoa on 6 December. A hospital official told AP that one civilian was killed and 28 people were wounded, most of them civilians. Doctors Without Borders said a mortar damaged a medical-supplies warehouse and a bullet struck the emergency room at Bay Regional Hospital. [AP](https://apnews.com/article/somalia-baidoa-clashes-south-west-state-3f9ac1de3b8a7dc8ef6d35a648807776)
 
 **Why it matters:**
 
-- In a single-round plurality contest, the final margin and losing candidates' response will shape the legitimacy test.
-- Transparent tabulation matters more if the result is narrow.
-- Freezing the brief at its stated cutoff prevents partial or later counts from masquerading as an on-time forecast.
+- This is an armed contest inside Somalia's federal political order, not a verified al-Shabaab operation.
+- Fighting among nominal anti-insurgent actors can divert forces and weaken federal-state bargaining.
+- Damage to the regional hospital can multiply harm even if the currently verified casualty count is low.
 
-**Context:** The electoral commission's schedule confirms the [5 December vote](https://iec.gm/nomination-of-schedule-for-the-presidential-election-5th-december-2026/). This edition makes no claim about the winner.
+**Context:** AP said fighting continued and the full toll was unclear. Higher local casualty figures, airstrike reports, and claims of neighborhood control did not survive verification. Medical tallies do not establish who controls the city.
 
 **Watch next:**
 
-- Certified national totals and turnout.
-- Concessions, legal challenges, or verified reports of unrest.
+- Verified control of the airport, presidency, assembly, radio, and major roads.
+- Federal, African Union, or UN mediation.
+- A reconciled casualty total and confirmation or rejection of airstrike reports.
+- Any al-Shabaab action that exploits the distraction.
 
-**Confidence:** High on the completed vote and absence of a national result by cutoff; no assessment of the winner.
+**Confidence:** High on fighting and hospital damage; Medium-Low on the toll and territorial control.
+
+### 6. Plateau State's mass attacks remain large and unattributed
+
+**What happened:** Amnesty International Nigeria reported at least 72 people killed in attacks across Plateau State from 3 to 5 December. A local association reported 80; both groups said more than 1,000 homes were destroyed. [AP reported](https://apnews.com/article/nigeria-violence-armed-groups-attacks-plateau-a27bd454afce7a198d914b284e4707c0) that no group had claimed responsibility and the attackers' identities remained unconfirmed.
+
+**Why it matters:**
+
+- Even the lower reported toll marks a severe multi-community security failure.
+- Early ethnic, religious, herder-farmer, or jihadist labels can drive reprisals before evidence identifies the perpetrators.
+- Simultaneous attacks do not by themselves prove one central command structure.
+
+**Context:** The state governor alleged that hundreds of attackers mobilized from neighboring states, but the inspected report supplied no public evidence for that claim. The tolls come from Amnesty and an affected-community association, not a reconciled police, hospital, or forensic list.
+
+**Watch next:**
+
+- Named-victim lists and reconciliation across police, hospitals, and morgues.
+- Arrests or forensic evidence connecting the attack sites.
+- Federal security deployments and rules for community protection.
+- Retaliatory violence or displacement.
+
+**Confidence:** Medium on the minimum toll and destruction; Low on identity, motive, and operational coordination.
 
 ## RAPID FIRE
 
-- **Saudi-Houthi exchange:** Saudi Arabia said a Houthi ballistic missile caused limited damage and no injuries at Farasan port; the Houthis claimed much greater damage. A Houthi health official separately alleged two deaths and six injuries from Saudi attacks. [AP could not independently verify](https://apnews.com/article/saudi-houthis-f16-doha-forum-gaza-december-5-2026-9e75a295d3fb01036a73ab0c8fd96e6c) the competing casualty and damage accounts.
-- **Lebanon:** Hezbollah leader Naim Kassem threatened unspecified “moves” over a judicial referral while also saying he wanted to avoid a clash with Lebanon's army. That is a rhetorical escalation, not yet evidence of new operations. [AP](https://apnews.com/article/saudi-houthis-f16-doha-forum-gaza-december-5-2026-9e75a295d3fb01036a73ab0c8fd96e6c)
-- **AI security diplomacy:** MI6 chief Blaise Metreweli called for independent pre-release testing, a retained human decision point, and China crisis hotlines and incident reporting. She said the UK would use its 2027 G20 presidency to push “AI for Good”; these are [British proposals](https://www.gov.uk/government/speeches/speech-by-blaise-metreweli-chief-of-sis-5-december-2026), not agreements.
-- **Russia casualty claim:** Ratcliffe called the Ukraine war a strategic stalemate and offered very high Russian casualty figures and ratios. The [public report](https://apnews.com/article/john-ratcliffe-cia-interview-trump-putin-iran-c94182c9d487e53d61d7f8af4516e247) supplies no methodology or comparable denominator, so treat them as a US intelligence leader's claim, not a verified count.
-- **World Bank:** The bank is seeking a $100 billion IDA22 replenishment. The inspected [Reuters report](https://www.gulf-times.com/gulftimes/uploads/pdf/2026/12/06/business-20261206-1-1796506802.pdf#page=6) did not establish donor commitments sufficient to reach that target.
+- **Ukraine's satellite constraint:** Army chief Mykhailo Drapatyi said Starshield restrictions in occupied territory impair some long-range drone operations and that Ukraine is working with three unnamed countries on alternatives. He also claimed a 25% drop in Ukrainian losses without publishing totals or a denominator. Treat both as Ukrainian military claims, not measured outcomes. [AP](https://apnews.com/article/russia-ukraine-war-zaporizhzhia-winter-faa211d3b3af094ab96c7827372bf050)
+- **Iran-war funding text:** A draft Senate amendment would include naval-blockade enforcement in its definition of "use of force" while preserving defensive, intelligence, training, humanitarian, and evacuation activities. It has not passed. The current funding law expires after 11 December. [Draft amendment](https://www.warren.senate.gov/wp-content/uploads/2026/12/Iran-War-Funding-Amendment.pdf) [Public Law 119-103](https://www.govinfo.gov/content/pkg/PLAW-119publ103/pdf/PLAW-119publ103.pdf)
+- **Congo Ebola response:** WHO Director-General Tedros said two men transporting Ebola supplies were killed and that conflict was restricting response work in eastern Congo. The deaths are verified as a WHO account; the scale of resulting transmission is not yet measured. [AP](https://apnews.com/article/congo-ebola-supplies-attack-deaths-cc38471dfc25c1f567fcf495b80f7111)
+- **South Africa and the G20:** The Trump administration is excluding South African government officials from the 14-15 December summit. The policy is strategically important but not new: Trump announced the intent in November 2025, so the current change is implementation, not a fresh diplomatic break. [AP](https://apnews.com/article/south-africa-g20-trump-united-states-53506d08b9c0f1f7cb14b89489b1de43) [Miami-Dade County](https://secure.miamidade.gov/employee/news-item.page?Mduid_news=news1796160279599388)
+- **Yemen's southern front:** UN envoy Hans Grundberg told AP that Houthi advances had brought the rebels within 60 kilometers of Aden. The warning is important, but the inspected item did not supply a same-window control map or establish a new territorial change. [AP](https://apnews.com/article/israel-gaza-iran-houthis-december-6-2026-a6899749279cb2e7559f0537c5798c50)
 
 ## CONTESTED CLAIMS / NARRATIVES
 
-### Five tankers exploded during unauthorized oil transfers
+### Fogas deliberately tried to violate the US blockade
 
-**Who is making it:** Iran's Revolutionary Guard Navy.
+**Who is making it:** US Central Command.
 
-**Evidence supporting it:** Iranian state television showed footage that appeared to depict vessels on fire.
+**Evidence supporting it:** CENTCOM named the vessel, said it had departed an Iranian port, described repeated directions and warnings, and released strike footage.
 
-**Evidence against / missing:** No verified vessel identities, independent count, owner statements, or established causes were available by the cutoff.
+**Evidence against / missing:** No inspected crew, owner, flag-state, radio, cargo, or AIS record independently establishes intent or the full sequence. The public record also lacks the US legal analysis.
+
+**Assessment:** Plausible as an attributed operational account; not independently established.
+
+### The blockade prevented more than $35 billion in Iranian crude exports
+
+**Who is making it:** US Central Command.
+
+**Evidence supporting it:** The command published the estimate alongside counts of redirected and disabled vessels.
+
+**Evidence against / missing:** No method, price assumption, time boundary, counterfactual volume, or treatment of evasion and overland exports.
+
+**Assessment:** Unclear; do not use as a verified performance measure.
+
+### Iran directed the Faisaliah Tower strike
+
+**Who is making it:** No inspected source published direct command evidence; Saudi officials argue Iranian support enables Houthi capability.
+
+**Evidence supporting it:** The public record supports a general support relationship between Iran and the Houthis.
+
+**Evidence against / missing:** General support is not command. No operation-specific communications, orders, weapon chain, or intelligence were published.
+
+**Assessment:** Unsupported for this specific strike.
+
+### The Plateau State attackers came from neighboring states
+
+**Who is making it:** Plateau Governor Caleb Mutfwang.
+
+**Evidence supporting it:** His public allegation followed a large, simultaneous attack sequence.
+
+**Evidence against / missing:** No public forensic, arrest, communications, or movement evidence accompanied the claim; attacker identity remained unconfirmed.
 
 **Assessment:** Unclear.
 
-### Friendly fire caused the US F-16 loss
-
-**Who is making it:** Iranian officials.
-
-**Evidence supporting it:** No public technical evidence inspected in this run.
-
-**Evidence against / missing:** The US confirmed the aircraft loss and pilot rescue but had not established the cause publicly; accident and hostile-action explanations remained open.
-
-**Assessment:** Weak pending an investigation.
-
-### India sponsored, and Afghanistan facilitated, the Reko Diq attack
-
-**Who is making it:** Pakistani authorities.
-
-**Evidence supporting it:** The inspected official statement asserted the connection.
-
-**Evidence against / missing:** The statement supplied no public evidence, and the allegation was not independently established.
-
-**Assessment:** Unsupported on the public record inspected.
-
-### Ratcliffe's Russian casualty totals and eight-to-one comparison
-
-**Who is making it:** CIA Director John Ratcliffe.
-
-**Evidence supporting it:** His position may give him access to classified estimates.
-
-**Evidence against / missing:** No public method, time interval, uncertainty range, or like-for-like Ukrainian denominator accompanied the figures.
-
-**Assessment:** Unclear; do not calculate from it.
-
 ## UPCOMING EVENTS
 
-- **2026-12-06:** Gadi Eisenkot's initial mandate to form an Israeli coalition is due to expire; reporting says he may seek an extension. [Times of Israel](https://www.timesofisrael.com/eisenkot-reportedly-holding-intense-coalition-talks-as-mandate-to-form-govt-nears-expiry/amp/)
-- **2026-12-07:** The ICC Assembly of States Parties' 25th session is scheduled to close in The Hague, with budget, cooperation, and governance decisions still relevant. [ICC](https://asp.icc-cpi.int/sessions/documentation/25th-session)
-- **2026-12-07 to 2026-12-11:** The PCA Cambodia-Thailand Conciliation Commission plans a site visit in both countries as part of their maritime-boundary process. [PCA](https://pca-cpa.org/en/news/pca-press-release-pca-case-no-2026-35-conciliation-between-the-kingdom-of-cambodia-and-the-kingdom-of-thailand-7/)
-- **2026-12-10:** EU energy ministers plan a policy debate on strengthening energy security, including gas-electricity interdependence and oil preparedness. [EU Council](https://www.consilium.europa.eu/en/meetings/tte/2026/12/10/)
-- **2026-12-11:** Current US federal funding expires at the end of the day unless Congress acts. [Public Law 119-103](https://www.govinfo.gov/content/pkg/PLAW-119publ103/html/PLAW-119publ103.htm)
-- **2026-12-11:** EU finance ministers are expected to discuss the economic and financial impact of Russia's war against Ukraine. [EU Council](https://www.consilium.europa.eu/en/meetings/ecofin/2026/12/11/)
-- **2026-12-11 to 2026-12-12:** Indian Prime Minister Narendra Modi is scheduled to visit Ottawa for talks with Canadian Prime Minister Mark Carney on trade, security, critical minerals, and other bilateral issues. [Prime Minister of Canada](https://www.pm.gc.ca/en/news/news-releases/2026/12/04/prime-minister-carney-welcome-prime-minister-india-narendra-modi)
+- **2026-12-07:** The ICC Assembly of States Parties is scheduled to close its 25th session in The Hague. [ICC](https://asp.icc-cpi.int/sessions/documentation/25th-session)
+- **2026-12-07:** The African Union election observation mission is scheduled to publish its preliminary assessment of Gambia's presidential election. [African Union](https://www.aupaps.org/en/article/arrival-statement-african-union-election-observation-mission-to-the-5-december-2026-presidential-election-in-the-republic-of-the-gambia)
+- **2026-12-07 to 2026-12-11:** The Cambodia-Thailand Conciliation Commission is scheduled to conduct site visits in both countries for the maritime-boundary process. [Permanent Court of Arbitration](https://docs.pca-cpa.org/2026/12/15c51d67-2026-35-pca-press-release.pdf)
+- **2026-12-10:** EU energy ministers plan a first policy debate on a new energy-security package, including gas-electricity interdependence and oil preparedness. [Council of the EU](https://www.consilium.europa.eu/en/meetings/tte/2026/12/10/)
+- **2026-12-11:** Current US federal funding expires at the end of the day unless Congress acts; Iran-war restrictions remain part of the negotiations, not enacted law. [Public Law 119-103](https://www.govinfo.gov/content/pkg/PLAW-119publ103/pdf/PLAW-119publ103.pdf)
+- **2026-12-11 to 2026-12-12:** Indian Prime Minister Narendra Modi is scheduled to visit Toronto and Ottawa for talks with Canadian Prime Minister Mark Carney. [Prime Minister of Canada](https://www.pm.gc.ca/en/news/news-releases/2026/12/04/prime-minister-carney-welcome-prime-minister-india-narendra-modi)
+- **2026-12-14:** The G20 leaders' summit opens in Doral, Florida, with South Africa's government excluded by the host. [Miami-Dade County](https://secure.miamidade.gov/employee/news-item.page?Mduid_news=news1796160279599388)
 
 ## SHOW FODDER
 
-### Can Pakistan secure Reko Diq without making the political problem worse?
+### When does blockade enforcement become strategically self-defeating?
 
-**Central question:** Is the attack a containable security failure or a warning that the project's security model will raise costs and deepen local opposition?
+**Central question:** Does attacking a noncompliant commercial tanker strengthen the blockade through deterrence, or widen the conflict faster than it suppresses Iranian revenue?
 
-**Competing interpretations:** One attack can be absorbed through a short pause and better protection; alternatively, recurrent attacks and a heavier security footprint could delay work and damage local legitimacy.
+**Competing interpretations:** A visible, casualty-free disabling shows credible enforcement and may increase compliance; alternatively, it exposes commercial crews to military force, invites asymmetric retaliation, and creates legal and alliance costs.
 
-**Key fact:** Eight workers are dead and operations are suspended, but Barrick has not yet published a restart date or revised schedule.
+**Key fact:** The United States unquestionably struck the *Fogas*, but the vessel's communications record, cargo, non-US testimony, and legal analysis are not public.
 
-**Bad argument to avoid:** “Foreign investment in Balochistan is now impossible.” One severe event does not establish the project's long-term trajectory.
+**Bad argument to avoid:** "CENTCOM called it a blockade violation, so the legality and facts are settled." A belligerent's statement is evidence of its position, not independent adjudication.
 
-### Can Congress write a war-funding limit that actually binds?
+### Can Eisenkot replace Netanyahu without being trapped by the coalition that installs him?
 
-**Central question:** Does the 11 December deadline give Congress genuine leverage over Iran operations, or will exceptions and shutdown politics hollow out the proposal?
+**Central question:** Is a minority emergency government a bridge to broader stability or a cabinet with too little cohesion to govern?
 
-**Competing interpretations:** Must-pass appropriations can impose a constraint the executive cannot ignore; alternatively, broad defensive and intelligence exceptions may preserve most operational discretion.
+**Competing interpretations:** Removing Netanyahu can unite enough parties to pass a budget and reset institutions; alternatively, agreement on one personnel question may collapse on conscription, Gaza, Iran, settlements, or outside Arab-party support.
 
-**Key fact:** Senators are negotiating a proposal, not implementing an enacted restriction.
+**Key fact:** Eisenkot completed the formal notification, but no confidence vote, swearing-in, or handoff had occurred by the cutoff.
 
-**Bad argument to avoid:** “Bipartisan talks mean Congress has already reclaimed its war powers.” Openness to discussion is not agreement on text or enforcement.
+**Bad argument to avoid:** "He formed a government, so Netanyahu is already out." The procedural threshold and transfer of power are distinct.
 
-### How should anyone act inside the Hormuz verification gap?
+### Is a low-damage hit on Riyadh a deterrence failure?
 
-**Central question:** When a confirmed aircraft loss is surrounded by unverified vessel counts and competing causal stories, should governments and markets wait for proof or plan against the worst case?
+**Central question:** Should Faisaliah be judged by physical damage or by the fact that a threatened drone reached a symbolic civilian target?
 
-**Competing interpretations:** Caution prevents propaganda from driving escalation; alternatively, delayed verification can itself justify temporary routing and force-protection changes.
+**Competing interpretations:** Limited damage and no injuries show resilience; alternatively, successful penetration imposes defense costs and gives the Houthis propaganda value even without mass casualties.
 
-**Key fact:** The F-16 loss and pilot rescue are confirmed, while the five-tanker count, transfer explanation, and friendly-fire cause are not.
+**Key fact:** The hit is confirmed, but the route, intercept history, and reason the UAV reached the tower are not public.
 
-**Bad argument to avoid:** “All these events happened together, so they must be one coordinated escalation.” The inspected evidence does not link them.
+**Bad argument to avoid:** "One hit proves Saudi air defenses do not work." A single penetration does not establish system-wide failure.
