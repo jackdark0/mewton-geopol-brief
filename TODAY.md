@@ -1,220 +1,206 @@
-# GEOPOLITICS DAILY — 2026-12-10
+# GEOPOLITICS DAILY - 2026-12-11
 
-**Research cutoff:** 2026-12-10 02:00:00 America/New_York
-**Research window:** approximately 2026-12-08 20:00 through 2026-12-10 02:00 America/New_York
+**Research cutoff:** 2026-12-11 02:00:00 America/New_York (07:00 UTC)  
+**Research window:** approximately 2026-12-09 20:00 through 2026-12-11 02:00 America/New_York
 
 ## BLUF
 
-- **Israel may be hours from a change of government, but it is not there yet.** Gadi Eisenkot signed United Torah Judaism, lifting his proposed coalition to as many as 54 seats. The December 10 confidence vote still depends on outside support, abstentions and possible defectors.
-- **Europe is moving from talking about “de-risking” to designing tools for it.** The Commission proposed DiversifyEU: a package for supply-chain diversification, faster trade defense and collective responses to economic pressure. It is a proposal, not an operative anti-China regime.
-- **Canada has formalized its response to a less dependable United States.** Its new North Star doctrine makes strategic autonomy and non-U.S. diversification explicit goals while keeping NORAD, NATO and the U.S. relationship at the center of Canadian security.
-- **The civilian cost of the Ukraine war worsened sharply.** The UN verified a 76% year-over-year rise in casualties in government-held Ukraine during the six months ending November 30, alongside a sustained assault on energy and other civilian infrastructure.
-- **Washington's connected-car firewall moved one chamber closer to law.** The House passed a broad bill covering vehicles, software and hardware tied to China and three other designated adversaries. Senate action remains the decisive test.
+- **Israel has a new prime minister, but not yet a new regional strategy.** Gadi Eisenkot won a 58-50 confidence vote. The narrow, abstention-dependent majority can change appointments and accountability quickly, while his support for the ongoing wars and opposition to Palestinian statehood point to near-term security-policy continuity.
+- **Washington moved a scarce long-range fires unit from Europe-facing to Pacific-facing command alignment.** No troops left Europe—the battalion remains in New York—but its planning, exercises and default contingency chain now favor the Indo-Pacific.
+- **Europe advanced its side of the burden-sharing equation.** EU negotiators provisionally agreed on common military-transit rules, including a five-day ceiling for certain permits. The gain is administrative; national vetoes, infrastructure gaps and formal adoption still matter.
+- **Houthi attacks are imposing visible political costs on Saudi Arabia.** An unnamed senior Saudi official says Mohammed bin Salman will skip the G20 to oversee security after a second Riyadh skyscraper was struck in less than a week. That is a pressure signal, not proof that Saudi air defenses have collapsed.
+- **Two security transitions remain unsettled.** A French draft would preserve limited UNIFIL functions during withdrawal without extending the mission, while North Korea conducted similar ballistic-missile salvos on consecutive days without revealing the systems or purpose.
 
 ## MAJOR DEVELOPMENTS
 
-### 1. Eisenkot gets his Haredi deal; Israel's confidence vote is still open
+### 1. Eisenkot takes power in Israel—on fragile arithmetic
 
-**What happened:** Eisenkot and United Torah Judaism signed a [coalition agreement](https://www.israelhayom.co.il/wp-content/uploads/2026/12/09/hskm_htztrpvt_shl_yhdvt_htvrh_1.pdf) on December 9. The deal can bring the proposed government to 54 of the Knesset's 120 seats—well short of a majority, but potentially enough to win if Arab parties support it from outside and fewer than 120 members vote. [AP reports](https://apnews.com/article/eisenkot-netanyahu-israel-knesset-politics-ultraorthodox-vote-95d79d4a017afabc4f8df77222de9482) that the platform includes a state inquiry into the October 7 security failures and action against settler violence. As of this edition's cutoff, the government had **not** been formed.
-
-The vote was scheduled for December 10, with [several potentially decisive votes still uncertain](https://www.timesofisrael.com/pivotal-knesset-vote-on-eisenkot-government-set-for-2-p-m-thursday-with-much-up-in-the-air/). That makes the agreement a real shift in probability, not a completed transfer of power.
+**What happened:** Israel's Knesset approved Gadi Eisenkot's government **58-50** on December 10, and he was sworn in that night. Eleven Joint List lawmakers abstained, while five expected supporters—including Naftali Bennett and two United Torah Judaism members—did not back the government. Eisenkot has promised an inquiry into the October 7 failures and action against settler violence, but he also supports the ongoing wars and opposes Palestinian statehood. ([AP](https://apnews.com/article/israel-eisenkot-government-knesset-vote-netanyahu-3660bfb5a382129737304048e7d66a1b))
 
 **Why it matters:**
 
-- A successful vote would remove Benjamin Netanyahu and open the first formal state inquiry into the October 7 failures promised by the proposed coalition.
-- The price of UTJ support keeps the unresolved Haredi conscription fight inside the new government's foundation.
-- A cabinet starting with at most 54 committed seats would depend on outside support. It could win the formation vote and still struggle to pass budgets or survive divisive war and West Bank decisions.
+- Control of the cabinet can change appointments, enforcement priorities and whether Israel conducts a state inquiry into October 7.
+- The vote installed a government; it did not prove a stable majority for budgets, military-service legislation or major war decisions.
+- Netanyahu's removal is a political break, but Eisenkot's stated positions do not support assuming an immediate break on Gaza, Lebanon, Iran or Palestinian statehood.
 
-**Context:** A confidence vote is decided by a majority of votes cast, not automatically by 61 affirmative votes. That is why abstentions and attendance are as important as the headline seat count.
+**Context:** The signed Yashar-UTJ coalition agreement anticipates a supplemental agreement within ten days and contains service-related annexes. It does not, by itself, settle the Haredi conscription fight. ([Knesset coalition agreement](https://main.knesset.gov.il/mk/government/Documents/CA38-YH.pdf))
 
 **Watch next:**
 
-- the roll call, abstentions and defections in the December 10 vote;
-- the promised follow-on agreement with UTJ, especially any enforceable conscription timetable;
-- the composition and mandate of an October 7 state inquiry if the government forms.
+- the supplemental UTJ agreement and any military-service bill;
+- the first cabinet decision on an October 7 inquiry;
+- budget and security votes that test whether the formation majority can be rebuilt.
 
-**Confidence:** High on the agreement and arithmetic; low on the vote's outcome at the cutoff.
+**Confidence:** High on the transfer of power and coalition fragility; medium on which policy changes first.
 
-### 2. Brussels proposes an economic-security toolkit built for dependency fights
+### 2. U.S. Army moves a long-range fires battalion from Europe to Pacific alignment
 
-**What happened:** The European Commission put forward [DiversifyEU](https://policy.trade.ec.europa.eu/economic-security_en), a three-part package aimed at high-risk supply dependencies and economic pressure. It combines a new diversification instrument, [faster trade-defense procedures](https://policy.trade.ec.europa.eu/economic-security/factsheet-faster-and-more-efficient-trade-defence_en) and [ReadyEU](https://policy.trade.ec.europa.eu/economic-security/factsheet-readyeu_en), a proposed rapid response and solidarity mechanism for escalatory economic measures.
-
-The diversification proposal could support alternative suppliers and use trade, funding or procurement measures against dangerous concentrations. Trade-defense cases could start registering imports immediately and move faster against circumvention. ReadyEU could coordinate measures affecting goods, services, investment, intellectual property and public procurement.
+**What happened:** The Army reassigned the Fort Drum-based 3rd Battalion, 12th Field Artillery Regiment from Multi-Domain Command-Europe to the 7th Infantry Division's Multi-Domain Command-Pacific. The unit fields HIMARS and Mid-Range Capability systems and remains based in New York. ([U.S. Army](https://www.army.mil/article/297304/army_reflags_two_brigades_under_7th_infantry_division); [former Europe unit page](https://www.mdce.army.mil/Subordinate-Units/3-12-FA-Long-Range-Fires-Battalion/)) AP's military sources say the unit will no longer fall automatically under the Europe command in a conflict; anonymous officials also said a planned Germany deployment was canceled. ([AP](https://apnews.com/article/europe-us-troops-long-range-missile-trump-a8fc77c1d97a1d8a0c6f67cc1a09d473))
 
 **Why it matters:**
 
-- This is an attempt to move beyond case-by-case antidumping tools toward active management of strategic dependence.
-- A collective mechanism could make it harder for a large trading partner to isolate and pressure one member state.
-- The same discretion creates risks: protectionism can be repackaged as security, and broad countermeasures can invite retaliation.
+- This is a concrete implementation of Indo-Pacific prioritization in a scarce theater-shaping capability.
+- Command alignment changes plans, exercises, logistics and habitual relationships before it changes physical basing.
+- Europe's net readiness loss cannot be calculated without knowing whether another U.S. or allied formation replaces the role.
 
-**Context:** China is the obvious political backdrop—[AP reports](https://apnews.com/article/eu-china-trade-tariffs-critical-minerals-21e5e5a7a61b5b94ccefcebe312c1884) that Beijing objected—but the proposed legal tools are not written as China-only measures. More important, the Commission has proposed them; the European Parliament and member states must still adopt them.
+**Context:** This was not a withdrawal of soldiers from Europe. The public Army announcement describes an organizational realignment; the operational contingency implications come from AP's anonymous-source reporting.
 
 **Watch next:**
 
-- Council and Parliament amendments to decision thresholds, remedy scope and Commission discretion;
-- the first sectors identified as high-risk dependencies;
-- Chinese diplomatic or trade responses before the package is enacted.
+- a named replacement for the battalion's former Europe tasks;
+- Pacific exercise or deployment orders for the unit;
+- confirmation of AP's report that further Europe-to-South Korea moves are being considered.
 
-**Confidence:** High on the package's content and pending status; medium on what survives legislation.
+**Confidence:** High that theater priority changed; medium on the size of the readiness transfer.
 
-### 3. Canada writes strategic autonomy into its foreign-policy doctrine
+### 3. EU reaches a provisional deal on military mobility
 
-**What happened:** Ottawa published [North Star: Canada's foreign policy](https://international.canada.ca/en/global-affairs/corporate/reports/foreign-policy), its first document of this kind in more than two decades. It organizes policy around two goals—strategic autonomy and national resilience—and three methods: diversify relationships, build eight strategic capabilities with trusted partners, and form flexible coalitions among middle powers.
-
-Those capabilities are emerging technology, critical minerals, defense, energy, transportation, pharmaceuticals and biotechnology, food security, and payments and investment. The document explicitly says Canada can no longer assume its U.S. economic partnership will continue in its previous form or remain overly reliant on one partner.
+**What happened:** Council and European Parliament negotiators reached a **provisional** agreement on the EU's first harmonized procedures for cross-border military movement. Certain permits would have a five-calendar-day ceiling; common forms and customs rules would cover armed forces and civilian contractors acting for them. The plan also includes an emergency framework, logistics pool, national coordinators and a digital platform planned by the end of 2029. ([Council of the EU](https://www.consilium.europa.eu/de/press/press-releases/2026/12/10/military-mobility-council-and-parliament-strike-a-deal-on-fast-tracking-the-movement-of-troops-and-equipment-across-europe/))
 
 **Why it matters:**
 
-- Canada now has a public test for future trade, defense and industrial policy: does a choice reduce single-partner exposure and build one of the eight capabilities?
-- The doctrine gives Ottawa a framework for bargaining with Washington without pretending that geography or integrated defense can be wished away.
-- Canada can offer partners energy, minerals, food and technology in return for production links and market access—but execution requires budgets, projects and trade deals that the document does not itself create.
+- Deterrence depends on whether reinforcements can cross borders quickly, not only on how many forces exist.
+- Common procedures can make reinforcement timelines more predictable and expose the next binding constraints—bridges, rail, ports, heavy lift and infrastructure protection.
+- The framework could extend under conditions to non-EU NATO allies, Ukraine and Moldova, improving interoperability beyond EU membership.
 
-**Context:** This is diversification, not a break with the United States. North Star also calls for a cooperative U.S. relationship and describes NORAD and NATO ties as having unmatched depth and significance. [AP's account](https://apnews.com/article/canada-foreign-policy-carney-trump-davos-anand-19c5f4b44bedcc568ab3fa7093ba4fa8) correctly places the doctrine in the U.S. trade-conflict context, but the policy preserves the core security relationship.
+**Context:** The rules are not in force. Council and Parliament must still approve and formally adopt them, and member states retain final authority over movements through their territory. This is a legal and administrative gain, not borderless military transit on demand.
 
 **Watch next:**
 
-- budget and procurement choices attached to the eight capabilities;
-- measurable progress toward doubling non-U.S. exports over the next decade;
-- whether disputes with Washington alter integrated programs such as NORAD or fighter procurement.
+- formal approval, adoption and application dates;
+- which permits receive the five-day ceiling and what exceptions apply;
+- the first emergency exercise and the investments tied to its bottlenecks.
 
-**Confidence:** High on the doctrinal change; medium on delivery.
+**Confidence:** High on the agreement's terms and limits; medium on implementation speed.
 
-### 4. UN: civilian harm in Ukraine is at its highest level since early 2022
+### 4. MBS skips the G20 as Houthi pressure reaches Riyadh
 
-**What happened:** In government-controlled Ukraine, the UN Human Rights Office [verified at least 2,087 civilians killed and 12,390 injured](https://ukraine.un.org/en/327337-ukraine-civilian-harm-highest-2022-new-un-human-rights-report-finds) from June 1 through November 30. That is a 76% increase over the same period in 2025. Monthly casualties over those six months were exceeded only during the first months of Russia's full-scale invasion.
-
-OHCHR also verified at least 108 civilians killed and 274 injured in occupied territory, while warning that the real number there is probably much higher because access and independent sources are limited. Its [full report](https://ukraine.un.org/en/327335-report-human-rights-situation-ukraine-1-june-30-november-2026) documents intensified Russian attacks on railways, shops, gas stations, private businesses and energy systems. It also records Ukrainian attacks on refineries, data centers, warehouses and energy facilities in Russia or occupied territory, and detention abuse by both parties.
+**What happened:** An unnamed senior Saudi official told AP that Crown Prince Mohammed bin Salman will not attend the December 14-15 G20 and will instead remain in Saudi Arabia to oversee security; Foreign Minister Faisal bin Farhan will lead the delegation. The decision follows acknowledged damage to a second Riyadh skyscraper in less than a week amid a wider run of Houthi attacks. ([AP](https://apnews.com/article/saudi-crown-prince-g20-summit-houthis-dc815e9bf1d8f3872d8c4c37b4b868a1); [official summit schedule](https://www.miamidade.gov/g20/))
 
 **Why it matters:**
 
-- The deterioration is sustained, not the product of one spectacular attack.
-- Repeated damage to energy and transport systems compounds through winter: outages last longer, repair stocks fall and civilian hardship rises.
-- Ukraine's partners face two linked tests—improving air defense and grid resilience while insisting on compliance with the laws of war by the side they support.
+- Missing a summit expected to include Donald Trump and Xi Jinping is a visible political and diplomatic cost.
+- The decision suggests that the Houthi campaign is commanding leadership attention and increasing pressure for better defense or outside support.
+- AP reports that Riyadh has sought U.S. support for strikes on the Houthis and that Trump has resisted; no public Saudi request was found.
 
-**Context:** These are **verified minimums**, not a full death toll. The occupied-territory denominator is especially incomplete. OHCHR says harming an opponent's general economy is not by itself a legitimate military objective; that legal conclusion should not be turned into a finding about intent in every individual strike.
+**Context:** The cancellation and stated rationale rest on an official who was not authorized to speak publicly. Strike damage is observable, but available evidence has no complete denominator for launches, interceptions or impacts. It cannot establish comprehensive air-defense failure.
 
 **Watch next:**
 
-- outage duration, grid-repair capacity and air-defense allocation through winter;
-- the next OHCHR casualty series, especially coverage of occupied territory;
-- incident-level investigations and evidence on prisoner and detainee abuse by both sides.
+- public Saudi confirmation of the delegation and rationale;
+- U.S. interceptor, intelligence, deployment or strike decisions;
+- any Saudi operational change in Yemen and reconciled launch/intercept data.
 
-**Confidence:** High on the verified trend; medium on its winter political and military effects.
+**Confidence:** Medium-high on the travel decision and pressure signal; low-medium on the next military response.
 
-### 5. The House advances a far-reaching connected-vehicle firewall
+### 5. French draft proposes a bridge through UNIFIL's final withdrawal
 
-**What happened:** The House passed the Connected Vehicle Security Act, H.R. 8730, by voice vote. The [House-passed text](https://docs.house.gov/billsthisweek/20261207/H8730_SUS_01_xml.pdf) would restrict the import, manufacture and sale of covered vehicles, software and connectivity hardware associated with entities tied to China, Russia, Iran or North Korea. It reaches ownership and control relationships as well as finished products, and includes phased dates, exclusions and government authorization processes.
+**What happened:** UN Security Council Resolution 2790 already ends UNIFIL operations on December 31, followed by an orderly withdrawal lasting up to one year. ([UN Peacekeeping](https://peacekeeping.un.org/en/node/130538); [UN mandate registry](https://mandates.un.org/mandate/S/RES/2790%282025%29?budget_location=%5B%22entity%22%2C%22UNIFIL%22%5D)) AP inspected a **French draft** that would preserve limited monitoring, humanitarian escort, demining, engineering, maritime-support and deconfliction tasks during drawdown while stating that these tasks do not extend the mandate. The draft would defer a decision on future multilateral support until March 31, 2027. ([AP](https://apnews.com/article/un-lebanon-peacekeeping-force-hezbollah-disarm-us-89f2c73ad48299ba12294960d2521b6a))
 
 **Why it matters:**
 
-- Washington is treating connected cars as cyber infrastructure capable of surveillance, remote interference and data extraction—not merely as imported consumer goods.
-- The broad software and hardware definitions could force global automakers to map and replace covered suppliers even when the finished vehicle carries a non-Chinese badge.
-- The bill combines national-security policy with industrial competition. That may build a durable bipartisan coalition even if the final rules change.
+- Limited monitoring and deconfliction could reduce the risk of a hard information and coordination gap on the Israel-Lebanon border.
+- Deferral buys negotiating time but leaves the successor architecture unresolved as withdrawal begins.
+- A narrow bridge cannot reproduce a full peacekeeping mission if force protection, troop contributions or Israeli and Lebanese cooperation fail.
 
-**Context:** This is not an immediate ban. [The House sponsor's release](https://debbiedingell.house.gov/news/documentsingle.aspx?DocumentID=7669) says the measure must still pass the Senate; [Axios reports](https://www.axios.com/2026/12/09/china-auto-congress-house-connected-vehicle-security-act) that Senate timing is uncertain. Effective dates, ownership thresholds and exceptions can still move.
+**Context:** The existing mandate end is settled; the bridge is not. No public copy of the French text was found before cutoff, so its terms rest on AP's document inspection. It could change or fail in the Security Council.
 
 **Watch next:**
 
-- whether the Senate takes up the House bill, its reported companion or a compromise;
-- changes to ownership thresholds and implementation dates;
-- automaker estimates of how much existing hardware and software would be covered.
+- publication, amendments and a Security Council vote on the French draft;
+- troop-contributor commitments and rules of engagement during withdrawal;
+- Lebanese army deployment and any monitoring gaps after December 31.
 
-**Confidence:** High on House action and scope; medium-low on enactment and final cost.
+**Confidence:** High on the existing mandate end; medium on adoption and operational effect of the proposed bridge.
 
-### 6. El-Fasher: rare access adds physical evidence—and exposes the limits of controlled access
+### 6. North Korea launches similar ballistic salvos on consecutive days
 
-**What happened:** In a rare visit to RSF-held el-Fasher, [AP journalists observed](https://apnews.com/article/sudan-war-rsf-exclusive-darfur-conflict-uae-01ca7f5d278ab34a92ce3520e91b7c8b) shrapnel damage at Saudi Hospital and unmarked graves. Survivors interviewed away from RSF supervision described mass burials; one said he helped bury roughly 250 people in about eight graves. RSF leader Mohamed Hamdan Dagalo acknowledged abuses by fighters while denying personal responsibility.
-
-The reporting is strongest because it discloses its limits. RSF personnel escorted the city visit, blocked the reporters from using their own phones, camera and translator during part of the trip, and mistranslated some questions before AP obtained an independent translation.
+**What happened:** South Korea's military detected several short-range ballistic missiles launched from the Pyongyang area on December 9 and another similar salvo on December 10. It reported flight distances of more than 800 kilometers and 900 kilometers, respectively; Japan separately detected a suspected ballistic launch. North Korean state media had not identified the systems or described the drills by cutoff. ([AP](https://apnews.com/article/north-korea-launch-tensions-08f76b191dc72a9a1fd33fee04b91cbd); [Yonhap](https://m-en.yna.co.kr/view/AEN20261210009952315?section=national%2Fdefense))
 
 **Why it matters:**
 
-- Physical traces and detailed survivor testimony make blanket claims that the dead were only combatants or cholera victims harder to sustain.
-- The evidence can support future accountability work if sites, medical records and witnesses are preserved.
-- Controlled access also shows why a precise toll and command chain remain contested.
+- Consecutive launches demonstrate the ability to conduct similar salvos on two days and can stress allied surveillance and defensive allocation.
+- They do not reveal stockpile depth, accuracy, reload time, launcher survivability or sustained wartime capacity.
+- Timing near the G20 makes coercive signaling a question worth asking, but no public evidence links the launches to the summit.
 
-**Context:** A UN report cited by AP says more than 6,000 people were killed during three days of the October 2025 assault. That is an attributed UN finding—not a body count AP independently reproduced during this visit. The new development is stronger evidence of mass killing, not a newly established exact total.
+**Context:** Kim Yo Jong separately rejected renewed U.S.-South Korean denuclearization language and described nuclear possession as irreversible. That establishes North Korea's political position, not the purpose of these launches.
 
 **Watch next:**
 
-- unrestricted UN or independent forensic access;
-- preservation and identification of grave sites and hospital records;
-- evidence connecting crimes in the field to named commanders and outside support networks.
+- DPRK imagery, system identification and drill description;
+- additional launches before or during the G20;
+- changes in U.S.-South Korea-Japan exercises or missile-defense posture.
 
-**Confidence:** High on AP's observations and disclosed access limits; medium on scale from testimony; low on an exact total.
+**Confidence:** High on the observed launches; low on intent and capability details.
 
 ## RAPID FIRE
 
-- **U.S. shutdown risk remains live:** The House passed a stopgap and partial full-year package 344-74, while a broader Senate package failed 45-50, short of the 60 votes required. [Current funding runs through December 11](https://www.whitehouse.gov/briefings-statements/2026/09/congressional-bill-h-r-6500-signed-into-law/); [the chambers had not agreed on identical text](https://apnews.com/article/house-senate-government-shutdown-deadline-funding-5d2a74b96dc631f635f292c504b1c45b) by the cutoff.
-- **North Korea launches at least two ballistic missiles:** Japan assessed that one flew about 530 km and another more than 870 km before falling outside Japanese territory and its exclusive economic zone; no damage was reported. [Japan said](https://www.mod.go.jp/j/press/news/2026/12/09e.html) the longer flight may have used an irregular trajectory. A further launch first reported after this edition's cutoff is excluded.
-- **EU-India trade pact moves toward signature:** The Council [authorized signature and provisional application](https://www.consilium.europa.eu/en/press/press-releases/2026/12/09/eu-india-council-greenlights-signature-of-historic-free-trade-agreement/) of the FTA. Signature is scheduled for December 16; Parliament's consent and internal procedures still stand between authorization and full entry into force.
-- **Defense bill text is out, not enacted:** Congressional committees released FY2027 authorization text with proposed provisions on Ukraine, Taiwan, force posture and campaign oversight. The release matters as a negotiating signal, but [the measure still required floor action](https://www.armed-services.senate.gov/press-releases/senate-armed-services-committee-releases-ndaa-text) at the cutoff.
+- **South Korea impeaches its chief justice:** The National Assembly passed the motion against Chief Justice Jo Hee-de **169-4** after the conservative opposition boycotted. Jo is suspended while the Constitutional Court decides whether to dismiss or reinstate him; the vote begins adjudication and does not establish the charges as true. ([AP](https://apnews.com/article/south-korea-seoul-judge-impeachment-martial-law-a3dc201c382033fb6e8afaebb1b7aa0c))
+- **Trump announces an expected U.S.-China trade-truce extension:** Trump said the truce due to expire January 10 will be extended. No Chinese pre-cutoff confirmation, joint text, duration or scope was public, so this is a U.S. claim—not yet a bilateral agreement. ([AP](https://apnews.com/article/trump-xi-china-trade-truce-c394aae6a241168badf116362542fccc))
+- **U.S. defense and surveillance bills hit a procedural wall:** The House rejected a rule for advancing an FY2027 defense-policy vehicle and Section 702 surveillance legislation **197-224**. The setback is reversible; it does not kill either policy. ([Reuters syndication](https://www.marketscreener.com/news/defense-policy-surveillance-bills-stall-in-us-house-ce7850d8da88f223); [AP on the defense bill](https://apnews.com/article/ndaa-defense-budget-military-trump-hegseth-b49a62fa840d3f07852ac4d8a1e23993))
+- **EU long-term budget bargaining slips to January:** European Council President António Costa's spokesperson said the 2028-2034 bargain was postponed after Spain's acting prime minister said domestic law prevented him from binding the next government. A Ukraine loan is entangled in the negotiations, but the wider December summit is not canceled. ([AP](https://apnews.com/article/european-union-budget-talks-spain-10cc183073b4dff182dce3fb116ba872))
+- **China sets 2027 priorities without a quantified package:** The Central Economic Work Conference emphasized domestic demand, employment, innovation, risk control, more active fiscal policy and moderately loose monetary policy. The official readout supplies direction, not the size or timing of stimulus. ([Chinese government/Xinhua](https://english.www.gov.cn/news/202612/10/content_WS6b1a97dbc6d00ca5f9a0ed45.html))
+- **Cabo Delgado violence displaces at least 54,880:** OCHA told AP that attacks from November 28 through December 7 displaced at least 54,880 people—more than half children—and security monitoring recorded at least 17 deaths. The underlying OCHA bulletin was not located, and no direct operational impact on Mozambique's offshore gas project is established. ([AP](https://apnews.com/article/mozambique-attacks-violence-cabo-delgado-un-7319a2536522ea5575498dd250193882))
 
 ## CONTESTED CLAIMS / NARRATIVES
 
-### “Eisenkot has already secured a stable majority.”
+### Eisenkot's victory means Israel has changed regional strategy
 
-**Who is making it:** Triumphal political framing after the UTJ agreement.
-**Evidence supporting it:** UTJ signed, and outside Arab-party support can make a minority government viable.
-**Evidence against / missing:** The proposed coalition has at most 54 seats; the vote had not occurred; several votes remained uncertain.
-**Assessment:** **Weak.** The agreement raises the odds of formation. It does not establish a majority or durability.
+**Who is making it:** Commentators treating Netanyahu's removal as proof of a policy reset.  
+**Evidence supporting it:** Eisenkot controls the cabinet and has promised an October 7 inquiry and action against settler violence.  
+**Evidence against / missing:** He supports the ongoing wars and opposes Palestinian statehood; no new cabinet action existed by cutoff, and the 58-50 coalition is fragile.  
+**Assessment:** **Weak.** Leadership and accountability changed; the direction of regional war policy has not yet been shown to change.
 
-### “DiversifyEU immediately gives Brussels new anti-China powers.”
+### The Army move is a U.S. troop withdrawal from Europe
 
-**Who is making it:** Commentary compressing a Commission proposal into an adopted regime.
-**Evidence supporting it:** The proposal includes strong trade, procurement and funding tools, and China is the central political backdrop.
-**Evidence against / missing:** Parliament and member states must adopt the package, and the text is country-neutral.
-**Assessment:** **False as stated.** It is a consequential proposal, not a new restriction already in force.
+**Who is making it:** Headlines collapsing command alignment into physical force posture.  
+**Evidence supporting it:** AP's military sources say the battalion will no longer be assigned automatically to Europe in a contingency and that a Germany deployment was canceled.  
+**Evidence against / missing:** The battalion remains at Fort Drum; the Army describes an organizational realignment, and no replacement plan or net capability denominator is public.  
+**Assessment:** **False as a troop-withdrawal claim; supported as a theater-priority shift.**
 
-### “Canada has broken with the United States.”
+### Saudi Arabia's defenses have failed
 
-**Who is making it:** Headlines treating strategic autonomy as decoupling.
-**Evidence supporting it:** North Star says Canada cannot assume the old U.S. economic relationship or rely too heavily on one partner.
-**Evidence against / missing:** The same policy preserves the U.S. relationship, NORAD and NATO as core structures; it cancels none of them.
-**Assessment:** **Weak.** Canada is seeking insurance and leverage through diversification, not separation.
+**Who is making it:** Houthi messaging and observers inferring systemic collapse from visible Riyadh impacts.  
+**Evidence supporting it:** Two skyscrapers were struck in less than a week, and an official links MBS's G20 absence to overseeing security.  
+**Evidence against / missing:** There is no reconciled count of launches, interceptions, attempted targets or impacts. A penetrated defense is not necessarily a failed defense.  
+**Assessment:** **Unclear.** The attacks are imposing political costs; system-wide performance cannot be measured from the available denominator.
 
-### “The UN's Ukraine figures are the full civilian toll.”
+### Washington and Beijing agreed to extend the trade truce
 
-**Who is making it:** Retellings that omit the word “verified.”
-**Evidence supporting it:** OHCHR provides specific counts under a documented verification process.
-**Evidence against / missing:** OHCHR explicitly says the true occupied-territory figure is likely much higher because access is limited.
-**Assessment:** **False.** They are verified minimums with defined territorial scope.
-
-### “AP independently counted more than 6,000 dead in el-Fasher.”
-
-**Who is making it:** Retellings that fuse AP's site visit with the UN estimate it cites.
-**Evidence supporting it:** AP observed graves and damage and obtained detailed burial testimony.
-**Evidence against / missing:** AP did not independently count 6,000 bodies; the UN supplies that attributed estimate, and access remains restricted.
-**Assessment:** **Unclear as an exact total; strongly supported as evidence of mass killing.**
+**Who is making it:** Donald Trump, speaking before the G20.  
+**Evidence supporting it:** Trump stated that the truce will be extended.  
+**Evidence against / missing:** No Chinese pre-cutoff confirmation, joint instrument, duration or product coverage was public.  
+**Assessment:** **Unclear.** Treat it as a U.S. announcement or expectation until Beijing confirms and terms appear.
 
 ## UPCOMING EVENTS
 
-- **2026-12-10:** Israel's Knesset is scheduled to hold the confidence vote on Eisenkot's proposed government. The outcome was not known at this edition's cutoff. EU energy ministers also meet to discuss [grid charges and energy-system security](https://www.consilium.europa.eu/en/meetings/tte/2026/12/10/).
-- **2026-12-11:** U.S. government funding runs through this date; failure to enact identical legislation would create a lapse. Narendra Modi begins a [two-day Canada visit](https://www.pm.gc.ca/en/news/news-releases/2026/12/04/prime-minister-carney-welcome-prime-minister-india-narendra-modi) focused on trade, energy, defense and technology.
-- **2026-12-13:** The EU and Gulf Cooperation Council are scheduled to hold their 30th ministerial meeting, a venue for regional security and economic coordination.
-- **2026-12-14:** EU foreign ministers meet, and the [G20 leaders' summit](https://www.consilium.europa.eu/en/meetings/calendar/) begins in the United States, running through December 15.
-- **2026-12-16:** The EU and India are scheduled to sign their free-trade agreement in Brussels alongside a leaders' meeting. Signature will not equal full entry into force.
-- **2026-12-17:** The [European Council begins a two-day summit](https://www.consilium.europa.eu/en/meetings/calendar/) with security, economic and legislative priorities on the agenda.
+- **2026-12-11:** U.S. government funding expires after this date absent new legislation. At the cutoff, final Senate action on the House stopgap was still pending. ([CRS](https://www.everycrsreport.com/reports/R49353.html); [AP](https://apnews.com/article/shutdown-spending-bill-house-senate-ca5c089ce4addfb8ec981a7be23ebddd))
+- **2026-12-13:** French Green members vote on an electoral alliance with La France Insoumise that includes a NATO-exit platform; the result will test how much foreign-policy divergence the left can absorb before the 2027 presidential race. ([Le Monde](https://www.lemonde.fr/en/politics/article/2026/12/02/2027-french-presidential-election-in-deal-with-lfi-greens-win-concessions-on-europe-but-sign-up-to-nato-exit_6793860_5.html))
+- **2026-12-14:** EU foreign ministers meet, creating the next formal venue for sanctions, Ukraine, Middle East and defense diplomacy. ([Council calendar](https://www.consilium.europa.eu/en/meetings/calendar/))
+- **2026-12-14 to 2026-12-15:** G20 leaders meet in Miami. Watch Trump-Xi trade terms, Saudi representation and whether Houthi or North Korean pressure alters bilateral agendas. ([official host page](https://www.miamidade.gov/g20/); [EU Council summit page](https://www.consilium.europa.eu/en/meetings/international-summit/2026/12/14-15/))
+- **2026-12-16 to 2026-12-17:** The European Central Bank holds a monetary-policy meeting followed by a press conference; energy shocks and European fiscal-defense demands raise the geopolitical stakes of its guidance. ([ECB](https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html))
+- **2026-12-17:** The Bank of England publishes its December rate decision and minutes. Its prior decision linked inflation pressure to Middle East energy disruption. ([Bank of England](https://www.bankofengland.co.uk/monetary-policy/upcoming-mpc-dates))
+- **2026-12-17 to 2026-12-18:** EU leaders meet in the European Council. The long-term budget bargain has slipped, but foreign-policy, security and institutional issues remain on the summit calendar. ([Council calendar](https://www.consilium.europa.eu/en/meetings/calendar/); [AP on the budget delay](https://apnews.com/article/european-union-budget-talks-spain-10cc183073b4dff182dce3fb116ba872))
 
 ## SHOW FODDER
 
-### Can an anti-Netanyahu coalition become a governing coalition?
+### Israel after Netanyahu: personnel break or policy break?
 
-**Central question:** Is the ability to win one confidence vote enough to produce a workable Israeli government?
-**Competing interpretations:** One view says outside Arab support and a shared interest in replacing Netanyahu can sustain a minority cabinet. The other says the coalition's Haredi, security and West Bank contradictions will surface as soon as it must govern.
-**Key fact:** Eisenkot's proposed coalition has at most 54 committed seats; every important vote may require outside support.
-**Bad argument to avoid:** “The deal means Netanyahu is already gone.” That imports a post-cutoff outcome and confuses an agreement with a completed vote.
+**Central question:** How much can Eisenkot change when his coalition depends on abstentions and his security positions overlap with Netanyahu's?  
+**Competing interpretations:** One view sees cabinet control and an October 7 inquiry as a genuine institutional reset; the other sees a brittle anti-Netanyahu alignment that will preserve core war policy.  
+**Key fact:** The government passed 58-50, with eleven abstentions and five expected supporters withholding their votes.  
+**Bad argument to avoid:** Treating a change of prime minister as automatic proof of either peace or democratic repair.
 
-### Is DiversifyEU de-risking or protectionism with better branding?
+### Pacific pivot versus European self-help
 
-**Central question:** When does resilience policy become a discretionary shield for domestic industry?
-**Competing interpretations:** Supporters see a necessary response to weaponized dependencies and coercion. Critics can reasonably fear vague security tests, political supplier selection and retaliation.
-**Key fact:** The proposal goes beyond ordinary trade-defense cases, but no new restriction exists until the EU legislature acts and a measure is applied.
-**Bad argument to avoid:** “Any trade with China is dependence.” Concentration, substitutability and coercive leverage—not the existence of trade—are the strategic variables.
+**Central question:** Does moving a U.S. long-range fires battalion toward Pacific command make Europe meaningfully less secure, or is it exactly the pressure needed for European capacity-building?  
+**Competing interpretations:** The move can be read as a real loss of automatic U.S. contingency support, or as a planning adjustment that Europe can offset through allied systems and faster cross-border mobility.  
+**Key fact:** The unit remains in New York; the Army changed its command alignment while EU negotiators separately agreed on common military-transit procedures.  
+**Bad argument to avoid:** Calling an organizational reassignment a troop withdrawal—or treating permit reform as a substitute for missiles, rail capacity and bridges.
 
-### What would Canadian strategic autonomy look like in practice?
+### What does Saudi pressure produce next?
 
-**Central question:** Can Canada meaningfully reduce U.S. exposure without paying prohibitive economic and security costs?
-**Competing interpretations:** North Star may become a durable framework for partner, procurement and infrastructure choices. Or it may remain a label for diversification that market forces and continental integration sharply limit.
-**Key fact:** The doctrine preserves NORAD and NATO while setting a goal to double non-U.S. exports over a decade.
-**Bad argument to avoid:** “Autonomy means neutrality.” Canada's stated path is more partnerships and stronger allied capability, not isolation.
+**Central question:** Do visible Houthi strikes push Riyadh toward a larger Yemen campaign, more U.S. dependence or renewed bargaining?  
+**Competing interpretations:** Skipping the G20 could signal preparation for escalation, urgent defensive repair or political crisis management without a settled military response.  
+**Key fact:** A senior Saudi official tied MBS's absence to overseeing security, but the explanation is anonymous and the launch/intercept denominator is unknown.  
+**Bad argument to avoid:** Inferring total air-defense collapse—or an imminent offensive—from two visible impacts and one canceled trip.
