@@ -1,189 +1,242 @@
-# GEOPOLITICS DAILY - 2026-12-13
+# GEOPOLITICS DAILY - 2026-12-14
 
-**Research cutoff:** 2026-12-13 02:00:00 America/New_York  
-**Research window:** approximately 2026-12-11 20:00 to 2026-12-13 02:00 America/New_York
+**Research cutoff:** 2026-12-14 02:00:00 America/New_York
+**Research window:** approximately 2026-12-12 20:00 to 2026-12-14 02:00 America/New_York
 
 ## BLUF
 
-- **Canada and India turned their diplomatic reset into an institutional package:** they completed negotiations on a trade agreement and announced new security, defense, customs and mobility mechanisms. The trade text is not yet signed or in force.
-- **The Miami G20 is shaping up as a platform for side deals, not a consensus breakthrough:** Trump is scheduled to sign a Vietnam trade agreement, dine privately with Xi Jinping and announce a Central Asian transport-corridor declaration. All remain prospective at cutoff.
-- **The Houthis paired economic-target warnings with another reported missile-and-drone salvo:** Saudi forces said they intercepted weapons headed toward Riyadh and western Saudi Arabia. No December 12 impact, or weapon aimed specifically at Jeddah port, was independently verified.
-- **Belgium's government fell over the budget:** Bart De Wever's cabinet is now in caretaker status, making new fiscal and defense choices harder without paralyzing the EU institutions based in Brussels.
-- **Washington bought three months, not a foreign-policy settlement:** a signed stopgap funds most of the U.S. government through March 19. It leaves out a proposed Iran-war restriction, but that omission is not an authorization for war.
+- Kuwait said it responded to hostile drones, while Iran claimed it targeted a U.S. drone-control site at Ali Al Salem Air Base. The attempted escalation is confirmed; a successful hit, damage and casualties are not.
+- Putin said Russia placed the Sarmat ICBM on combat duty. Satellite analysis supports a narrower conclusion that operational service was beginning, not a verified missile count or full-regiment readiness.
+- Trump pressed Saudi Arabia to normalize relations with Israel but would not say that refusal would block the U.S.-Saudi nuclear framework. The legal text omits normalization, is not shown to be in force and does not presently authorize enrichment.
+- Israel's new government announced a state inquiry into the October 7 failures and plans to restore diplomatic representation in Ireland and Spain. These are institutional changes, not evidence of a reversal on Palestinian statehood or military policy.
+- Newly public evidence says forces loyal to former South West president Abdiaziz Laftagareen control most of Baidoa, while federal forces remain at an AU-protected airport enclave. France's Greens also ratified a 2027 left coalition whose platform conditionally seeks a gradual NATO exit.
 
 ## MAJOR DEVELOPMENTS
 
-### 1. Canada and India complete trade talks and build a security architecture
+### 1. Kuwait engages hostile drones; Iran claims the target was a U.S.-used base
 
-**What happened:** Prime Ministers Mark Carney and Narendra Modi announced that their governments had [completed negotiations on a Comprehensive Economic Partnership Agreement](https://www.pm.gc.ca/en/news/statements/2026/12/12/joint-statement-prime-minister-carney-and-prime-minister). The package also includes a joint security task force and arrangements on customs, defense, classified information, energy, critical minerals and mobility. The [joint trade statement](https://www.commerce.gov.in/files/2026-12/India%20CEPA%20-%20MINT%20Joint%20Statement%20EN.pdf) says the agreement covers goods, services, digital trade and temporary entry while preserving safeguards for sensitive sectors. Formal signature is planned for 2027; the agreement is not yet in force.
-
-**Why it matters:**
-
-- Canada gets a credible route to reduce its extreme dependence on the U.S. market, while India gains access to Canadian resources, capital and technology without joining a bloc.
-- The security mechanisms may matter as much as the tariff schedule: they create repeatable channels after the 2024 diplomatic expulsions and allegations of Indian involvement in violence in Canada.
-- The reset compartmentalizes rather than resolves the accountability dispute. Commercial cooperation can deepen while the underlying political risk remains.
-
-**Context:** Carney said the agreement would cut or eliminate tariffs on more than 95% of traded goods, according to [AP's account of the visit](https://apnews.com/article/canada-india-modi-trade-0c29d2d0c4c480d482257a476b321ade). That is a leader's description of an unpublished final schedule, not a denominator the desk could independently audit.
-
-**Watch next:**
-
-- publication, signature and ratification of the legal text and tariff schedules;
-- the first products of the joint security task force and classified-information arrangement;
-- whether criminal-accountability disputes disrupt implementation.
-
-**Confidence:** High on negotiation completion and the announced framework; Medium on delivery before signature.
-
-### 2. G20 diplomacy moves into bilateral and minilateral side deals
-
-**What happened:** Ahead of the December 14-15 Miami summit, the White House laid out a schedule centered on discrete transactions: a planned U.S.-Vietnam trade signing, a private Trump-Xi dinner, a meeting with Turkey's Recep Tayyip Erdogan and a joint declaration with Armenia, Azerbaijan, Uzbekistan and Kazakhstan on the Trump Route transport corridor. [AP reports](https://apnews.com/article/g20-summit-trump-xi-trade-erdogan-vietnam-c69daa5a7724b84904df5d577ee09a58) that each is expected during the summit; none had happened by cutoff. A U.S. official separately [lowered expectations for the Xi meeting](https://apnews.com/article/trump-g20-xi-nvidia-trade-1b294e807f6d707c04d60dd84d83a0ab), calling it a stocktaking exercise with no major announcement expected.
+**What happened:** Kuwait's military said it was responding to hostile drones shortly before cutoff, and its Foreign Ministry condemned a sovereignty violation and dangerous escalation. Iran's Revolutionary Guard claimed it targeted a radio command-and-control center for U.S. drones at Ali Al Salem Air Base. The in-scope report does **not** establish that a weapon reached the base or caused damage. ([AP](https://apnews.com/article/mideast-wars-kuwait-iran-houthis-503f63be3b61d5ce0845a099ab278d81))
 
 **Why it matters:**
 
-- Concrete side agreements may be easier than a meaningful G20 consensus, especially on trade, technology and the wars dividing members.
-- A modest U.S.-China truce extension is more plausible than a comprehensive settlement while disputes over advanced chips and rare earths persist.
-- The Eurasian corridor declaration could improve east-west connectivity, but a political declaration does not finance, build or operate cross-border infrastructure.
+- Iran is again putting a Gulf host of U.S. forces under direct pressure, even if the attack was limited or intercepted.
+- Kuwait must protect U.S.-linked infrastructure while trying to keep its territory from becoming a primary front.
+- The same coercive contest is affecting Hormuz: the multinational maritime monitor JMIC recorded four tanker strikes since December 1 and traffic below the 2025 baseline, but said Iranian mine claims remain unconfirmed. ([JMIC advisory](https://www.ukmto.org/-/media/ukmto/products/update-122-jmic-advisory-13-dec.pdf))
 
-**Context:** The official summit agenda lists sessions on growth, innovation and energy, but the visible deliverables are mostly outside that collective format. The [European Council's summit page](https://www.consilium.europa.eu/en/meetings/international-summit/2026/12/14-15/) confirms the December 14-15 dates and agenda.
+**Context:** Iran also claimed that a U.S. attack on Hengam Island preceded its operation. No pre-cutoff U.S. acknowledgment or independent damage evidence was found. This edition excludes details first reported after the 02:00 cutoff.
 
 **Watch next:**
 
-- signed text, tariff terms and effective dates for the Vietnam agreement;
-- any extension or replacement of the U.S.-China trade truce before its January deadline;
-- financing, customs and security commitments attached to the corridor declaration.
+- a U.S. or Kuwaiti damage assessment, imagery or casualty report;
+- force-protection changes at Gulf bases or host-government limits on U.S. operations;
+- physical evidence identifying the weapons used in recent tanker attacks.
 
-**Confidence:** Medium-High on the announced schedule; Low-Medium on results until texts are signed.
+**Confidence:** High on Kuwait's response and Iran's stated target; Low-Medium on impact and the Hengam causal narrative.
 
-### 3. Houthi warnings widen the attack surface even without a verified hit
+### 2. Putin says Sarmat has entered combat duty
 
-**What happened:** The Houthis publicly warned that Jeddah Islamic Port and Riyadh's financial district were targets. Saudi-led coalition statements then said air defenses intercepted two ballistic missiles headed toward Riyadh, two drones, and another drone in the kingdom's western region. [AFP heard an explosion in Riyadh and reported the coalition account](https://english.ahram.org.eg/NewsContentP/2/585695/World/Saudiled-coalition-intercepts-two-Houthi-missiles,.aspx). The desk found no independent December 12 impact record and no evidence tying the western-region drone specifically to Jeddah port.
+**What happened:** Putin said Russia placed the Sarmat strategic missile system on combat duty “a couple of months” ago. Independent IISS satellite analysis had already judged that June imagery was consistent with Sarmat beginning operational service at Uzhur, but neither source establishes how many missiles are loaded or whether a full regiment is ready. ([AP](https://apnews.com/article/545cf38e4968ca9689ce69ba973835df), [IISS](https://www.iiss.org/online-analysis/missile-dialogue-initiative/2026/11/sarmat-better-late-than-never-for-moscow))
 
 **Why it matters:**
 
-- Naming ports and financial centers can impose economic and psychological costs even when defenses work; businesses and insurers must price the threat rather than wait for a confirmed hit.
-- Repeated salvos force Saudi Arabia to divide defensive attention among population centers, ports, energy facilities and military sites.
-- The episode shows reach and intent, but it does not establish Iranian direction, Saudi interceptor depletion or successful damage.
+- Even a limited initial deployment advances replacement of Russia's aging heavy ICBMs.
+- The immediate effect is force-renewal signaling, not a demonstrated change in Russia's nuclear-use threshold or the strategic balance.
+- Years of delays and test failures make the gap between Moscow's readiness label and independently observable deployment especially important. ([SIPRI](https://www.sipri.org/sites/default/files/YB26%2008%20World%20Nuclear%20Forces.pdf))
 
-**Context:** Saudi Arabia's official news service separately carried the coalition's [two-missile intercept statement](https://www.spa.gov.sa/en/N2749332). That is a direct belligerent claim, not independent verification. A December 9 strike that Saudi Arabia says injured 13 people at Riyadh's Kingdom Tower makes the new warnings more credible to commercial risk managers, but it does not prove the December 12 target set.
+**Context:** Russia announced a successful Sarmat test in May, but public evidence still does not establish a deployed missile count, tested reliability or a doctrine change. ([AP](https://apnews.com/article/2dcf48ff661b968f578a559d42d40445))
 
 **Watch next:**
 
-- port restrictions, shipping diversions or insurer notices tied to Jeddah;
-- confirmed debris, impacts and reconciled launch counts;
-- changes in Saudi or allied air-defense deployments.
+- imagery showing loaded or active silos at the 62nd Missile Division;
+- a Russian unit designation, missile count or Defense Ministry deployment order;
+- any corresponding change in doctrine or independently assessed force totals.
 
-**Confidence:** High on the public warnings; Medium on the Saudi launch/intercept account; Low on inferred economic or inventory effects.
+**Confidence:** High that Putin made the statement; Medium that it reflects a limited operational transition; Low on force size and readiness detail.
 
-### 4. Belgium enters caretaker rule after its budget coalition collapses
+### 3. Trump leaves the Saudi nuclear deal's normalization condition unresolved
 
-**What happened:** King Philippe accepted Prime Minister Bart De Wever's government's resignation on December 12 after the five-party coalition failed to agree on a multiyear budget package. [AP reports](https://apnews.com/article/belgium-prime-minister-resigns-budget-economy-7387c2c0395712eb8b83150719cc2684) that the cabinet will continue in a caretaker role while the king consults party leaders.
+**What happened:** Trump urged Saudi Arabia to join the Abraham Accords during a meeting with Saudi Defense Minister Khalid bin Salman, but declined to say he would withhold the nuclear framework if Riyadh refused. The published agreement contains no Israel condition and enters into force only after a later diplomatic note confirms that both sides completed their domestic requirements. No pre-cutoff source inspected here establishes that the notes were exchanged. ([AP](https://apnews.com/article/trump-saudi-arabia-houthis-abraham-accords-g20-7f1523cf68d6c746cd9815d9b2ac705c), [official agreement, Article 16](https://www.govinfo.gov/content/pkg/CDOC-119hdoc191/pdf/CDOC-119hdoc191.pdf), [CRS](https://www.everycrsreport.com/reports/R49518.html))
 
 **Why it matters:**
 
-- Belgium's high debt and rising borrowing costs make additional defense spending harder precisely when allies want Europe to carry more of the burden.
-- A caretaker cabinet can maintain continuity but has less political room for new fiscal, defense or sanctions commitments.
-- The collapse does not freeze the EU or NATO institutions headquartered in Brussels. Any effect on Belgian positions toward Russian assets or EU spending must be demonstrated, not assumed.
+- Washington is relying on a political condition that is absent from the public legal trigger, leaving both Saudi and Israeli planners unsure how hard the condition is.
+- Ambiguity may preserve bargaining leverage, but exchanging the notes without normalization would reveal that the condition was discretionary.
+- The proliferation debate is narrower than the rhetoric: the framework creates a study and possible pathway, not a current Saudi right to enrich uranium.
 
-**Context:** The coalition had been seeking a large fiscal adjustment; [Reuters reported](https://www.marketscreener.com/news/belgian-government-collapses-premier-de-wever-quits-amid-budget-spat-ce7850d9db81f320) that debt was forecast to reach 113.4% of GDP in 2027. An unnamed official told Reuters that Belgium's existing EU positions should continue under the caretaker government.
+**Context:** Future enrichment or U.S. support would require later written consent and safeguards. The bilateral safeguards cover relevant sites and include short-notice IAEA access, but they are not equivalent to an IAEA Additional Protocol. ([official agreement, Articles 7 and 10](https://www.govinfo.gov/content/pkg/CDOC-119hdoc191/pdf/CDOC-119hdoc191.pdf), [Arms Control Association](https://www.armscontrol.org/act/2026-12/news/iaea-board-backs-us-saudi-safeguards-agreement))
 
 **Watch next:**
 
-- the king's consultations and whether parties attempt a new coalition or seek an election;
-- provisional budget arrangements for 2027;
-- any explicit change in defense spending, Euroclear policy or Belgium's EU fiscal position.
+- public confirmation that the Article 16 diplomatic notes were exchanged;
+- Saudi language tying normalization to Palestinian statehood;
+- the scope of the joint enrichment study, contracts and export licenses.
 
-**Confidence:** High on the institutional change; Medium on its strategic effects.
+**Confidence:** High on the legal text and Trump's non-answer; Low-Medium on how the administration will implement the political condition.
 
-### 5. U.S. stopgap ends the immediate shutdown threat but defers the Iran fight
+### 4. Israel announces an October 7 inquiry and a diplomatic repair push
 
-**What happened:** President Trump signed H.R. 1520 on December 12, funding most federal agencies through March 19, 2027. The measure also provides full-year funding for military construction, veterans affairs and the legislative branch. [Congress's shutdown tracker](https://gov.house/government-shutdown/) records the enactment; [AP reports](https://apnews.com/article/trump-government-shutdown-funding-march-deadline-f13c82f6a5b1f25e14dc8a0cf4792a03) that the law excludes a proposed restriction on offensive military operations against Iran.
+**What happened:** Israel's new government said the Cabinet would approve a state commission of inquiry into the October 7 failures. Foreign Minister Yair Lapid also announced plans to reopen Israel's embassy in Dublin and return an ambassador to Madrid. These steps had been announced, not completed, at cutoff. ([AP](https://apnews.com/article/houthis-iran-6fdedcb3fc6103b5af10481cda63fd8b), [Knesset](https://main.knesset.gov.il/en/news/pressreleases/pages/press101226q.aspx), [Israeli Foreign Ministry](https://www.gov.il/en/pages/remarks-by-incoming-minister-of-foreign-affairs-yair-lapid-at-the-ministry-of-foreign-affairs-handover-ceremony-jerusalem-13-dec-2026))
 
 **Why it matters:**
 
-- Enactment removes the immediate shutdown trigger Trump had linked to possible disruption of overseas troops and aid.
-- Leaving the Iran restriction out preserves the preexisting dispute; it does not positively authorize war or establish a dedicated appropriation for new operations.
-- The next deadline comes after Democrats take control of both chambers, making Iran, Ukraine and overseas posture plausible bargaining points.
+- A state commission has more independence than a ministerial review because the Supreme Court president appoints its chair and members. ([Israeli Judicial Authority](https://www.gov.il/en/pages/the_judicial_authority_official_inquiry_committees))
+- A credible mandate could move responsibility for October 7 from partisan accusation toward an evidentiary record covering military and political decisions.
+- Restored European channels can improve coordination, but diplomatic tone can change faster than policy in Gaza or the West Bank.
 
-**Context:** Only two of the twelve regular appropriations bills are now law. Most agencies remain on temporary funding rates, so allies and military planners have continuity, not a settled annual budget.
+**Context:** Lapid said Israel should honor agreements and use less confrontational diplomacy. The government still opposed Palestinian statehood in the coming years, and Israeli strikes continued. Ireland welcomed the proposed Dublin step. ([AP](https://apnews.com/article/houthis-iran-6fdedcb3fc6103b5af10481cda63fd8b), [Irish Examiner](https://www.irishexaminer.com/news/politics/arid-41949892.html))
 
 **Watch next:**
 
-- incoming committee language on Iran, Ukraine and overseas deployments;
-- Pentagon execution under temporary funding rates;
-- negotiations ahead of the March 19 deadline.
+- the inquiry's formal mandate, membership and terminal date;
+- actual dates for restoring representation in Dublin and Madrid;
+- measurable changes in Gaza aid access, strike rules or settler-violence enforcement.
 
-**Confidence:** High on the law's status and terms; Medium on the next round's bargaining agenda.
+**Confidence:** High on the announcements and legal mechanism; Medium-Low on broader strategic change before implementation.
+
+### 5. New evidence says Laftagareen forces control most of Baidoa
+
+**What happened:** An internal African Union memo reviewed by AP says forces loyal to former South West state president Abdiaziz Laftagareen took Baidoa. Federal and allied regional forces retreated to the airport base protected by Ethiopian peacekeepers. The territorial shift appears to have happened around December 8; what changed inside this edition's window is the public, AU-memo-backed assessment of control. ([AP](https://apnews.com/article/somalia-clashes-baidoa-e8202cde70e97b2a58018542e0bf54c0))
+
+**Why it matters:**
+
+- Loss of most of a regional capital is a visible defeat for federal authority even while Mogadishu retains an airport enclave.
+- AUSSOM risks appearing partisan if it helps retake the city, but a passive airport defense could freeze the control line and leave the political dispute unresolved.
+- Fighting near the airport could draw Ethiopian peacekeepers directly into a Somali federal-regional conflict.
+
+**Context:** Somalia's Cabinet called on AUSSOM to protect civilians and government facilities. Its allegations of al-Shabab and foreign sponsorship were not supported by public evidence inspected here; a recent U.N. report records competing claims in the longer dispute. ([SONNA](https://sonna.so/en/article/Council-of-Ministers-adopts-resolution-on-attack-on-South-West-State-calls-on-AUSSOM-to-act), [United Nations](https://digitallibrary.un.org/record/4132165/files/S_2026_862-EN.pdf))
+
+**Watch next:**
+
+- changes at the airport perimeter and access routes;
+- an AU statement defining AUSSOM's role;
+- verified federal-Laftagareen talks or evidence of al-Shabab command, personnel or financing.
+
+**Confidence:** Medium-High on effective control of most of Baidoa; Low on sponsorship claims and casualty totals.
+
+### 6. French Greens ratify Mélenchon's coalition and its conditional NATO-exit plank
+
+**What happened:** Members of France's Ecologists approved a joint 2027 presidential and legislative coalition with France Unbowed by 67% of votes cast. The platform calls for a gradual French exit from NATO as autonomous European capabilities develop, starting with integrated command and subject to a National Assembly decision. ([AP](https://apnews.com/article/france-elections-greens-france-unbowed-decc5dd3bed9bfeffcfad90cb287b7ff), [coalition agreement](https://ukrainesolidaritycampaign.org/wp-content/uploads/2026/12/accord-coalition-v2.pdf))
+
+**Why it matters:**
+
+- Ratification turns a negotiated text into a joint electoral commitment and reduces one source of fragmentation on the French left.
+- A French exit would be strategically large because France is the EU's only nuclear power, but electoral victory, European substitutes and parliamentary approval all remain uncertain.
+- The same agreement backs Ukraine's recognized borders and continued financial aid, weapons and sanctions, complicating the easy label “pro-Russian.”
+
+**Context:** France is not leaving NATO now. The program tries to make European defense autonomy the bridge between Ukraine support and eventual alliance withdrawal; it provides no proof that the necessary capacity or parliamentary votes will exist.
+
+**Watch next:**
+
+- coalition durability and joint candidate selection;
+- polling with full methods and field dates;
+- budget and force-planning details for the proposed European alternative.
+
+**Confidence:** High on the vote and platform; Low-Medium on electoral and geopolitical consequences.
 
 ## RAPID FIRE
 
-- **Nicaragua succession watch, evidence thin:** Two exile news outlets told [AP](https://apnews.com/article/nicaragua-ortega-rosario-murillo-sandinist-86c8ed0baf3838ad605b66874ddd59aa) that President Daniel Ortega is seriously ill or hospitalized, citing unnamed sources close to the ruling family. The government did not respond, Ortega has not appeared publicly since November 9, and the desk could not independently verify his condition.
-- **Khamenei declines a broader religious title:** Iran's supreme leader rejected calls for him to act as the top Shiite religious authority after a Qom clerical body endorsed him, according to [Reuters](https://new.streetinsider.com/Reuters/Irans%2BKhamenei%2Brejects%2Bcalls%2Bto%2Bact%2Bas%2Btop%2BShiite%2BMuslim%2Bauthority/27468652.html). The public statement does not establish a factional split or explain his motive.
-- **Europe corrects its year-end calendar:** The previously advertised December 17-18 European Council has been replaced by a [December 16 dinner with Indian Prime Minister Modi](https://www.consilium.europa.eu/en/meetings/european-council/2026/12/16/). The Council president [postponed the EU budget discussion until January](https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/17-18-december-european-council-statement-by-the-spokesperson-for-the-president-of-the-european-council/pdf/) because Spain's caretaker government could not provide the needed political mandate.
+- **EU-China:** Xi Jinping, António Costa and Ursula von der Leyen met in Miami. The EU welcomed “concrete progress” in consultations but disclosed no specific market-access concession, deadline or signed instrument; Beijing warned against turning de-risking into exclusion. ([EU readout](https://www.consilium.europa.eu/en/press/press-releases/2026/12/13/joint-read-out-from-president-antonio-costa-and-president-ursula-von-der-leyen-following-their-meeting-with-president-xi-jinping-miami-13-december-2026/), [Chinese Foreign Ministry](https://www.fmprc.gov.cn/mfa_eng/xw/zyxw/202612/t20261214_12079114.html))
+- **Colombia:** The army said two explosive-drone attacks in Norte de Santander killed six soldiers and wounded nine. No group had been publicly attributed responsibility in the initial reporting. ([AP](https://apnews.com/article/8492a13bcf271257b762f8cc0f430196), [El País](https://elpais.com/america-colombia/2026-12-13/seis-militares-mueren-en-un-nuevo-atentado-con-drones-en-norte-de-santander.html))
+- **Ukraine:** Russian attacks damaged critical infrastructure in six regions and caused a blackout in Zhytomyr, according to Ukrainian officials. Detailed weekly weapon totals and a Russian claim about military cargo aboard ships near Odesa were not independently confirmed. ([Reuters](https://www.investing.com/news/world-news/ukraines-zelenskiy-urges-allies-not-to-ignore-intensifying-russian-attacks-5083942))
+- **DR Congo:** MSF said armed men entered and damaged its health post in Ituri during an Ebola outbreak. The responsible group and any resulting interruption to patient care, contact tracing or vaccination remained unclear. ([AP](https://apnews.com/article/0f4ef36b0f8b37d8c37995bf2738b8a2))
 
 ## CONTESTED CLAIMS / NARRATIVES
 
-### Daniel Ortega is hospitalized and seriously ill
+### Iran destroyed a U.S. drone-control center in Kuwait
 
-**Who is making it:** Nicaraguan exile outlets Confidencial and 100% Noticias, citing unnamed sources.  
-**Evidence supporting it:** Both report hospitalization or serious illness; Ortega has not appeared publicly since November 9.  
-**Evidence against / missing:** No government, medical, visual or independently sourced diplomatic confirmation; the outlets' sources may overlap.  
-**Assessment:** Unclear. High consequence, insufficient evidence.
+**Who is making it:** Iran's Revolutionary Guard through IRNA.
 
-### Canada and India have already signed a new trade treaty
+**Evidence supporting it:** Kuwait confirmed a hostile-drone response, and Iran identified Ali Al Salem Air Base as its target.
 
-**Who is making it:** Imprecise headlines and shorthand descriptions of the visit.  
-**Evidence supporting it:** Negotiations are complete and both governments announced the framework.  
-**Evidence against / missing:** The legal text has not been signed or entered into force; formal signature is planned for 2027.  
-**Assessment:** False as stated.
+**Evidence against / missing:** No pre-cutoff U.S. confirmation, imagery, casualty report or Kuwaiti damage assessment established a successful hit.
 
-### The December 12 Houthi salvo targeted Jeddah Islamic Port
+**Assessment:** **Unclear.** The attempted attack is supported; the claimed effect is not.
 
-**Who is making it:** An inference that joins the Houthi warning to the Saudi report of a drone in the western region.  
-**Evidence supporting it:** The Houthis named the port, which is in western Saudi Arabia.  
-**Evidence against / missing:** The coalition did not identify the drone's specific intended target, and no impact at the port was verified.  
-**Assessment:** Unclear.
+### Sarmat is fully operational at regiment scale
 
-### The Trump-Xi dinner will produce a major trade deal
+**Who is making it:** The broadest reading of Putin's combat-duty statement and Russian state reporting.
 
-**Who is making it:** Pre-summit speculation around the leaders' private meeting.  
-**Evidence supporting it:** Both sides have an incentive to preserve stability before the January truce deadline.  
-**Evidence against / missing:** A U.S. official described the meeting as stocktaking and said no major announcement was expected; core chip and rare-earth disputes remain.  
-**Assessment:** Weak.
+**Evidence supporting it:** Putin made an unambiguous status claim, and IISS imagery is consistent with operational service beginning at Uzhur.
 
-### Belgium's government collapse will paralyze the EU
+**Evidence against / missing:** No missile count, loaded-silo evidence, regiment designation or independent readiness assessment was supplied.
 
-**Who is making it:** Commentary that treats Belgium's role as host of EU institutions as operational control over them.  
-**Evidence supporting it:** Belgian caretaker status may narrow the country's own room for new EU commitments.  
-**Evidence against / missing:** EU institutions continue, and a Belgian official said existing positions would remain. The budget postponement was linked to Spain, not Belgium.  
-**Assessment:** Unsupported.
+**Assessment:** **Plausible only in a narrow initial-deployment sense; unsupported at full-regiment scale.**
+
+### The U.S.-Saudi nuclear framework is in force and authorizes enrichment
+
+**Who is making it:** Overstated political and media framings of the agreement.
+
+**Evidence supporting it:** A public legal framework exists and contains a future enrichment-study pathway.
+
+**Evidence against / missing:** Entry requires a later exchange of diplomatic notes that was not established before cutoff; enrichment requires later written consent and safeguards.
+
+**Assessment:** **False as stated.**
+
+### Israel has reversed its Palestinian policy
+
+**Who is making it:** Readings that treat the inquiry and diplomatic reset as a full strategic break.
+
+**Evidence supporting it:** The new government promised more accountable institutions, restored European representation and less confrontational diplomacy.
+
+**Evidence against / missing:** It still opposed Palestinian statehood in the coming years, and military operations continued.
+
+**Assessment:** **Weak.** Method and institutional posture changed; the core policy reversal is not shown.
+
+### Al-Shabab or a foreign sponsor directed the Baidoa offensive
+
+**Who is making it:** Somalia's federal government.
+
+**Evidence supporting it:** The government describes the attackers as aligned with al-Shabab and foreign interests.
+
+**Evidence against / missing:** No public command, personnel or financing evidence was inspected, and Laftagareen representatives deny the allegation.
+
+**Assessment:** **Unclear.**
+
+### Iranian mines caused the recent Hormuz tanker strikes
+
+**Who is making it:** Iranian official narratives.
+
+**Evidence supporting it:** Tanker strikes are real and officially recorded.
+
+**Evidence against / missing:** JMIC said the mine attribution had not been officially confirmed.
+
+**Assessment:** **Unclear.** Do not infer the weapon from the existence of damage.
 
 ## UPCOMING EVENTS
 
-- **2026-12-14:** The EU Foreign Affairs Council meets on Russia's war against Ukraine, the Middle East and other files. The [Council's forward look](https://www.consilium.europa.eu/en/press/press-releases/2026/12/11/forward-look-2026/pdf/) makes this the next venue to watch for the proposed 22nd Russia sanctions package.
-- **2026-12-14 to 2026-12-15:** G20 leaders meet in Miami. Watch the Vietnam text, Trump-Xi language and whether the transport-corridor declaration includes implementation commitments.
-- **2026-12-15 to 2026-12-16:** Russia and Ukraine are scheduled to exchange 3,404 prisoners under the U.S.-mediated arrangement [announced this week](https://apnews.com/article/trump-putin-ukraine-ceasefie-a9045cb613a418bbf6c25db995bc9abc). Completion, delays and list disputes will test the narrow channel for practical cooperation.
-- **2026-12-16:** EU leaders hold a dinner with India's Modi and consider appointments to the European Central Bank executive board. The multiannual EU budget decision has been postponed to January.
-- **2026-12-16 to 2026-12-17:** The [European Central Bank Governing Council](https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.pt.html) holds its monetary-policy meeting, with decisions due December 17.
-- **2026-12-17:** The [Bank of England](https://www.bankofengland.co.uk/monetary-policy/upcoming-mpc-dates) announces its final scheduled monetary-policy decision of 2026.
+- **2026-12-14 to 2026-12-15:** The Miami G20 leaders' summit formally convenes; watch for collective language on the Iran war, shipping, Ukraine and trade. ([Miami-Dade County](https://www.miamidade.gov/G20/))
+- **2026-12-15 to 2026-12-16:** Russia and Ukraine are expected to conduct a prisoner exchange covering 3,404 people in total, 1,702 from each side; verify completion and any deviations rather than treating the plan as accomplished. ([AP](https://apnews.com/article/545cf38e4968ca9689ce69ba973835df))
+- **2026-12-16:** EU leaders meet for a one-day European Council after the budget decision was postponed to January. This current date supersedes the older December 17-18 provisional schedule. ([European Council](https://www.consilium.europa.eu/en/meetings/european-council/2026/12/16/), [schedule statement](https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/17-18-december-european-council-statement-by-the-spokesperson-for-the-president-of-the-european-council/pdf/))
+- **2026-12-17:** The ECB and Bank of England publish monetary-policy decisions; watch energy-war inflation, growth forecasts and any divergence in rate guidance. ([ECB calendar](https://www.ecb.europa.eu/press/calendars/weekly/html/index.es.html), [Bank of England](https://www.bankofengland.co.uk/monetary-policy/upcoming-mpc-dates))
 
 ## SHOW FODDER
 
-### Can middle powers diversify without resolving their security disputes?
+### Can Washington protect shipping and bases without turning Gulf hosts into permanent battlefields?
 
-**Central question:** Does the Canada-India package show that trade institutions can stabilize a relationship even when allegations of transnational coercion remain unresolved?  
-**Competing interpretations:** One view is that shared economic incentives create durable guardrails; the other is that compartmentalization postpones an accountability crisis that can still break implementation.  
-**Key fact:** The governments completed trade negotiations and created a joint security task force, but the agreement is unsigned and the underlying allegations remain disputed.  
-**Bad argument to avoid:** Treating one bilateral reset as proof that a new middle-power bloc has formed.
+**Central question:** Does a visible U.S. response deter Iran, or does it raise the pressure on Kuwait and other hosts that most want de-escalation?
 
-### Is the G20 becoming a venue rather than a governing body?
+**Competing interpretations:** Strong retaliation protects credibility and raises Iran's cost; restraint and layered defense deny Iran the regional widening it may seek.
 
-**Central question:** Are bilateral signatures and corridor declarations a practical adaptation to low consensus, or evidence that the G20 no longer solves collective problems?  
-**Competing interpretations:** Side deals can deliver concrete outcomes despite division; alternatively, they let the host stage transactions while climate, debt and war remain unresolved.  
-**Key fact:** The announced Miami deliverables are a Vietnam trade signing, a Trump-Xi dinner and a five-country corridor declaration, while U.S. officials expect no major China breakthrough.  
-**Bad argument to avoid:** Declaring the G20 either dead or transformed before the promised texts exist.
+**Key fact:** Kuwait confirmed hostile drones but no pre-cutoff evidence established that Iran hit the claimed U.S.-used target.
 
-### When does a military warning become an economic attack?
+**Bad argument to avoid:** Treating Iran's claimed destruction or its Hengam retaliation story as independently verified.
 
-**Central question:** Should naming a port and financial district count as successful coercion when defenses prevent a verified hit?  
-**Competing interpretations:** Threats alone can change routing, insurance and business behavior; the opposing view is that calling this economic damage without measured disruption rewards propaganda.  
-**Key fact:** The Houthis named economic targets and Saudi Arabia reported multiple intercepts, but no December 12 impact or Jeddah-bound weapon was independently verified.  
-**Bad argument to avoid:** Converting a warning, a launch and a successful strike into one unbroken factual claim.
+### Is the Saudi nuclear framework leverage for normalization, or has the legal process outrun the condition?
+
+**Central question:** Can Trump keep recognition of Israel as a meaningful price when it is absent from the agreement's entry-into-force clause?
+
+**Competing interpretations:** Legal ambiguity preserves U.S. flexibility and leverage; it undermines credibility and lets Riyadh separate nuclear cooperation from normalization.
+
+**Key fact:** Article 16 turns on diplomatic notes, while the Abraham Accords appear nowhere in the public agreement.
+
+**Bad argument to avoid:** Saying Saudi Arabia already has an enrichment right or that Trump's non-answer proves he waived the condition.
+
+### Has Israel changed policy, or only method?
+
+**Central question:** Can an independent inquiry and restored diplomacy produce strategic change before Gaza and Palestinian-state policy move?
+
+**Competing interpretations:** Institutional accountability can reshape future decisions; improved tone can also coexist with substantially unchanged security policy.
+
+**Key fact:** The inquiry and diplomatic representation were announced, while opposition to Palestinian statehood in the coming years remained.
+
+**Bad argument to avoid:** Mistaking planned instruments for completed outcomes or a peace-policy reversal.
