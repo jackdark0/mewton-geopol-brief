@@ -1,242 +1,226 @@
-# GEOPOLITICS DAILY - 2026-12-14
+# GEOPOLITICS DAILY - 2026-12-15
 
-**Research cutoff:** 2026-12-14 02:00:00 America/New_York
-**Research window:** approximately 2026-12-12 20:00 to 2026-12-14 02:00 America/New_York
+**Research cutoff:** 2026-12-15 02:00:00 America/New_York (07:00 UTC)  
+**Research window:** approximately 2026-12-13 20:00 to 2026-12-15 02:00 America/New_York
 
 ## BLUF
 
-- Kuwait said it responded to hostile drones, while Iran claimed it targeted a U.S. drone-control site at Ali Al Salem Air Base. The attempted escalation is confirmed; a successful hit, damage and casualties are not.
-- Putin said Russia placed the Sarmat ICBM on combat duty. Satellite analysis supports a narrower conclusion that operational service was beginning, not a verified missile count or full-regiment readiness.
-- Trump pressed Saudi Arabia to normalize relations with Israel but would not say that refusal would block the U.S.-Saudi nuclear framework. The legal text omits normalization, is not shown to be in force and does not presently authorize enrichment.
-- Israel's new government announced a state inquiry into the October 7 failures and plans to restore diplomatic representation in Ireland and Spain. These are institutional changes, not evidence of a reversal on Palestinian statehood or military policy.
-- Newly public evidence says forces loyal to former South West president Abdiaziz Laftagareen control most of Baidoa, while federal forces remain at an AU-protected airport enclave. France's Greens also ratified a 2027 left coalition whose platform conditionally seeks a gradual NATO exit.
+- Russia and Ukraine have announced three two-day holiday ceasefires with exact Russian operational windows. Kyiv accepted the political framework but said military parameters still need work. This is a test of command control and compliance, not a peace settlement.
+- EU foreign ministers politically agreed a 22nd Russia sanctions package and a longer, at least three-year horizon for relevant measures. The legal text was scheduled to take effect on December 17, after this brief's cutoff.
+- Israel created a state commission that can examine a decade of political, intelligence and military decisions around October 7 and the Gaza war. The mechanism is real; membership, findings and implementation remain ahead.
+- Big G20 side deals came with big status gaps: AP reports that Saudi F-35 procurement advanced to contractor talks, while U.S. trade ceremonies with Vietnam and India produced conclusion statements rather than in-force agreements. Trump's claimed Turkey-S-400 breakthrough remains undocumented.
 
 ## MAJOR DEVELOPMENTS
 
-### 1. Kuwait engages hostile drones; Iran claims the target was a U.S.-used base
+### 1. Three announced Ukraine ceasefires now have dates, but no common enforcement system
 
-**What happened:** Kuwait's military said it was responding to hostile drones shortly before cutoff, and its Foreign Ministry condemned a sovereignty violation and dangerous escalation. Iran's Revolutionary Guard claimed it targeted a radio command-and-control center for U.S. drones at Ali Al Salem Air Base. The in-scope report does **not** establish that a weapon reached the base or caused damage. ([AP](https://apnews.com/article/mideast-wars-kuwait-iran-houthis-503f63be3b61d5ce0845a099ab278d81))
+**What happened:** Russia's Defense Ministry ordered three complete-fire pauses covering the line of contact and deep strikes: **00:01 Moscow time December 24 to 00:01 December 26; December 31 to January 2; and January 6 to January 8**. Ukraine accepted the three political periods and said the intended scope includes missile and drone strikes, but Zelenskyy said military parameters still have to be agreed. ([AP](https://apnews.com/article/cfb9b9cb8f9743284b4db78fe8a37f8f), [Ukrainian presidency](https://www.president.gov.ua/en/news/vdalosya-uzgoditi-pripinennya-vognyu-na-tri-periodi-rizdvo-n-107821))
 
-**Why it matters:**
-
-- Iran is again putting a Gulf host of U.S. forces under direct pressure, even if the attack was limited or intercepted.
-- Kuwait must protect U.S.-linked infrastructure while trying to keep its territory from becoming a primary front.
-- The same coercive contest is affecting Hormuz: the multinational maritime monitor JMIC recorded four tanker strikes since December 1 and traffic below the 2025 baseline, but said Iranian mine claims remain unconfirmed. ([JMIC advisory](https://www.ukmto.org/-/media/ukmto/products/update-122-jmic-advisory-13-dec.pdf))
-
-**Context:** Iran also claimed that a U.S. attack on Hengam Island preceded its operation. No pre-cutoff U.S. acknowledgment or independent damage evidence was found. This edition excludes details first reported after the 02:00 cutoff.
-
-**Watch next:**
-
-- a U.S. or Kuwaiti damage assessment, imagery or casualty report;
-- force-protection changes at Gulf bases or host-government limits on U.S. operations;
-- physical evidence identifying the weapons used in recent tanker attacks.
-
-**Confidence:** High on Kuwait's response and Iran's stated target; Low-Medium on impact and the Hengam causal narrative.
-
-### 2. Putin says Sarmat has entered combat duty
-
-**What happened:** Putin said Russia placed the Sarmat strategic missile system on combat duty “a couple of months” ago. Independent IISS satellite analysis had already judged that June imagery was consistent with Sarmat beginning operational service at Uzhur, but neither source establishes how many missiles are loaded or whether a full regiment is ready. ([AP](https://apnews.com/article/545cf38e4968ca9689ce69ba973835df), [IISS](https://www.iiss.org/online-analysis/missile-dialogue-initiative/2026/11/sarmat-better-late-than-never-for-moscow))
+The parties also planned a December 15-16 prisoner exchange covering **3,404 people, 1,702 from each side**. It was not complete at cutoff. ([AP](https://apnews.com/article/545cf38e4968ca9689ce69ba973835df))
 
 **Why it matters:**
 
-- Even a limited initial deployment advances replacement of Russia's aging heavy ICBMs.
-- The immediate effect is force-renewal signaling, not a demonstrated change in Russia's nuclear-use threshold or the strategic balance.
-- Years of delays and test failures make the gap between Moscow's readiness label and independently observable deployment especially important. ([SIPRI](https://www.sipri.org/sites/default/files/YB26%2008%20World%20Nuclear%20Forces.pdf))
+- Exact windows create a clearer compliance test than a vague appeal for restraint.
+- A successful pause would show that both command structures can implement a limited arrangement; it would not resolve territory, security guarantees, sanctions or political legitimacy.
+- No public joint monitor, hotline or violation process was found. Each side may still classify the same incident differently.
 
-**Context:** Russia announced a successful Sarmat test in May, but public evidence still does not establish a deployed missile count, tested reliability or a doctrine change. ([AP](https://apnews.com/article/2dcf48ff661b968f578a559d42d40445))
+**Context:** Putin used his G20 appearance to say Moscow was open to peace while rejecting the description of Russia's action as an invasion. European leaders challenged that framing and pressed him to turn the holiday pauses into a lasting ceasefire. No broader settlement emerged in the inspected record. ([AP](https://apnews.com/article/russia-ukraine-putin-trump-burnham-meloni-7887afdd446ab3b3e822771690e91e5d))
 
 **Watch next:**
 
-- imagery showing loaded or active silos at the 62nd Missile Division;
-- a Russian unit designation, missile count or Defense Ministry deployment order;
-- any corresponding change in doctrine or independently assessed force totals.
+- compatible Ukrainian and Russian command instructions before December 24;
+- a named process for reporting and adjudicating violations;
+- completion and exact composition of the prisoner exchange;
+- whether artillery, drones and long-range strikes stop during the first window.
 
-**Confidence:** High that Putin made the statement; Medium that it reflects a limited operational transition; Low on force size and readiness detail.
+**Confidence:** High on the announced windows and political acceptance; Low-Medium on compliance or extension.
 
-### 3. Trump leaves the Saudi nuclear deal's normalization condition unresolved
+### 2. The EU tries to make Russia sanctions harder to unwind
 
-**What happened:** Trump urged Saudi Arabia to join the Abraham Accords during a meeting with Saudi Defense Minister Khalid bin Salman, but declined to say he would withhold the nuclear framework if Riyadh refused. The published agreement contains no Israel condition and enters into force only after a later diplomatic note confirms that both sides completed their domestic requirements. No pre-cutoff source inspected here establishes that the notes were exchanged. ([AP](https://apnews.com/article/trump-saudi-arabia-houthis-abraham-accords-g20-7f1523cf68d6c746cd9815d9b2ac705c), [official agreement, Article 16](https://www.govinfo.gov/content/pkg/CDOC-119hdoc191/pdf/CDOC-119hdoc191.pdf), [CRS](https://www.everycrsreport.com/reports/R49518.html))
+**What happened:** EU foreign ministers reached political agreement on the 22nd Russia sanctions package. Announced measures cover Russian sports representation, some people who fought for Russia, crypto platforms, banks, energy companies and influence actors. The measures were scheduled to enter into force on **December 17**, so they were not yet operative at cutoff. ([EEAS](https://www.eeas.europa.eu/eeas/foreign-affairs-council-press-conference-high-representative-kaja-kallas-7_en), [AP](https://apnews.com/article/europe-russia-sanctions-athletes-sport-combatants-845fcb1f6c621563c5067bcbe033e3e7))
+
+The structural change is duration: EU officials said relevant sanctions would stay in place for at least **three years**, replacing recurring six-month renewal fights for important measures. The exact scope awaits the published legal acts. ([AP](https://apnews.com/article/europe-russia-sanctions-athletes-sport-combatants-845fcb1f6c621563c5067bcbe033e3e7), [Estonian Foreign Ministry](https://vm.ee/en/news/tsahkna-brussels-latest-sanctions-package-response-russias-aggression-against-ukraine-and-its))
 
 **Why it matters:**
 
-- Washington is relying on a political condition that is absent from the public legal trigger, leaving both Saudi and Israeli planners unsure how hard the condition is.
-- Ambiguity may preserve bargaining leverage, but exchanging the notes without normalization would reveal that the condition was discretionary.
-- The proliferation debate is narrower than the rhetoric: the framework creates a study and possible pathway, not a current Saudi right to enrich uranium.
+- A longer horizon reduces Moscow's regular opportunities to use one reluctant EU government against the other 26.
+- Firms and banks get a more stable compliance horizon, which can matter more than another small addition to a target list.
+- Duration does not guarantee pressure. Enforcement, evasion, court challenges and exemptions still determine effect.
 
-**Context:** Future enrichment or U.S. support would require later written consent and safeguards. The bilateral safeguards cover relevant sites and include short-notice IAEA access, but they are not equivalent to an IAEA Additional Protocol. ([official agreement, Articles 7 and 10](https://www.govinfo.gov/content/pkg/CDOC-119hdoc191/pdf/CDOC-119hdoc191.pdf), [Arms Control Association](https://www.armscontrol.org/act/2026-12/news/iaea-board-backs-us-saudi-safeguards-agreement))
+**Context:** Sports restrictions are politically visible, but the renewal mechanism is strategically more important. Do not read political agreement as final legal scope: the Official Journal text was still pending.
 
 **Watch next:**
 
-- public confirmation that the Article 16 diplomatic notes were exchanged;
-- Saudi language tying normalization to Palestinian statehood;
-- the scope of the joint enrichment study, contracts and export licenses.
+- which regulations actually receive the three-year term;
+- final listings, sector definitions, exemptions and transition periods;
+- enforcement against crypto and financial intermediaries rather than announcement totals.
 
-**Confidence:** High on the legal text and Trump's non-answer; Low-Medium on how the administration will implement the political condition.
+**Confidence:** High on political agreement and direction; Medium on final legal breadth and economic effect.
 
-### 4. Israel announces an October 7 inquiry and a diplomatic repair push
+### 3. Israel opens a decade of policy and security decisions to an independent inquiry
 
-**What happened:** Israel's new government said the Cabinet would approve a state commission of inquiry into the October 7 failures. Foreign Minister Yair Lapid also announced plans to reopen Israel's embassy in Dublin and return an ambassador to Madrid. These steps had been announced, not completed, at cutoff. ([AP](https://apnews.com/article/houthis-iran-6fdedcb3fc6103b5af10481cda63fd8b), [Knesset](https://main.knesset.gov.il/en/news/pressreleases/pages/press101226q.aspx), [Israeli Foreign Ministry](https://www.gov.il/en/pages/remarks-by-incoming-minister-of-foreign-affairs-yair-lapid-at-the-ministry-of-foreign-affairs-handover-ceremony-jerusalem-13-dec-2026))
+**What happened:** Israel's cabinet unanimously created a state commission of inquiry into the October 7 attack and the Gaza war. The approved/proposed mandate runs from the end of the 2014 Gaza war through January 2026 and reaches political policy, military and intelligence preparation, civil-military relations, war aims, hostage decisions, emergency response and earlier official recommendations. ([Israeli cabinet memorandum](https://www.gov.il/BlobFolder/reports/sedergov-141226/he/Seder_Gov_%D7%9E%D7%9E%D7%A9%D7%9C%D7%94%2038_seder8_141226.pdf), [AP](https://apnews.com/article/israel-hamas-attack-inquiry-eisenkot-netanyahu-7a0f024a2ada1678e6ef377da7ba849f))
+
+The five-member panel is designed as a state commission under Israeli law, with members appointed through the Supreme Court president's role and powers to compel witnesses and documents. The government requested preliminary findings within a year and final results within two years, but those targets are not enforceable. ([AP](https://apnews.com/article/israel-hamas-attack-inquiry-eisenkot-netanyahu-7a0f024a2ada1678e6ef377da7ba849f))
 
 **Why it matters:**
 
-- A state commission has more independence than a ministerial review because the Supreme Court president appoints its chair and members. ([Israeli Judicial Authority](https://www.gov.il/en/pages/the_judicial_authority_official_inquiry_committees))
-- A credible mandate could move responsibility for October 7 from partisan accusation toward an evidentiary record covering military and political decisions.
-- Restored European channels can improve coordination, but diplomatic tone can change faster than policy in Gaza or the West Bank.
+- The mandate rejects the narrowest account of October 7 as only a tactical intelligence failure; it can examine the political containment strategy and a decade of institutional decisions.
+- Compulsory testimony can create a durable factual record even if immediate political punishment does not follow.
+- Creating the commission is not accountability completed. Appointments, classified access, timeliness and government action on recommendations remain decisive.
 
-**Context:** Lapid said Israel should honor agreements and use less confrontational diplomacy. The government still opposed Palestinian statehood in the coming years, and Israeli strikes continued. Ireland welcomed the proposed Dublin step. ([AP](https://apnews.com/article/houthis-iran-6fdedcb3fc6103b5af10481cda63fd8b), [Irish Examiner](https://www.irishexaminer.com/news/politics/arid-41949892.html))
+**Context:** Prime Minister Gadi Eisenkot campaigned on establishing the inquiry. The period includes his own years as military chief, which increases both the commission's reach and the political stakes.
 
 **Watch next:**
 
-- the inquiry's formal mandate, membership and terminal date;
-- actual dates for restoring representation in Dublin and Madrid;
-- measurable changes in Gaza aid access, strike rules or settler-violence enforcement.
+- the five appointments and their perceived independence;
+- the first document and testimony orders;
+- treatment of classified evidence and parallel criminal matters;
+- whether interim findings arrive within the requested first year.
 
-**Confidence:** High on the announcements and legal mechanism; Medium-Low on broader strategic change before implementation.
+**Confidence:** High on creation and broad mandate; Medium-Low on timing and consequences.
 
-### 5. New evidence says Laftagareen forces control most of Baidoa
+### 4. Saudi F-35 procurement reportedly advances - not to delivery, but to contract talks
 
-**What happened:** An internal African Union memo reviewed by AP says forces loyal to former South West state president Abdiaziz Laftagareen took Baidoa. Federal and allied regional forces retreated to the airport base protected by Ethiopian peacekeepers. The territorial shift appears to have happened around December 8; what changed inside this edition's window is the public, AU-memo-backed assessment of control. ([AP](https://apnews.com/article/somalia-clashes-baidoa-e8202cde70e97b2a58018542e0bf54c0))
+**What happened:** The public U.S. package proposes up to **48 F-35s, 49 engines and support at an estimated ceiling of $24.3 billion**. AP reported on December 14, citing two officials with knowledge of the deal, that government-level details were complete and Saudi Arabia would begin negotiations with Lockheed Martin. No delivery date was public. ([Federal Register](https://www.federalregister.gov/documents/full_text/html/2026/11/20/2026-23641.html), [AP](https://apnews.com/article/c8c425776213ff2c2cdde0eba92aeed1))
 
 **Why it matters:**
 
-- Loss of most of a regional capital is a visible defeat for federal authority even while Mogadishu retains an airport enclave.
-- AUSSOM risks appearing partisan if it helps retake the city, but a passive airport defense could freeze the control line and leave the political dispute unresolved.
-- Fighting near the airport could draw Ethiopian peacekeepers directly into a Somali federal-regional conflict.
+- If carried through, Saudi Arabia would become the first Arab F-35 operator and Israel would no longer be the region's only operator.
+- The actual capability depends on configuration, weapons, training, sustainment and delivery sequence, not the maximum package ceiling.
+- The December advancement rests on one anonymous reporting chain. The public primary record still describes a proposed issuance, and contractor negotiations are ahead.
 
-**Context:** Somalia's Cabinet called on AUSSOM to protect civilians and government facilities. Its allegations of al-Shabab and foreign sponsorship were not supported by public evidence inspected here; a recent U.N. report records competing claims in the longer dispute. ([SONNA](https://sonna.so/en/article/Council-of-Ministers-adopts-resolution-on-attack-on-South-West-State-calls-on-AUSSOM-to-act), [United Nations](https://digitallibrary.un.org/record/4132165/files/S_2026_862-EN.pdf))
+**Context:** "Finalized $24.3 billion deal" is too strong. The ceiling includes aircraft, engines, equipment and support; it is not a verified final contract value or a guarantee that all 48 aircraft will arrive.
 
 **Watch next:**
 
-- changes at the airport perimeter and access routes;
-- an AU statement defining AUSSOM's role;
-- verified federal-Laftagareen talks or evidence of al-Shabab command, personnel or financing.
+- official confirmation of a signed Letter of Offer and Acceptance;
+- final aircraft count, configuration and weapons package;
+- Lockheed contract signature and a delivery schedule;
+- Israeli or congressional conditions meant to preserve Israel's qualitative military edge.
 
-**Confidence:** Medium-High on effective control of most of Baidoa; Low on sponsorship claims and casualty totals.
+**Confidence:** Medium on the reported procurement step; Low on final value, timing and delivered capability.
 
-### 6. French Greens ratify Mélenchon's coalition and its conditional NATO-exit plank
+### 5. Vietnam and India give Trump G20 trade wins whose legal effect comes later
 
-**What happened:** Members of France's Ecologists approved a joint 2027 presidential and legislative coalition with France Unbowed by 67% of votes cast. The platform calls for a gradual French exit from NATO as autonomous European capabilities develop, starting with integrated command and subject to a National Assembly decision. ([AP](https://apnews.com/article/france-elections-greens-france-unbowed-decc5dd3bed9bfeffcfad90cb287b7ff), [coalition agreement](https://ukrainesolidaritycampaign.org/wp-content/uploads/2026/12/accord-coalition-v2.pdf))
+**What happened:** Trump and To Lam signed a joint statement announcing substantial conclusion of U.S.-Vietnam trade negotiations. The White House says that, **once finalized**, Vietnam would remove tariffs on substantially all U.S. industrial and agricultural exports and address non-tariff, digital, intellectual-property, export-control, labor and environmental issues. Vietnam's account says the sides must still complete procedures toward formal signature. ([White House](https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-bolsters-united-states-economic-relationship-with-vietnam-in-historic-trade-deal-strengthening-american-workers/), [Vietnamese account](https://cpavietnam.vn/en/joint-statement-concluding-negotiations-on-reciprocal-trade-agreement-between-vietnam-and-the-united-states-signed.htm))
+
+The White House separately announced aircraft and engine transactions, a nuclear-safety memorandum and Vietnamese defense purchases that it valued at $1 billion, including three C-130Js. Those figures are administration claims about a mix of instruments; individual contract, financing and export-license files were not inspected here. ([White House](https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-bolsters-united-states-economic-relationship-with-vietnam-in-historic-trade-deal-strengthening-american-workers/))
+
+The U.S.-India statement is thinner. It says an interim agreement reached "substantial conclusion" and that both states will now complete internal processes to prepare it for signature and entry into force. ([USTR](https://ustr.gov/sites/default/files/files/Press/Releases/2026/JS%20on%20Interim%20BTA%2012.14.2026.pdf))
 
 **Why it matters:**
 
-- Ratification turns a negotiated text into a joint electoral commitment and reduces one source of fragmentation on the French left.
-- A French exit would be strategically large because France is the EU's only nuclear power, but electoral victory, European substitutes and parliamentary approval all remain uncertain.
-- The same agreement backs Ukraine's recognized borders and continued financial aid, weapons and sanctions, complicating the easy label “pro-Russian.”
+- Vietnam's package joins trade access to defense sustainment and nuclear-safety links, potentially deepening U.S. alignment without a formal alliance.
+- The India statement reduces the risk of negotiations collapsing but does not itself change tariff treatment.
+- Ceremony language can outrun customs law. Final texts, schedules and effective dates determine the economic result.
 
-**Context:** France is not leaving NATO now. The program tries to make European defense autonomy the bridge between Ukraine support and eventual alliance withdrawal; it provides no proof that the necessary capacity or parliamentary votes will exist.
+**Context:** In both cases, the signed object was a conclusion statement, not an in-force trade agreement. Vietnam has detailed prospective commitments; India's public text records a procedural milestone.
 
 **Watch next:**
 
-- coalition durability and joint candidate selection;
-- polling with full methods and field dates;
-- budget and force-planning details for the proposed European alternative.
+- formal signature and entry dates;
+- final U.S. tariff rates, rules of origin and enforcement clauses;
+- export approvals and financing for Vietnam's defense purchases;
+- whether India terms address Russian-oil-linked trade measures.
 
-**Confidence:** High on the vote and platform; Low-Medium on electoral and geopolitical consequences.
+**Confidence:** High on document status; Medium-Low on implementation and economic effect.
+
+### 6. Trump says Turkey solved the S-400 problem; the public evidence says "not yet proven"
+
+**What happened:** Trump said Turkey had made a deal to get rid of its Russian S-400 air-defense systems, opening a path to F-35 sales. Turkey's readout described positive progress, not completed disposal. Trump did not name a recipient, and Indonesia denied a reported plan to acquire the systems. F-35 negotiations remained ongoing. ([Reuters](https://new.streetinsider.com/Reuters/Trump%2Bsays%2BTurkey%2Bmade%2Ba%2Bdeal%2Bto%2Bget%2Brid%2Bof%2BRussian%2BS-400%2Bmissile%2Bdefenses/27470379.html))
+
+**Why it matters:**
+
+- A verified transfer could repair a major U.S.-Turkey defense rupture and restore a NATO ally's path to the F-35.
+- U.S. law turns on Turkey's possession or operation of the S-400, so political intent is not enough.
+- The missing facts - recipient, custody, Russian consent and U.S. legal certification - are the facts that determine whether the breakthrough is real.
+
+**Context:** Open-source congressional analysis has described several possible disposal structures, but none is evidence that this deal used one. ([CRS](https://www.everycrsreport.com/files/2026-08-20_R44000_c3a3ce9ee7bcb83789ff814ad890070c912bc7fe.pdf))
+
+**Watch next:**
+
+- a signed disposal or custody instrument and evidence of physical transfer;
+- U.S. certification and sanctions action;
+- congressional notification of an F-35 package;
+- Turkish disclosure of quantity, financing and delivery terms.
+
+**Confidence:** High that Trump made the claim; Low that disposal and legal clearance are complete.
 
 ## RAPID FIRE
 
-- **EU-China:** Xi Jinping, António Costa and Ursula von der Leyen met in Miami. The EU welcomed “concrete progress” in consultations but disclosed no specific market-access concession, deadline or signed instrument; Beijing warned against turning de-risking into exclusion. ([EU readout](https://www.consilium.europa.eu/en/press/press-releases/2026/12/13/joint-read-out-from-president-antonio-costa-and-president-ursula-von-der-leyen-following-their-meeting-with-president-xi-jinping-miami-13-december-2026/), [Chinese Foreign Ministry](https://www.fmprc.gov.cn/mfa_eng/xw/zyxw/202612/t20261214_12079114.html))
-- **Colombia:** The army said two explosive-drone attacks in Norte de Santander killed six soldiers and wounded nine. No group had been publicly attributed responsibility in the initial reporting. ([AP](https://apnews.com/article/8492a13bcf271257b762f8cc0f430196), [El País](https://elpais.com/america-colombia/2026-12-13/seis-militares-mueren-en-un-nuevo-atentado-con-drones-en-norte-de-santander.html))
-- **Ukraine:** Russian attacks damaged critical infrastructure in six regions and caused a blackout in Zhytomyr, according to Ukrainian officials. Detailed weekly weapon totals and a Russian claim about military cargo aboard ships near Odesa were not independently confirmed. ([Reuters](https://www.investing.com/news/world-news/ukraines-zelenskiy-urges-allies-not-to-ignore-intensifying-russian-attacks-5083942))
-- **DR Congo:** MSF said armed men entered and damaged its health post in Ituri during an Ebola outbreak. The responsible group and any resulting interruption to patient care, contact tracing or vaccination remained unclear. ([AP](https://apnews.com/article/0f4ef36b0f8b37d8c37995bf2738b8a2))
+- **North Korea:** A senior Workers' Party official said new multi-year nuclear-force goals and "decisive" steps will go to a late-December plenum. The statement did not establish a new deployed warhead count, missile system or test. AP and other reports trace to the same KCNA statement, not independent capability evidence. ([AP](https://apnews.com/article/ee4e1f570dafdd946c17921ca610a438))
+- **Iran-Sahel:** Iran, Niger, Mali and Burkina Faso held their first four-way foreign-minister consultation and promised broader political, economic and security cooperation. No inspected document established a weapons transfer, mining concession or new financial channel. ([Joint communiqué](https://www.lesahel.org/communique-conjoint-de-la-premiere-reunion-de-consultations-diplomatiques-entre-la-confederation-des-etats-du-sahel-aes-et-la-republique-islamique-diran/), [AP](https://apnews.com/article/99310429f1ca42effe7cbc6b6ee48ee5))
+- **Colombia:** The government began proceedings to extradite four suspects to the United States over alleged involvement in the December 9 attack on President Abelardo de la Espriella. The proceeding is not a finding of guilt or proof of who organized the attack. ([Colombian presidency](https://www.presidencia.gov.co/prensa/Paginas/Gobierno-inicio-gestiones-para-extraditar-a-Estados-Unidos-a-capturados-por-atentado-contra-el-presidente-20261214.aspx), [AP](https://apnews.com/article/c85e2acbafcbfa050e10f36f19950a4a))
+- **Colombia, separately:** Authorities reported 14 people killed in Padilla, Cauca. Initial reporting did not establish a perpetrator or a link to the presidential attack. ([AP](https://apnews.com/article/b14d9a03216bfb312ac4abcb277b8911))
+- **Russia energy exception:** OFAC extended authorization for certain Sakhalin-2 activities otherwise barred by the U.S. petroleum-services determination through June 18, 2027. The license does not show a broader easing or quantify its revenue effect. ([OFAC](https://ofac.treasury.gov/faqs/updated/2026-12-14))
+- **G20 and AI:** Leaders discussed frontier-model audits, incident reporting and a possible future pact. No binding G20 AI instrument had been adopted before cutoff. ([AP](https://apnews.com/article/16f0bec01ed72b81d1e79657cd195fb4))
 
 ## CONTESTED CLAIMS / NARRATIVES
 
-### Iran destroyed a U.S. drone-control center in Kuwait
+### The holiday ceasefires are a completed peace mechanism
 
-**Who is making it:** Iran's Revolutionary Guard through IRNA.
+**Who is making it:** Broad readings of U.S. announcements and headlines calling the pauses a deal.  
+**Evidence supporting it:** Russia published exact windows and force instructions; Ukraine accepted all three political periods.  
+**Evidence against / missing:** Kyiv said military parameters still require agreement. No common monitoring, hotline or violation process was found.  
+**Assessment:** **Qualified.** Three announced pauses are real; a complete bilateral enforcement mechanism and durable settlement are not.
 
-**Evidence supporting it:** Kuwait confirmed a hostile-drone response, and Iran identified Ali Al Salem Air Base as its target.
+### Saudi Arabia completed a $24.3 billion contract for 48 delivered F-35s
 
-**Evidence against / missing:** No pre-cutoff U.S. confirmation, imagery, casualty report or Kuwaiti damage assessment established a successful hit.
+**Who is making it:** Headlines compressing the proposed package and December procurement report.  
+**Evidence supporting it:** The United States notified a 48-aircraft ceiling, and AP's officials say government-level details were wrapped up.  
+**Evidence against / missing:** Contractor talks, configuration and delivery remain; no public December acceptance instrument was inspected.  
+**Assessment:** **Materially misleading.** Procurement reportedly advanced, but contract and capability are not complete.
 
-**Assessment:** **Unclear.** The attempted attack is supported; the claimed effect is not.
+### The U.S.-Vietnam and U.S.-India trade deals are signed and in force
 
-### Sarmat is fully operational at regiment scale
+**Who is making it:** Ceremony coverage and political descriptions of "signed deals."  
+**Evidence supporting it:** Leaders signed joint statements and announced prospective commitments.  
+**Evidence against / missing:** Both primary records reserve later signature or internal procedures before entry into force.  
+**Assessment:** **False as stated.** Negotiations reached substantial conclusion; legal implementation remains ahead.
 
-**Who is making it:** The broadest reading of Putin's combat-duty statement and Russian state reporting.
+### Turkey has already disposed of its S-400s
 
-**Evidence supporting it:** Putin made an unambiguous status claim, and IISS imagery is consistent with operational service beginning at Uzhur.
+**Who is making it:** Trump and expanded versions of his announcement.  
+**Evidence supporting it:** Trump said Turkey had made a deal and done what was needed.  
+**Evidence against / missing:** No public instrument, destination or custody evidence; Turkey used narrower language; Indonesia denied the reported destination.  
+**Assessment:** **Unclear.** A political framework may exist; completed disposal is unsupported.
 
-**Evidence against / missing:** No missile count, loaded-silo evidence, regiment designation or independent readiness assessment was supplied.
+### The EU package was legally effective on December 14
 
-**Assessment:** **Plausible only in a narrow initial-deployment sense; unsupported at full-regiment scale.**
-
-### The U.S.-Saudi nuclear framework is in force and authorizes enrichment
-
-**Who is making it:** Overstated political and media framings of the agreement.
-
-**Evidence supporting it:** A public legal framework exists and contains a future enrichment-study pathway.
-
-**Evidence against / missing:** Entry requires a later exchange of diplomatic notes that was not established before cutoff; enrichment requires later written consent and safeguards.
-
-**Assessment:** **False as stated.**
-
-### Israel has reversed its Palestinian policy
-
-**Who is making it:** Readings that treat the inquiry and diplomatic reset as a full strategic break.
-
-**Evidence supporting it:** The new government promised more accountable institutions, restored European representation and less confrontational diplomacy.
-
-**Evidence against / missing:** It still opposed Palestinian statehood in the coming years, and military operations continued.
-
-**Assessment:** **Weak.** Method and institutional posture changed; the core policy reversal is not shown.
-
-### Al-Shabab or a foreign sponsor directed the Baidoa offensive
-
-**Who is making it:** Somalia's federal government.
-
-**Evidence supporting it:** The government describes the attackers as aligned with al-Shabab and foreign interests.
-
-**Evidence against / missing:** No public command, personnel or financing evidence was inspected, and Laftagareen representatives deny the allegation.
-
-**Assessment:** **Unclear.**
-
-### Iranian mines caused the recent Hormuz tanker strikes
-
-**Who is making it:** Iranian official narratives.
-
-**Evidence supporting it:** Tanker strikes are real and officially recorded.
-
-**Evidence against / missing:** JMIC said the mine attribution had not been officially confirmed.
-
-**Assessment:** **Unclear.** Do not infer the weapon from the existence of damage.
+**Who is making it:** Reports using "approved" without distinguishing political and legal stages.  
+**Evidence supporting it:** Foreign ministers reached political agreement.  
+**Evidence against / missing:** Entry into force was scheduled for December 17 and final legal acts were pending.  
+**Assessment:** **False at cutoff.** Political agreement was complete; legal operation was not.
 
 ## UPCOMING EVENTS
 
-- **2026-12-14 to 2026-12-15:** The Miami G20 leaders' summit formally convenes; watch for collective language on the Iran war, shipping, Ukraine and trade. ([Miami-Dade County](https://www.miamidade.gov/G20/))
-- **2026-12-15 to 2026-12-16:** Russia and Ukraine are expected to conduct a prisoner exchange covering 3,404 people in total, 1,702 from each side; verify completion and any deviations rather than treating the plan as accomplished. ([AP](https://apnews.com/article/545cf38e4968ca9689ce69ba973835df))
-- **2026-12-16:** EU leaders meet for a one-day European Council after the budget decision was postponed to January. This current date supersedes the older December 17-18 provisional schedule. ([European Council](https://www.consilium.europa.eu/en/meetings/european-council/2026/12/16/), [schedule statement](https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/17-18-december-european-council-statement-by-the-spokesperson-for-the-president-of-the-european-council/pdf/))
-- **2026-12-17:** The ECB and Bank of England publish monetary-policy decisions; watch energy-war inflation, growth forecasts and any divergence in rate guidance. ([ECB calendar](https://www.ecb.europa.eu/press/calendars/weekly/html/index.es.html), [Bank of England](https://www.bankofengland.co.uk/monetary-policy/upcoming-mpc-dates))
+- **2026-12-15:** The G20's second day is scheduled to focus on energy and AI, followed by Trump's press conference and a Trump-Xi dinner. Watch for a final communiqué and any U.S.-China trade-truce language; do not treat pre-summit expectations as an outcome. ([AP](https://apnews.com/article/352bf4ae9f84a5f7ffdd1d71f727cd84))
+- **2026-12-15 to 2026-12-16:** Russia and Ukraine plan the 3,404-person prisoner exchange. Verify the actual total and categories returned. ([AP](https://apnews.com/article/545cf38e4968ca9689ce69ba973835df))
+- **2026-12-16:** EU leaders meet in Brussels for a shortened one-day European Council, including decisions on ECB appointments, Ukraine support and pressure on Russia; the longer-term budget discussion was postponed. ([European Council invitation](https://www.consilium.europa.eu/de/press/press-releases/2026/12/14/european-council-of-16-december-2026-invitation-letter-by-president-antonio-costa-to-the-members-of-the-european-council/pdf/), [schedule change](https://www.consilium.europa.eu/sl/press/press-releases/2026/12/10/17-18-december-european-council-statement-by-the-spokesperson-for-the-president-of-the-european-council/pdf/))
+- **2026-12-17:** The EU's 22nd Russia sanctions package is scheduled to enter into force. Compare the legal acts with the political announcement, especially the three-year term and exceptions. ([AP](https://apnews.com/article/europe-russia-sanctions-athletes-sport-combatants-845fcb1f6c621563c5067bcbe033e3e7))
+- **2026-12-17:** The ECB and Bank of England publish monetary-policy decisions amid war-driven energy and trade uncertainty. ([ECB](https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.pt.html), [Bank of England](https://www.bankofengland.co.uk/monetary-policy/upcoming-mpc-dates/))
+- **2026-12-17 to 2026-12-18:** The Bank of Japan holds its final 2026 monetary-policy meeting. Watch the rate decision and any security-sensitive energy or currency spillover discussion. ([Bank of Japan](https://www.boj.or.jp/en/mopo/mpmsche_minu/m_ref/mref250731a.pdf))
 
 ## SHOW FODDER
 
-### Can Washington protect shipping and bases without turning Gulf hosts into permanent battlefields?
+### Are three exact ceasefires a bridge to peace, or just scheduled intermissions?
 
-**Central question:** Does a visible U.S. response deter Iran, or does it raise the pressure on Kuwait and other hosts that most want de-escalation?
+**Central question:** What evidence would show that a short operational pause is building bargaining trust rather than giving both sides a temporary reset?  
+**Competing interpretations:** Exact windows create a real command-and-control test that can grow into a longer armistice; without a common monitor or settlement terms, they are isolated pauses vulnerable to competing violation claims.  
+**Key fact:** Russia issued exact force windows, while Ukraine said military parameters still had to be agreed.  
+**Bad argument to avoid:** Calling the pauses meaningless because they are short, or calling them peace because dates exist.
 
-**Competing interpretations:** Strong retaliation protects credibility and raises Iran's cost; restraint and layered defense deny Iran the regional widening it may seek.
+### Can Israel's inquiry change policy, or only produce a better record of failure?
 
-**Key fact:** Kuwait confirmed hostile drones but no pre-cutoff evidence established that Iran hit the claimed U.S.-used target.
+**Central question:** Is a broad independent commission enough to produce accountability when implementation of its findings remains political?  
+**Competing interpretations:** Compulsory evidence and a decade-long mandate can expose systemic causes; long scope and unenforceable deadlines can delay consequences until political attention moves on.  
+**Key fact:** The mandate reaches political policy and civil-military decisions back to 2014, not only the tactical failures of October 7.  
+**Bad argument to avoid:** Treating creation of an inquiry as proof that responsibility has already been assigned or policy reversed.
 
-**Bad argument to avoid:** Treating Iran's claimed destruction or its Hengam retaliation story as independently verified.
+### When is a defense "deal" actually a new military capability?
 
-### Is the Saudi nuclear framework leverage for normalization, or has the legal process outrun the condition?
-
-**Central question:** Can Trump keep recognition of Israel as a meaningful price when it is absent from the agreement's entry-into-force clause?
-
-**Competing interpretations:** Legal ambiguity preserves U.S. flexibility and leverage; it undermines credibility and lets Riyadh separate nuclear cooperation from normalization.
-
-**Key fact:** Article 16 turns on diplomatic notes, while the Abraham Accords appear nowhere in the public agreement.
-
-**Bad argument to avoid:** Saying Saudi Arabia already has an enrichment right or that Trump's non-answer proves he waived the condition.
-
-### Has Israel changed policy, or only method?
-
-**Central question:** Can an independent inquiry and restored diplomacy produce strategic change before Gaza and Palestinian-state policy move?
-
-**Competing interpretations:** Institutional accountability can reshape future decisions; improved tone can also coexist with substantially unchanged security policy.
-
-**Key fact:** The inquiry and diplomatic representation were announced, while opposition to Palestinian statehood in the coming years remained.
-
-**Bad argument to avoid:** Mistaking planned instruments for completed outcomes or a peace-policy reversal.
+**Central question:** How should audiences distinguish political agreement, legal authorization, contract, delivery, training and operational deployment?  
+**Competing interpretations:** Government acceptance makes Saudi and Turkish aircraft paths strategically real now; without public instruments, contractor terms and delivery evidence, the force-structure change remains prospective.  
+**Key fact:** Saudi contractor talks are only beginning, while Turkey's S-400 recipient and physical custody are still undisclosed.  
+**Bad argument to avoid:** Treating a package ceiling or presidential statement as aircraft already delivered and combat-ready.
