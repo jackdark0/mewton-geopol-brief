@@ -1,216 +1,226 @@
-# GEOPOLITICS DAILY - 2026-12-26
+# GEOPOLITICS DAILY - 2026-12-27
 
-**Research cutoff** 2026-12-26 02:00:00 America/New_York (07:00 UTC)
+**Research cutoff** 2026-12-27 02:00:00 America/New_York (07:00 UTC)
 
-**Research window** 2026-12-24 20:00:00 to 2026-12-26 02:00:00 America/New_York (30 hours)
+**Research window** Approximately 30 hours, from 2026-12-25 20:00:00 through 2026-12-27 02:00:00 America/New_York.
 
 ## BLUF
 
-- **Missiles returned to Kyiv about 70 minutes after the Christmas truce expired.** The mayor reported damage to infrastructure. A second 48-hour pause is scheduled for New Year. [Strike chronology](https://www.huffingtonpost.es/global/kiev-sufre-un-ataque-con-misiles-poco-finalizar-tregua-navidena-rusia-ucrania-f202612.html) · [Revised truce schedule](https://babel.ua/en/news/132727-the-first-stage-of-a-ceasefire-between-ukraine-and-russia-will-begin-on-december-23-at-11-01-pm-what-is-known-about-the-other-stages)
-- **Finland says Wednesday's downed object was very likely a Russian cruise missile.** Investigators see no evidence so far that Russia deliberately targeted Finland. A separate suspected airspace breach on Friday is under investigation. [Finnish presidency](https://www.presidentti.fi/tp-utvassa-esilla-23-12-2026-tapahtunut-alueloukkaus/) · [Friday case](https://everydayfinland.fi/russian-aircraft-suspected-violating-finnish-airspace-porvoo/)
-- **Kuwait says Thursday's drones came from Iraq.** It asked Baghdad to prevent further attacks. Kataib Hezbollah claimed it targeted a US base, with no verified evidence of a hit. [Kuwaiti statements](https://m.aa.com.tr/en/middle-east/kuwait-condemns-drone-attacks-from-iraq-urges-baghdad-to-act/4171287) · [Militia account](https://www.aa.com.tr/en/middle-east/iraq-s-kataib-hezbollah-claims-thursday-attack-on-us-base-in-kuwait/4171390)
-- **Seoul is moving ahead with submarine funding and design preparations.** President Lee says talks with Washington over nuclear fuel are still open. [Lee's remarks](https://www.streetinsider.com/Reuters/South%2BKorea%2Bto%2Bbegin%2Bwork%2Bon%2Bnuclear-powered%2Bsubmarine%2C%2Bseeks%2BUS%2Bfuel/27514807.html) · [Task-force plans](https://www.mk.co.kr/en/politics/12243187)
+- **Israel struck near Beirut for the first time in months.** Hezbollah confirmed the death of the commander Israel identified as its military chief of staff. Israel described coordination with Washington. The extent of US involvement remains unclear. [AP field report](https://cmg-cmg-tv-10080-prod.web.arc-cdn.net/news/world/israel-targets/YXKGUMFRD4ZLVIMHCQKAYUO5CQ/) · [CBS/AFP on the confirmation](https://www.cbsnews.com/news/israel-strike-targets-hezbollah-chief-bilal-abu-issa/)
+- **Dominican authorities held about 70,000 gallons of Cuba-bound diesel.** US agencies helped inspect the cargo. The action gives Washington's pressure campaign a concrete example of cooperation at a regional port. [Dominican reporting](https://acento.com.do/economia/autoridades-retienen-70200-galones-de-diesel-vinculados-a-buque-con-destino-a-cuba-9814002.html) · [AP](https://apnews.com/article/dc44950b2b0bf90b9931e6a265db58d4)
+- **Baghdad raised its security alert nationwide.** Kataib Hezbollah warned people near the US embassy to move away as it escalated its standoff with Iraq's government. [Reuters](https://theprint.in/world/iraq-puts-security-forces-on-highest-alert-nationwide-after-kataib-hezbollah-threats/3137187/) · [The National](https://www.thenationalnews.com/news/mena/2026/12/26/iran-backed-kataib-hezbollah-threatens-to-attack-us-embassy-in-baghdad-as-commanders-arrested/)
+- **A Saudi intercept still ended in civilian deaths.** Saudi Civil Defense said falling debris killed two women in Riyadh and injured 24. The Saudi account and the Houthis' broader claims leave the exact launch match open. [Civil Defense via AP](https://apnews.com/article/dc0c56ad2f4e5d4f32a0f20ad4e88818) · [CNN on Houthi claims](https://localnews8.com/news/national-world/cnn-world/2026/12/26/two-women-killed-from-intercepted-houthi-missile-over-riyadh-region-saudi-arabia-says/)
 
 ## MAJOR DEVELOPMENTS
 
-### 1. Russia hits Kyiv just after the Christmas pause ends
+### 1. Israel kills Hezbollah's military chief in a strike near Beirut
 
-**What happened** The first holiday truce expired at 16:01 Eastern Friday. Kyiv Mayor Vitali Klitschko reported explosions and a ballistic missile attack about 70 minutes later, just after midnight in Kyiv. He said infrastructure had been hit. [Reuters on the end time](https://new.streetinsider.com/Reuters/Kyiv%2Bhit%2Bby%2Bmissiles%2Bafter%2BChristmas%2Bceasefire%2C%2Bone%2Bperson%2Bkilled/27514799.html) · [Mayor's timeline and initial damage report](https://www.huffingtonpost.es/global/kiev-sufre-un-ataque-con-misiles-poco-finalizar-tregua-navidena-rusia-ucrania-f202612.html)
-
-**Why it matters**
-
-- A pause can give crews time to fix essential services. That benefit can be short-lived if attacks resume before repairs are secure.
-- The timing makes this strike a test of what happens between pauses. Any allegation about conduct during the truce needs its own evidence.
-
-**Context** European leaders called for continuous restraint through January 8 and a way to monitor and attribute violations. The revised schedule still provides for three separate windows. [European joint statement](https://www.gov.uk/government/news/joint-statement-on-the-holiday-ceasefires-in-ukraine-24-december-2026) · [Revised truce schedule](https://babel.ua/en/news/132727-the-first-stage-of-a-ceasefire-between-ukraine-and-russia-will-begin-on-december-23-at-11-01-pm-what-is-known-about-the-other-stages)
-
-**Watch next** How quickly utilities restore services, what holds during the New Year window and whether the parties agree on how to verify breaches.
-
-**Confidence** High on expiry and the renewed strike. The early reports give a limited picture of damage and casualties.
-
-### 2. Finland identifies a likely Russian missile and investigates a second case
-
-**What happened** Finland's presidency said the object shot down Wednesday was very likely a Russian Kh-101 cruise missile. Helsinki summoned Russia's ambassador. Later on Friday, the defense ministry reported that a Russian military aircraft may have entered Finnish airspace off Porvoo. The Border Guard is investigating that separate case. [Finnish presidency](https://www.presidentti.fi/tp-utvassa-esilla-23-12-2026-tapahtunut-alueloukkaus/) · [Ambassador's summons](https://time.com/article/2026/12/25/finland-russia-missile/) · [Porvoo report](https://everydayfinland.fi/russian-aircraft-suspected-violating-finnish-airspace-porvoo/)
+**What happened** Israel struck an apartment complex in Dohat al-Hoss, south of Beirut, on Saturday and identified its target as Bilal Abu Issa, Hezbollah's military chief of staff. Hezbollah confirmed he was killed. AP described the strike as the closest to the Lebanese capital in months. Israel said it had informed and coordinated with US counterparts. The public accounts specify advance notification and leave the extent of any other US role open. [AP's reporting from Lebanon](https://cmg-cmg-tv-10080-prod.web.arc-cdn.net/news/world/israel-targets/YXKGUMFRD4ZLVIMHCQKAYUO5CQ/) · [CBS/AFP on Hezbollah's confirmation](https://www.cbsnews.com/news/israel-strike-targets-hezbollah-chief-bilal-abu-issa/) · [Axios on the Israeli briefing](https://www.axios.com/2026/12/26/israel-targets-hezbollah-commander)
 
 **Why it matters**
 
-- Allies can coordinate airspace monitoring and back Helsinki publicly while investigators establish what happened. Nordic and Baltic leaders have already issued a joint statement of solidarity. [Nordic-Baltic statement](https://government.se/statements/2026/12/statement-from-baltic-leaders/)
-- The operational response depends in part on whether the evidence points to deliberate targeting, an unintended crossing or two unrelated events.
+- The death could disrupt Hezbollah's military planning while it replaces a senior commander. The effect depends on whether the group can restore that capacity quickly.
+- Beirut's government must pursue disarmament while dealing with protests and the coming UN peacekeeping drawdown. Strikes near the capital could make it harder for Lebanese officials to secure cooperation from the people whose weapons they are trying to bring under state control.
 
-**Context** Finnish authorities say the investigation has so far given them no basis to assume Russia deliberately targeted Finland on Wednesday. The ministry's Friday report left the second aircraft's route and the duration of any entry open. [Finnish presidency](https://www.presidentti.fi/tp-utvassa-esilla-23-12-2026-tapahtunut-alueloukkaus/) · [Porvoo report](https://everydayfinland.fi/russian-aircraft-suspected-violating-finnish-airspace-porvoo/)
+**Context** Hezbollah supporters resumed roadblocks Saturday during their standoff with the government over weapons. Israel described Abu Issa as an imminent threat. That assessment rests on Israel's public account. UNIFIL's mandate ends December 31, with limited duties permitted through its staged withdrawal. [AP on the roadblocks](https://cmg-cmg-tv-10080-prod.web.arc-cdn.net/news/world/israel-targets/YXKGUMFRD4ZLVIMHCQKAYUO5CQ/) · [Israel's stated rationale](https://www.axios.com/2026/12/26/israel-targets-hezbollah-commander) · [UN resolution](https://unifil.unmissions.org/sites/default/files/2026-12/n2635087.pdf#page=2)
 
-**Watch next** Separate Border Guard findings and any evidence that establishes where each object was headed.
+**Watch next** Hezbollah's succession and response, whether Israel keeps striking near Beirut, and public decisions on disarmament and the security handover.
 
-**Confidence** High on Finland's public assessments. The cause of the Wednesday violation and whether the Friday aircraft crossed remain open.
+**Confidence** High on the strike and death. Moderate on the account of advance notice. The extent of US involvement remains open.
 
-### 3. Kuwait presses Baghdad to stop further drone attacks
+### 2. Dominican authorities hold Cuba-bound diesel with US assistance
 
-**What happened** Kuwait's army reported defending against hostile drones Thursday evening. On Friday, Kuwait's foreign ministry said armed groups launched the drones from Iraq and called on Baghdad to prevent a repeat. Iraq's Kataib Hezbollah claimed it targeted a US base and said the operation achieved its aims. It supplied neither the name of the installation nor evidence of damage. [Kuwaiti army and foreign ministry accounts](https://m.aa.com.tr/en/middle-east/kuwait-condemns-drone-attacks-from-iraq-urges-baghdad-to-act/4171287) · [Kataib Hezbollah statement](https://www.aa.com.tr/en/middle-east/iraq-s-kataib-hezbollah-claims-thursday-attack-on-us-base-in-kuwait/4171390)
-
-**Why it matters**
-
-- Kuwait has given Baghdad a concrete demand. An investigation or credible steps to prevent another launch could help contain the dispute.
-- Verified damage to a US installation would raise the stakes for Washington. The public record establishes a claim of targeting and a Kuwaiti report of interceptions. [Kuwaiti statements](https://m.aa.com.tr/en/middle-east/kuwait-condemns-drone-attacks-from-iraq-urges-baghdad-to-act/4171287) · [Militia claim](https://www.aa.com.tr/en/middle-east/iraq-s-kataib-hezbollah-claims-thursday-attack-on-us-base-in-kuwait/4171390)
-
-**Context** Iraqi Prime Minister Ali al-Zaidi has publicly pressed for armed factions to operate under state authority. Kuwait acknowledged those efforts even as it demanded action. [Rudaw on Baghdad's position](https://www.rudaw.net/english/categories/middleeast/1080776/kuwait-blames-iraqi-militias-for-drone-attacks-urges-baghdad-to-act) · [Kuwaiti foreign ministry](https://m.aa.com.tr/en/middle-east/kuwait-condemns-drone-attacks-from-iraq-urges-baghdad-to-act/4171287)
-
-**Watch next** Baghdad's response and any independently matched evidence on launch origin, interception or damage.
-
-**Confidence** High on the statements. The specific launcher, intended installation and result remain unverified.
-
-### 4. Seoul advances submarine preparations while fuel talks continue
-
-**What happened** South Korean President Lee Jae Myung said his government was securing funding and moving into detailed design for a nuclear-powered submarine. Korean reporting says a government task force is aiming for detailed design and a construction contract in 2027. Lee said talks with Washington on securing reactor fuel are ongoing. [Reuters on Lee's remarks](https://www.streetinsider.com/Reuters/South%2BKorea%2Bto%2Bbegin%2Bwork%2Bon%2Bnuclear-powered%2Bsubmarine%2C%2Bseeks%2BUS%2Bfuel/27514807.html) · [Maeil Business on the task force](https://www.mk.co.kr/en/politics/12243187)
+**What happened** Dominican authorities reported holding 70,200 gallons of diesel in ten containers linked to the MV Grace, which entered the port of Haina with Cuba as its declared destination. Dominican officials said US Customs and Border Protection and Homeland Security Investigations helped inspect the cargo. Authorities reported irregularities in the seals and manifest and opened an investigation. [Dominican ministry account via Acento](https://acento.com.do/economia/autoridades-retienen-70200-galones-de-diesel-vinculados-a-buque-con-destino-a-cuba-9814002.html) · [AP on the cargo and inspection](https://apnews.com/article/dc44950b2b0bf90b9931e6a265db58d4)
 
 **Why it matters**
 
-- Funding and a contract would make the program harder to reverse. The supply arrangement would determine whether it can move from a design to a usable capability.
-- A submarine that can stay submerged longer could expand Seoul's options at sea. The degree of independence would depend in part on the terms for fuel and support.
+- Help with inspections gives Washington a way to increase pressure through partner ports. Repeated cases would matter more for Cuba's access to fuel than a single detained shipment.
+- The port action has an immediate, visible effect on one shipment. Its wider leverage depends on how quickly importers can replace that cargo and whether other countries participate.
 
-**Context** Washington approved South Korea building nuclear-powered attack submarines in the 2025 joint fact sheet and committed to work with Seoul on sourcing fuel. The latest remarks describe budget and design preparations. Hull fabrication and a signed fuel agreement have yet to be established. [Joint fact sheet](https://www.whitehouse.gov/fact-sheets/2025/11/joint-fact-sheet-on-president-donald-j-trumps-meeting-with-president-lee-jae-myung/) · [Lee's remarks](https://www.streetinsider.com/Reuters/South%2BKorea%2Bto%2Bbegin%2Bwork%2Bon%2Bnuclear-powered%2Bsubmarine%2C%2Bseeks%2BUS%2Bfuel/27514807.html)
+**Context** In a Saturday report, Reuters verified a video of a US Navy ship off Cuba on December 24. The military's purpose for that voyage remained unclear. Trump had said his administration was still assessing whether to use military force. [Reuters' visual verification via Dawn](https://www.dawn.com/news/2053899/citing-unspecified-special-operations-us-reroutes-south-florida-bound-flights-in-area-near-cuba) · [Trump and Pentagon accounts via TIME](https://time.com/article/2026/12/26/cuba-warns-against-us-invasion-as-trump-weighs-military-action/)
 
-**Watch next** An awarded contract, a funded program line and a signed fuel arrangement with a timetable.
+**Watch next** The cargo's legal disposition, additional partner-led holds, and any explicit US decision on military action.
 
-**Confidence** High on the public commitments and preparatory work Lee described. Delivery timing remains open.
+**Confidence** Moderate on the operational details and exact cargo volume, which come from the Dominican authorities. Low on claims that Washington ordered the hold or decided to attack Cuba.
 
-### 5. Sudan's border fighting puts Ethiopia under pressure
+### 3. Iraq goes to its highest alert after militia threats
 
-**What happened** Sudan's army and the alliance led by the Rapid Support Forces each claimed victory in fighting near the Al-Qallabat crossing. The Sudanese army and local residents told Reuters the attack came from Ethiopian territory. Residents and a local official also reported shells hitting property inside Ethiopia. Reuters could not verify either side's battlefield account. [Reuters, battlefield and witness accounts](https://www.streetinsider.com/Reuters/Sudan%2Brepels%2BRSF%2Bcross-border%2Battack%2Bfrom%2BEthiopia%2C%2Bmilitary%2Bsays/27514719.html)
-
-**Why it matters**
-
-- Fighting near the crossing can harm communities across the border even before responsibility is established.
-- Khartoum blamed Addis Ababa and sought emergency African Union and Arab League meetings as well as an AU fact-finding mission. Those requests give neighboring governments a way to address the incident while the allegations are tested. [Sudanese foreign ministry via Reuters](https://theprint.in/world/sudan-repels-rsf-cross-border-attack-from-ethiopia-military-says/3136565/) · [Fact-finding request](https://english.ahram.org.eg/UI/Front/Inner.aspx?NewsContentID=586707)
-
-**Context** Ethiopian Prime Minister Abiy Ahmed said Thursday he had told RSF elements to move away from the border and said attacks would not be launched from Ethiopian territory. Reuters did not have a fresh Ethiopian response in its Friday dispatch. Neither the witness accounts nor the competing battlefield statements establish Ethiopian government support or orders. [Reuters on Abiy and both sides](https://www.streetinsider.com/Reuters/Sudan%2Brepels%2BRSF%2Bcross-border%2Battack%2Bfrom%2BEthiopia%2C%2Bmilitary%2Bsays/27514719.html)
-
-**Watch next** A regional fact-finding mandate, independent evidence of who crossed or fired, and which force can sustain control around the crossing.
-
-**Confidence** Moderate on the fighting and cross-border impacts. Low on the scope of the incursion or Ethiopian state involvement.
-
-### 6. Trinidad and Tobago downgrades ties with Cuba
-
-**What happened** Port of Spain announced it would withdraw diplomatic staff from Havana while preserving consular relations. Washington welcomed the decision. Havana blamed US pressure, and China's foreign ministry separately called for an end to US threats against Cuba. [Trinidad and Tobago ministry via CMC](https://www.cananews.com/trinidad-downgrades-diplomatic-relations-with-cuba/) · [Washington and Havana via AP](https://apnews.com/article/eb5683c09e9a1ed46214485b076d087e) · [China's briefing](https://www.mfa.gov.cn/mfa_eng/xw/fyrbt/lxjzh/202612/t20261225_12086533.html)
+**What happened** Iraq's Security Media Cell announced the highest readiness level nationwide on Saturday after Kataib Hezbollah warned residents near the US embassy in Baghdad and threatened business contacts of Prime Minister Ali al-Zaidi. The interior minister ordered security deployments across Baghdad. A security official told The National that authorities had arrested members of the militia, which also reported arrests. [Security Media Cell via Reuters](https://theprint.in/world/iraq-puts-security-forces-on-highest-alert-nationwide-after-kataib-hezbollah-threats/3137187/) · [Reuters on the Baghdad order](https://www.jpost.com/middle-east/article-919397) · [The militia warning and arrest reporting](https://www.thenationalnews.com/news/mena/2026/12/26/iran-backed-kataib-hezbollah-threatens-to-attack-us-embassy-in-baghdad-as-commanders-arrested/)
 
 **Why it matters**
 
-- The move gives Washington a visible show of regional support for pressure on Havana. Its practical reach depends on staffing, services and whether other governments make similar decisions.
-- Keeping consular ties gives the governments a channel for routine matters. The downgrade can still make high-level negotiations harder.
+- The warning makes diplomatic security part of al-Zaidi's confrontation with armed groups. The government has to protect foreign missions while trying to enforce its own orders on armed factions.
+- Deployments can buy time to contain a confrontation. The longer test is whether the government can sustain weapons controls and other measures after it lowers the alert.
 
-**Context** Port of Spain did not give a reason in the ministry statement. Trump was noncommittal when asked Thursday about near-term military action. [Ministry announcement via CMC](https://www.cananews.com/trinidad-downgrades-diplomatic-relations-with-cuba/) · [Trump's remarks and Cuban response](https://apnews.com/article/eb5683c09e9a1ed46214485b076d087e)
+**Context** Al-Zaidi has been trying to bring armed groups under state control. The militia's separate claim about an attack on a US base in Kuwait concerns an earlier incident. The reviewed reporting leaves any US base damage unresolved. [Government policy via Reuters](https://theprint.in/world/iraq-puts-security-forces-on-highest-alert-nationwide-after-kataib-hezbollah-threats/3137187/) · [Militia's separate Kuwait claim](https://www.thenationalnews.com/news/mena/2026/12/26/iran-backed-kataib-hezbollah-threatens-to-attack-us-embassy-in-baghdad-as-commanders-arrested/)
 
-**Watch next** Changes in consular access, decisions by other Caribbean governments and any public US decision on military action.
+**Watch next** Confirmed changes to diplomatic operations, whether arrests lead to formal proceedings, and whether the government can enforce weapons-control decisions.
 
-**Confidence** High on the downgrade and public responses. Low on claims about what drove the decision or what Washington will do next.
+**Confidence** High on the order and warning. The terms of any stand-down and the extent of disarmament remain open.
 
-### 7. Indonesia denies the S-400 transfer that could help Turkey reopen F-35 talks
+### 4. Intercept debris kills two women in Riyadh
 
-**What happened** Turkey says it started a process to relinquish its Russian-made S-400s. Reuters cited two sources who said components were being packed for a transfer to Indonesia. On Friday, Indonesian Defense Ministry spokesman Rico Sirait said no shipment or procurement plan existed. [Reuters on Ankara's statement and its sources](https://www.investing.com/news/world-news/turkey-set-to-transfer-russian-s400-missile-systems-to-indonesia-sources-say-5104029) · [Friday denial to Detik](https://news.detik.com/berita/d-8813825/turki-dilaporkan-segera-kirim-sistem-rudal-s-400-ke-ri-kemhan-tidak-benar)
+**What happened** Saudi Civil Defense said falling debris from an intercepted cruise missile killed two women and injured 24 people in Riyadh on Saturday. Saudi Arabia attributed the missile to the Houthis. The Houthi military spokesman claimed several operations against Saudi Arabia, including two aimed at the capital. CNN could not match those claims to the fatal incident. [Civil Defense account via AP](https://apnews.com/article/dc0c56ad2f4e5d4f32a0f20ad4e88818) · [CNN on the Saudi and Houthi accounts](https://localnews8.com/news/national-world/cnn-world/2026/12/26/two-women-killed-from-intercepted-houthi-missile-over-riyadh-region-saudi-arabia-says/)
 
 **Why it matters**
 
-- Verified disposal would address one condition for a US waiver of restrictions on F-35 transfers. It would leave other requirements and decisions ahead.
-- US law specifies joint certification by the secretaries of defense and state, with other conditions and a 90-day waiting period after certification. [Public Law 116-92, section 1245](https://www.govinfo.gov/content/pkg/PLAW-116publ92/html/PLAW-116publ92.htm)
+- Intercepting a missile can still leave people below at risk. Civilian harm increases pressure on Riyadh to deliver protection even when its military reports a successful intercept.
+- The same event could push Saudi Arabia toward seeking more allied defensive support, increasing pressure in Yemen, or pursuing both. How Riyadh responds matters more than the single intercept for the next phase.
 
-**Context** Ankara publicly acknowledged a disposal process without naming a destination or timetable. Jakarta's denial leaves the reported transfer route unresolved. [Reuters](https://www.investing.com/news/world-news/turkey-set-to-transfer-russian-s400-missile-systems-to-indonesia-sources-say-5104029) · [Detik](https://news.detik.com/berita/d-8813825/turki-dilaporkan-segera-kirim-sistem-rudal-s-400-ke-ri-kemhan-tidak-benar)
+**Context** The deaths were the first reported from such attacks in Riyadh since October. The United Arab Emirates condemned the incident and expressed solidarity with Saudi Arabia. [Reuters on the casualty chronology](https://www.al-monitor.com/originals/2026/12/two-women-killed-riyadh-shrapnel-intercepted-houthi-missile) · [UAE foreign ministry](https://www.mofa.gov.ae/en/mediahub/news/2026/12/26/uae-ksa)
 
-**Watch next** Evidence of who takes custody, a US certification and any subsequent waiver or sale notice.
+**Watch next** Any announced change in Gulf defensive cooperation, independently verified attribution, and the pattern of civilian harm in both countries.
 
-**Confidence** High on the official statements. Low on the destination or timing of a transfer.
+**Confidence** Moderate on the reported casualty mechanism and attribution. The public reporting leaves the link to the Houthi spokesman's specific operations unresolved.
+
+### 5. Sudan accuses Ethiopia of aggression after border fighting
+
+**What happened** Sudan's foreign minister said Saturday that what he alleged was Ethiopian aggression through the Rapid Support Forces amounted to a declaration of war. Ethiopia denied responsibility for the RSF's actions and called for a ceasefire. Regional reporting citing Ethiopian and Sudanese sources supports a cross-border account of fighting near Gallabat. It does not establish Ethiopian government direction. [The two governments' statements](https://sudantribune.com/article/322751) · [Mada Masr's reporting from both sides of the border](https://www.madamasr.com/en/2026/12/26/news/u/rsf-launches-ground-offensive-in-gadarif-democratic-bloc-umma-party-face-inner-turmoil-rsf-seizes-blue-nile-gold-mines-kabbashi-restates-settlement-terms/)
+
+**Why it matters**
+
+- Reports of fighting and shelling across the frontier increase the chances of a confrontation between governments even while the armed groups' movements and orders remain contested.
+- Sudan's request for an emergency UN briefing opens a route for outside diplomacy. A briefing could advance fact-finding or de-escalation if members agree on concrete steps.
+
+**Context** Ethiopia cited the difficulty of policing the long border. Sudan's account assigns responsibility to the Ethiopian state. Local sources in Mada Masr offer additional evidence about where fighters moved, with less evidence about who authorized their movement. [Ethiopia's statement and Sudan's allegations](https://sudantribune.com/article/322751) · [Local and military sources](https://www.madamasr.com/en/2026/12/26/news/u/rsf-launches-ground-offensive-in-gadarif-democratic-bloc-umma-party-face-inner-turmoil-rsf-seizes-blue-nile-gold-mines-kabbashi-restates-settlement-terms/) · [SUNA on the briefing](https://suna.sd/posts/at-sudans-request-un-security-council-to-hold-emergency-meeting-on-sudan-ethiopia-border-developments-next-monday)
+
+**Watch next** The expected Security Council briefing, any independent verification effort and evidence of an organized role for Ethiopian forces.
+
+**Confidence** High on the public statements. Moderate on cross-border elements, with state support or direction unresolved.
+
+### 6. China ends a four-day patrol east of Taiwan
+
+**What happened** Chinese state media said the Transport Ministry ended a four-day maritime operation on Saturday. Beijing described it as enforcement and a rescue exercise, and linked it to objections to Japan–Philippines maritime delimitation talks. Taiwan's coast guard said a Chinese government ship called two merchant vessels on Friday and that Taiwan radioed them to keep sailing normally. [Xinhua on the operation and stated motive](https://www2.xinhuanet.com/20261226/8a674764f63f4230816ebf796a05498c/c.html) · [Taiwan coast guard account via CNA](https://www.cna.com.tw/news/acn/202612260162.aspx)
+
+**Why it matters**
+
+- Competing directions to merchant traffic turn a dispute about jurisdiction into a practical decision for ship operators.
+- A repeat operation could increase pressure on merchants to comply. Operator notices, diversions and documented boardings would show how much behavior actually changed.
+
+**Context** Xinhua reported 205 vessel-check instances across the operation. The wording leaves the number of unique vessels and the method of individual checks open. Taipei's account establishes what its coast guard says it observed during two radio contacts. [Xinhua's original-language tally](https://www2.xinhuanet.com/20261226/8a674764f63f4230816ebf796a05498c/c.html) · [Taiwan's account of the contacts](https://www.cna.com.tw/news/acn/202612260162.aspx)
+
+**Watch next** Repeat patrols, shipping advisories and independent evidence of compliance, diversions or physical inspections.
+
+**Confidence** High that the patrol took place and ended as announced. Moderate on the operational scope and low on any claim of demonstrated control over traffic.
+
+### 7. The OSCE clears a hurdle on who chairs next
+
+**What happened** The Organization for Security and Cooperation in Europe's Permanent Council recommended Norway as chair in 2027, followed by Azerbaijan, Austria and Armenia. Georgia had opposed the package. Outgoing chair Ignazio Cassis confirmed the draft and a five-day procedure during which any participating state could object before formal approval. [AP on the Council decision](https://apnews.com/article/75d385b707df81de4d461bf59956687d) · [RFE/RL on Georgia's opposition](https://www.rferl.org/a/osce-chair-georgia-armenia-azerbaijan/33928378.html) · [Cassis statement as reproduced](https://nitnews.at/u-poslednjem-trenutku-reseno-pitanje-predsedavajuceg-oebs-u/)
+
+**Why it matters**
+
+- The agreement reduces the risk of a leadership gap. A chair gives the organization someone to convene negotiations and work toward consensus.
+- A functioning chair could help members prepare a role in monitoring a future Ukraine agreement. Deployment would still require a mandate and practical arrangements for access and verification.
+
+**Context** Diplomats put the deadline at 11:00 Eastern on December 31. The package still awaited formal approval at the cutoff. [AP on the silence deadline and approval](https://apnews.com/article/75d385b707df81de4d461bf59956687d)
+
+**Watch next** Any objection before the deadline and any separate mandate spelling out what a Ukraine monitoring mission could do.
+
+**Confidence** High on the Council recommendation. Moderate on the reported deadline. Low on the prospects for a monitoring deployment without an agreed mandate.
+
+### 8. Kyiv reports a death, injuries and outages after the holiday pause
+
+**What happened** Ukrainian officials reported Saturday that the post-truce barrage killed one person, injured 13 and interrupted power, water and heat in parts of Kyiv. The first holiday pause ended at 16:01 Eastern on Friday. The attack began roughly an hour later, before this edition's window. Saturday's casualty and infrastructure reports give the updated picture. [Reuters on casualty and service reports](https://theprint.in/world/russia-pounds-kyiv-with-missiles-shortly-after-first-christmas-ceasefire-ends/3137207/) · [Kyiv Independent on timing and damage](https://kyivindependent.com/russia-launches-ballistic-missile-at-kyiv-shortly-after-christmas-ceasefire-ends/) · [Revised timetable](https://unn.ua/en/news/the-duration-of-each-period-is-48-hours-arakhamia-released-a-revised-schedule-for-the-holiday-ceasefire)
+
+**Why it matters**
+
+- A short pause can give crews space to work. The loss of services so soon after expiry shows how quickly a renewed barrage can undo gains.
+- Both sides accuse the other of thousands of violations. Without a common incident log, those figures give negotiators little basis for agreeing where the pause failed and how to improve it.
+
+**Context** Reuters reported fighting near the front during the pause and no reported long-range attacks on cities far from it. Ukraine and Russia's raw counts come from their respective militaries, with no verified common tally. [Reuters on both militaries and the pause's scope](https://theprint.in/world/russia-pounds-kyiv-with-missiles-shortly-after-first-christmas-ceasefire-ends/3137207/)
+
+**Watch next** Restoration of services, fresh confirmation of the next pause's terms and any agreed process to investigate violations.
+
+**Confidence** High on the sequence and expiry. Moderate on Saturday's local toll and service impacts, and low on either side's total violation count.
 
 ## RAPID FIRE
 
-- **Chad** The army said a Boko Haram attack killed 56 Chadian soldiers and wounded 145. The figures come from the army's Friday-night account. [Reuters account via Aftenposten](https://www.aftenposten.no/verden/i/kM3rpa/56-soldater-drept-i-boko-haram-angrep)
-- **US–China chips** Beijing's Commerce Ministry renewed its threat of countermeasures over S. 6088, without naming measures. Congress presented the bill on December 21. A signing was unverified at cutoff. [China's Commerce Ministry](https://www.mofcom.gov.cn/xwfb/xwfyrth/art/2026/art_4f1aca32e418439db04c76bdc83e97a6.html) · [House Calendar](https://www.govinfo.gov/content/pkg/CCAL-119hcal-2026-12-24/pdf/CCAL-119hcal-2026-12-24-pt13.pdf#page=39) · [Axios on Friday's status](https://www.axios.com/2026/12/25/china-us-chips-rare-earths)
-- **Two vessel reports** UKMTO received a report that a projectile hit a tanker off Saudi Arabia's Al Jubail. The fire was extinguished and the crew were reported safe. Separately, two Yemeni military sources told Reuters an airstrike hit a vessel trying to unload fuel at Ras Isa. The sources reviewed leave both attacks unattributed. [UKMTO warning](https://www.ukmto.org/-/media/ukmto/products/20261225-ukmto_warning_270_26.pdf?rev=56a8685a8e0d4a2591d908f74bd964ea#page=1) · [Ras Isa report](https://www.iranintl.com/en/202612254600)
-- **Iran–Australia** Tehran announced it was designating Australia's navy a terrorist organization under Iranian law, citing Canberra's decision to list the IRGC as a state sponsor of terrorism. [Iranian foreign ministry via Tasnim](https://tasnimnews.ir/en/news/2026/12/25/3780636/iran-designates-australian-navy-as-terrorist-organization) · [Australian government list](https://www.nationalsecurity.gov.au/what-australia-is-doing/state-sponsors-of-terrorism/listed-state-sponsors-of-terrorism)
-- **Hormuz** Iran's parliament speaker said Tehran helped China-linked ships transit the strait. The account gives no vessel tally or measure of how reliably those ships could pass. [AFP on the state TV interview](https://today.lorientlejour.com/article/1558847/iran-says-facilitated-chinese-ships-passage-through-hormuz.html)
-- **Syria** Syrian security forces announced they arrested Assad-era deputy defense minister Talal Mustafa Tlass and his son Mustafa. Authorities said both were referred for further investigation and proceedings. [AFP on the official statement](https://www.arabnews.com/middle-east/syria-arrests-assad-era-deputy-defense-minister-3017786)
+- **Gaza** Palestinian Civil Defense reported nine people killed in Saturday's Israeli strikes. Hamas said a group official, Shakib al-Awiwi, was killed. Israel said it struck militants. The report leaves the overlap between the two accounts unclear. [Reuters on the parties' accounts](https://new.streetinsider.com/Reuters/Israeli%2Bstrikes%2Bin%2BGaza%2Bkill%2Bnine%2C%2Bincluding%2Bchild%2C%2BHamas%2Bsays%2Bofficial%2Bkilled/27514844.html)
+- **Lake Chad** Chadian President Mahamat Idriss Déby said the Boko Haram fighters behind the attack on Chadian soldiers came from Niger and fled back toward it. His account leaves their final location unverified. [Déby's statement via Reuters](https://www.streetinsider.com/Reuters/Chad%2BPresident%2BDeby%2Bsays%2BBoko%2BHaram%2Bmilitants%2Bwho%2Bkilled%2B56%2Bfled%2Bto%2BNiger/27514812.html)
+- **Pakistan** Reuters inspected a December 24 order revoking Al Jazeera's permission to operate. Pakistan cited permit problems and separately objected to coverage of the Reko Diq mine attack. Al Jazeera condemned the restriction. [Reuters on the order](https://new.streetinsider.com/Reuters/Pakistan%2Bshuts%2Bdown%2BAl%2BJazeera%2Boperations%2Bover%2BBarrick%2Bmine%2Battack%2Bcoverage/27514824.html) · [AP on the minister and the broadcaster](https://apnews.com/article/a431eee64d0350a861c3c2539b44e818)
+- **Serbia** Voting was underway in the early presidential election by cutoff. International observers present preliminary findings Monday. [AP on poll opening](https://apnews.com/article/f1614757a0eecef97e35f4d5d737ae8d) · [Government election notice](https://www.srbija.gov.rs/vest/en/291453/presidential-election-called-for-27-december.php) · [Observation mission advisory](https://odihr.osce.org/odihr/671165)
 
 ## CONTESTED CLAIMS / NARRATIVES
 
-### Did Russia deliberately target Finland?
+### Did the US take part in carrying out Israel's Beirut-area strike?
 
-**Evidence offered** Finnish investigators say the airspace violation very likely involved a Russian cruise missile.
+**Evidence offered** The Israeli military described coordination with US counterparts. Israeli officials also specifically described an advance notification through military channels.
 
-**Evidence missing** Finland says it has no basis so far to infer deliberate targeting. The separate suspected Porvoo incident does not establish the missile's intended destination.
+**Assessment** **Unsupported for direct US participation. Moderate confidence.** The known communication leaves Washington's operational role unresolved. [Israeli statement via AP](https://cmg-cmg-tv-10080-prod.web.arc-cdn.net/news/world/israel-targets/YXKGUMFRD4ZLVIMHCQKAYUO5CQ/) · [Notification account via Axios](https://www.axios.com/2026/12/26/israel-targets-hezbollah-commander)
 
-**Assessment** **Unsupported. High confidence** that the official findings leave intent unresolved. [Finnish presidency](https://www.presidentti.fi/tp-utvassa-esilla-23-12-2026-tapahtunut-alueloukkaus/) · [Porvoo report](https://everydayfinland.fi/russian-aircraft-suspected-violating-finnish-airspace-porvoo/)
+### Did the US seize the Cuba-bound diesel?
 
-### Did Kataib Hezbollah hit a US base in Kuwait?
+**Evidence offered** The Dominican account says two US agencies helped inspect the cargo.
 
-**Evidence offered** Kataib Hezbollah claimed to have achieved its aims. Kuwait separately reported drone interceptions.
+**Assessment** **Qualified. Moderate confidence.** Dominican authorities made the hold and cited cargo irregularities. The US inspection role is documented in the Dominican account. Any separate US direction remains unverified. [Dominican agency roles](https://acento.com.do/economia/autoridades-retienen-70200-galones-de-diesel-vinculados-a-buque-con-destino-a-cuba-9814002.html) · [AP](https://apnews.com/article/dc44950b2b0bf90b9931e6a265db58d4)
 
-**Evidence missing** The militia gave no installation name or documented damage. Kuwait's initial military report gives no impact or casualty figures.
+### Did Ethiopia direct the RSF attack?
 
-**Assessment** **Unsupported. Moderate confidence** given the lack of independently verified impact. [Militia statement](https://www.aa.com.tr/en/middle-east/iraq-s-kataib-hezbollah-claims-thursday-attack-on-us-base-in-kuwait/4171390) · [Kuwaiti accounts](https://m.aa.com.tr/en/middle-east/kuwait-condemns-drone-attacks-from-iraq-urges-baghdad-to-act/4171287)
+**Evidence offered** Sudan accused Ethiopia of backing the attack. Regional reporting describes fighters crossing from the Ethiopian side. Ethiopia denied responsibility and called for a ceasefire.
 
-### Did Ethiopia enable the Sudan border attack?
+**Assessment** **Unsupported for state direction. Moderate confidence.** The geographic evidence has real weight. Establishing a government role would require evidence of orders, official assistance or involvement by identifiable state forces. [Positions of both governments](https://sudantribune.com/article/322751) · [Field reporting on the border](https://www.madamasr.com/en/2026/12/26/news/u/rsf-launches-ground-offensive-in-gadarif-democratic-bloc-umma-party-face-inner-turmoil-rsf-seizes-blue-nile-gold-mines-kabbashi-restates-settlement-terms/)
 
-**Evidence offered** Sudan's government accused Addis Ababa of backing the RSF. Local accounts cited by Reuters also place the start of an attack on Ethiopian territory.
+### Did China board 205 ships east of Taiwan?
 
-**Evidence missing** Launch location and state authorization require different evidence. Before Friday's fighting, Abiy said Ethiopia had ordered RSF elements away from the border.
+**Evidence offered** Xinhua counted 205 vessel-check instances. Taiwan documented its own account of two radio contacts with passing merchants.
 
-**Assessment** **Unsupported as a finding of Ethiopian state involvement. Moderate confidence** based on the available accounts. [Reuters, witness and government accounts](https://www.streetinsider.com/Reuters/Sudan%2Brepels%2BRSF%2Bcross-border%2Battack%2Bfrom%2BEthiopia%2C%2Bmilitary%2Bsays/27514719.html) · [Sudanese ministry's allegation](https://english.ahram.org.eg/UI/Front/Inner.aspx?NewsContentID=586707)
+**Assessment** **Qualified. High confidence on the scope of the published tally.** The Chinese wording allows repeat checks and gives no boarding total. Merchant compliance remains unverified. [Original tally](https://www2.xinhuanet.com/20261226/8a674764f63f4230816ebf796a05498c/c.html) · [Taiwan coast guard](https://www.cna.com.tw/news/acn/202612260162.aspx)
 
-### Have Turkish S-400s started moving to Indonesia?
+### Did this Kyiv barrage violate the Christmas truce?
 
-**Evidence offered** Two Reuters sources described packing and an imminent shipment. Ankara confirmed it had begun the disposal process.
+**Evidence offered** Both parties reported violations during the pause. The Kyiv barrage began about an hour after the pause expired.
 
-**Evidence against** Indonesia's defense spokesman directly denied a shipment or purchase plan on Friday. The reviewed sources provide no record of completed transfer.
+**Assessment** **False as a timing claim about this barrage. High confidence.** Alleged breaches during the agreed 48 hours must be evaluated incident by incident. [Strike timing](https://kyivindependent.com/russia-launches-ballistic-missile-at-kyiv-shortly-after-christmas-ceasefire-ends/) · [Announced expiration](https://unn.ua/en/news/the-duration-of-each-period-is-48-hours-arakhamia-released-a-revised-schedule-for-the-holiday-ceasefire) · [Competing violation counts](https://theprint.in/world/russia-pounds-kyiv-with-missiles-shortly-after-first-christmas-ceasefire-ends/3137207/)
 
-**Assessment** **Unsupported as an established physical transfer. Moderate confidence.** [Reuters](https://www.investing.com/news/world-news/turkey-set-to-transfer-russian-s400-missile-systems-to-indonesia-sources-say-5104029) · [Indonesian denial](https://news.detik.com/berita/d-8813825/turki-dilaporkan-segera-kirim-sistem-rudal-s-400-ke-ri-kemhan-tidak-benar)
+### Did three tankers strike mines near Hormuz overnight?
 
-### Has Seoul started building the submarine?
+**Evidence offered** Iranian military sources asserted two cases west of the strait and a third to its east. The maritime records reviewed did not identify ship-level matches.
 
-**Evidence offered** Lee described the construction process as underway.
-
-**Evidence that narrows it** The steps he named were funding and detailed design. The task force is aiming for a contract next year and Lee says fuel talks continue.
-
-**Assessment** **Qualified. High confidence** on the public description of preparatory steps. Physical construction and fuel procurement remain unverified. [Lee via Reuters](https://www.streetinsider.com/Reuters/South%2BKorea%2Bto%2Bbegin%2Bwork%2Bon%2Bnuclear-powered%2Bsubmarine%2C%2Bseeks%2BUS%2Bfuel/27514807.html) · [Task-force plans](https://www.mk.co.kr/en/politics/12243187)
+**Assessment** **Unsupported. Moderate confidence in the status of the evidence.** The maritime reports have limited coverage. The incidents, count and cause still need vessel or operator confirmation. [Iranian accounts via Iran International](https://www.iranintl.com/en/202612260274) · [December 25 UKMTO overview](https://www.ukmto.org/-/media/ukmto/products/20261225-ukmto_vra_overview_u.pdf?rev=c8f3f45a7c0c4e1b96f2dd102aacb353#page=7) · [Earlier JMIC advisory and reporting limits](https://www.ukmto.org/-/media/ukmto/products/jmic_advisory_update_123_final_17-dec-2026.pdf?rev=e11b71789b504eff8a04b20eba691455#page=3)
 
 ## UPCOMING EVENTS
 
-Seven-day calendar, December 26–January 1 Eastern. Local dates are marked where used.
+Seven-day calendar, December 27–January 2 Eastern. Local dates are marked.
 
-- **December 27, local** Serbia holds an early presidential election. [Serbian government notice](https://www.srbija.gov.rs/vest/en/291453/presidential-election-called-for-27-december.php)
-- **December 28, morning local, conditional** The Awami League says Sheikh Hasina will attempt to return to Bangladesh from India via the Benapole land crossing. The date comes from the party. The crossing remains contingent. [Friday party statement](https://www.hindustantimes.com/world-news/sheikh-hasina-to-return-to-bangladesh-on-december-28-awami-league-101798203717137-amp.html) · [AP reporting](https://apnews.com/article/5cd12d293e8804191896e0fa318c16e8)
-- **December 28, 09:00 Eastern** International observers present preliminary findings on Serbia's election at 15:00 Belgrade time. [ODIHR advisory](https://odihr.osce.org/odihr/671165)
-- **December 28–29, local** Spain's King Felipe VI consults parliamentary groups on forming a government. He is scheduled to meet Alberto Núñez Feijóo on December 29. [Palace timetable via elDiario.es](https://www.eldiario.es/politica/felipe-vi-convoca-ronda-consultas-investidura-28-29-diciembre-acuerdo-ahora-pp-vox_1_13757336.amp.html) · [Royal Household agenda](https://www.casareal.es/CA/Actividades/Paginas/actividades_actividades_detalle.aspx?data=17205)
-- **December 28–30, local** Myanmar's government plans preliminary peace meetings in nine states and regions. Watch which armed groups attend. [President's address](https://mdn.gov.mm/index.php/en/52/2026-12-24t1026220630)
-- **December 30, 16:01 Eastern to January 1, 16:01 Eastern** The New Year pause is scheduled for 48 hours under the revised timetable announced by Ukrainian negotiator Davyd Arakhamia. [Revised timetable](https://babel.ua/en/news/132727-the-first-stage-of-a-ceasefire-between-ukraine-and-russia-will-begin-on-december-23-at-11-01-pm-what-is-known-about-the-other-stages)
-- **January 1** Catherine Pollard begins her caretaker term as UN secretary-general. The General Assembly appointed her through February 28 while the permanent succession process continues. [UN appointment notice](https://caribbean.un.org/en/328080-un-general-assembly-appoints-catherine-pollard-caretaker-secretary-general)
+- **December 27–29, local** Lancang–Mekong leaders meet in Guilin. Myanmar's Min Aung Hlaing is expected to hold talks with China's Li Qiang. [Chinese foreign ministry](https://www.fmprc.gov.cn/eng/xw/wsrc/202612/t20261223_12084942.html) · [Myanmar announcement](https://mdn.gov.mm/en/file-download/download/public/375841#page=1)
+- **December 28, 09:00 Eastern** International observers give preliminary findings on Serbia's election at 15:00 Belgrade time. [ODIHR advisory](https://odihr.osce.org/odihr/671165)
+- **December 28, 15:00 Eastern, expected** The UN Security Council plans an emergency briefing on the Sudan–Ethiopia border at Khartoum's request, according to Sudan's state news agency. [SUNA on the meeting](https://suna.sd/posts/at-sudans-request-un-security-council-to-hold-emergency-meeting-on-sudan-ethiopia-border-developments-next-monday) · [Contemporaneous reporting](https://www.aljazeera.com/news/2026/12/26/sudan-says-ethiopian-aggression-through-rsf-is-a-declaration-of)
+- **December 29, local** Spain's King Felipe VI is scheduled to meet Alberto Núñez Feijóo as part of consultations on forming a government. [Royal Household agenda](https://www.casareal.es/CA/Actividades/Paginas/actividades_actividades_detalle.aspx?data=17205)
+- **December 30, 16:01 Eastern to January 1, 16:01 Eastern, scheduled** The next 48-hour Russia–Ukraine pause, according to Ukrainian negotiator Davyd Arakhamia's revised Kyiv-time timetable. [Revised timetable](https://unn.ua/en/news/the-duration-of-each-period-is-48-hours-arakhamia-released-a-revised-schedule-for-the-holiday-ceasefire)
+- **December 31, 11:00 Eastern, expected** The OSCE chair package's deadline for objections, according to diplomats briefed on the procedure. [AP on the deadline](https://apnews.com/article/75d385b707df81de4d461bf59956687d)
+- **December 31** UNIFIL's mandate ends. Limited duties are authorized during the staged withdrawal, subject to conditions on the ground. [UN Security Council resolution](https://unifil.unmissions.org/sites/default/files/2026-12/n2635087.pdf#page=2)
+- **January 1** Catherine Pollard begins her term as UN caretaker secretary-general through February 28 while the permanent selection continues. [UN appointment notice](https://caribbean.un.org/en/328080-un-general-assembly-appoints-catherine-pollard-caretaker-secretary-general)
 
 ## SHOW FODDER
 
-### What should a two-day ceasefire buy?
+### Can Israel remove Hezbollah leaders without making disarmament harder?
 
-**Central question** Should Washington prioritize repeating short pauses or press both sides to accept a continuous one?
+**Central question** Does the Beirut-area strike give the Lebanese state more room to enforce its weapons policy or make it harder to secure cooperation?
 
-**Competing interpretations** A bounded pause can create useful time for repairs and relief even if the war resumes at expiry. A longer agreement could protect those gains and give the parties a reason to agree on monitoring.
+**Competing interpretations** Losing a senior military commander can impair Hezbollah's ability to regroup. A strike near the capital can also create pressure on Beirut's government and give Hezbollah's supporters another reason to resist.
 
-**Key fact** Kyiv reported Friday night's missile attack after the agreed 48 hours ended. European leaders are pressing for a continuous pause and a way to verify violations.
+**Key fact** Hezbollah confirmed the death while its supporters were contesting Lebanese government action on the group's weapons. [AP from Lebanon](https://cmg-cmg-tv-10080-prod.web.arc-cdn.net/news/world/israel-targets/YXKGUMFRD4ZLVIMHCQKAYUO5CQ/) · [Hezbollah's confirmation](https://www.cbsnews.com/news/israel-strike-targets-hezbollah-chief-bilal-abu-issa/)
 
-**Bad argument to avoid** Counting the post-expiry barrage as proof that this particular strike violated the truce. [Truce timetable](https://babel.ua/en/news/132727-the-first-stage-of-a-ceasefire-between-ukraine-and-russia-will-begin-on-december-23-at-11-01-pm-what-is-known-about-the-other-stages) · [Strike chronology](https://www.huffingtonpost.es/global/kiev-sufre-un-ataque-con-misiles-poco-finalizar-tregua-navidena-rusia-ucrania-f202612.html) · [European statement](https://www.gov.uk/government/news/joint-statement-on-the-holiday-ceasefires-in-ukraine-24-december-2026)
+**Bad argument to avoid** Inferring from US advance notice that Washington directed the operation or from the commander's death that Hezbollah has lost control of its armed wing.
 
-### How should NATO respond when intent is uncertain?
+### How much leverage does a partner port give Washington over Cuba?
 
-**Central question** What should allies do together when their best evidence points to a Russian missile crossing into NATO airspace and leaves the intended target unknown?
+**Central question** Can cooperation on port inspections generate enough bargaining pressure to change Havana's behavior, and what would show that it is doing so?
 
-**Competing interpretations** A visible joint response can reassure allies and deter further airspace violations. A measured response can protect airspace while keeping escalation tied to the evidence.
+**Competing interpretations** Detentions across multiple ports could make it harder for Cuba to obtain replacement fuel. A single Dominican investigation might have little effect beyond the cargo itself.
 
-**Key fact** Finland publicly assessed the weapon as very likely Russian and said it had no basis so far to assume deliberate targeting. Nordic and Baltic leaders issued a separate solidarity statement.
+**Key fact** Dominican authorities held ten containers and described US assistance in the inspection. [Dominican account](https://acento.com.do/economia/autoridades-retienen-70200-galones-de-diesel-vinculados-a-buque-con-destino-a-cuba-9814002.html) · [AP](https://apnews.com/article/dc44950b2b0bf90b9931e6a265db58d4)
 
-**Bad argument to avoid** Treating the later suspected aircraft crossing as proof of the earlier missile's intended target. [Finnish presidency](https://www.presidentti.fi/tp-utvassa-esilla-23-12-2026-tapahtunut-alueloukkaus/) · [Nordic-Baltic statement](https://government.se/statements/2026/12/statement-from-baltic-leaders/) · [Porvoo report](https://everydayfinland.fi/russian-aircraft-suspected-violating-finnish-airspace-porvoo/)
+**Bad argument to avoid** Using the size of one cargo to estimate Cuba's overall fuel loss or to infer a US decision to attack.
 
-### How much autonomy does a US-fueled submarine buy?
+### What should a short ceasefire be judged on?
 
-**Central question** Can Seoul gain meaningful freedom of action at sea if one of the program's critical supplies depends on terms with Washington?
+**Central question** Can temporary restraint in long-range fire justify another 48-hour pause if front-line attacks continue and the parties lack a shared way to count violations?
 
-**Competing interpretations** A domestically designed fleet could expand South Korea's options and share more of the defense burden. Unsettled fuel terms could limit how quickly that capability arrives and how independently it can be sustained.
+**Competing interpretations** A short interval can reduce immediate civilian risk and let repair teams work. Without a way to verify violations or extend a pause, both sides can return to strikes after expiry and contest the results.
 
-**Key fact** The US approved the project in principle and Lee says talks on securing reactor fuel continue.
+**Key fact** The Kyiv barrage resumed about an hour after expiry. Reuters reported claims of fighting near the front during the ceasefire. [Expiry and strike timeline](https://kyivindependent.com/russia-launches-ballistic-missile-at-kyiv-shortly-after-christmas-ceasefire-ends/) · [Reuters on fighting and both accounts](https://theprint.in/world/russia-pounds-kyiv-with-missiles-shortly-after-first-christmas-ceasefire-ends/3137207/)
 
-**Bad argument to avoid** Treating approval, a signed fuel deal and a usable submarine as the same milestone. [US–ROK joint fact sheet](https://www.whitehouse.gov/fact-sheets/2025/11/joint-fact-sheet-on-president-donald-j-trumps-meeting-with-president-lee-jae-myung/) · [Lee's remarks](https://www.streetinsider.com/Reuters/South%2BKorea%2Bto%2Bbegin%2Bwork%2Bon%2Bnuclear-powered%2Bsubmarine%2C%2Bseeks%2BUS%2Bfuel/27514807.html)
+**Bad argument to avoid** Using an attack after expiry to prove a breach during the agreed period.
 
-*Evidence reflects information available by the stated cutoff. Record material corrections in the dated evidence ledger and update all three publication copies together.*
+*This edition reflects evidence available by the stated cutoff. Material corrections belong in the dated evidence ledger and all three publication copies.*
