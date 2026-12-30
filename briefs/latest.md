@@ -1,176 +1,175 @@
-# GEOPOLITICS DAILY - 2026-12-29
+# GEOPOLITICS DAILY - 2026-12-30
 
-**Research cutoff** 2026-12-29 02:00:00 America/New_York (07:00:00 UTC)  
-**Research window** December 27, 20:00 Eastern through December 29, 02:00 Eastern (30 hours).
+**Research cutoff** 2026-12-30 02:00:00 America/New_York (07:00:00 UTC)  
+**Research window** 2026-12-28 20:00:00 through 2026-12-30 02:00:00 America/New_York (30 hours).
 
 ## BLUF
 
-- **The US struck Havana and Cuba announced a diplomatic break.** The damage is visible. The public evidence leaves Trump's claim about drones reaching the US within minutes unproven. The Security Council is due to meet at 10:00 Eastern. [AP on the strike and the threat claim](https://abcnews.com/US/wireStory/trump-us-launched-strikes-cubas-drone-missile-program-139204916) · [Cuba's announcement](https://efe.com/mundo/2026-12-28/cuba-relaciones-diplomaticas-eeuu-ataque-militar-habana/) · [Council timing](https://english.ahram.org.eg/UI/Front/Inner.aspx?NewsContentID=586881)
-- **Tehran confirmed the US overture and says it conveyed a reply.** Iran wants sanctions and the US naval blockade addressed before direct talks. A date and a mutually acknowledged reply are still missing. [Reuters on Tehran's terms](https://gcaptain.com/iran-says-no-talks-with-washington-until-naval-blockade-ends/) · [Baghaei's account of the reply](https://gofteman-ma.ir/news/88252/%D8%A8%D9%82%D8%A7%DB%8C%DB%8C-%D9%86%D8%A7%D9%85%D9%87-%D8%A7%D8%B2-%D8%A2%D9%85%D8%B1%DB%8C%DA%A9%D8%A7-%D9%86%DA%AF%D8%B1%D9%81%D8%AA%DB%8C%D9%85-%D9%BE%DB%8C%D8%A7%D9%85-%D8%A8%D9%88%D8%AF-%D9%88-%D9%BE%D8%A7%D8%B3%D8%AE-%D8%AF%D8%A7%D8%AF%DB%8C%D9%85)
-- **Putin acknowledged the missile that crossed into Finland was Russian.** He blamed a technical fault. Finland wants evidence and is keeping its investigation open. [Finnish presidency](https://www.presidentti.fi/en/president-stubb-in-telephone-conversation-with-president-putin/)
-- **Kyiv warned of a possible large Russian strike ahead of the New Year pause.** The 48-hour pause is scheduled to begin December 30 at 16:01 Eastern. [Zelenskyy's warning](https://aa.com.tr/en/eurasia/zelenskyy-says-russia-preparing-new-massive-strike-on-ukraine-involving-around-70-missiles/4173730) · [Revised timetable](https://ukranews.com/en/amp/news/1195805-arakhamia-releases-revised-timeline-for-ceasefire-with-russia)
+- **The Security Council adjourned without action on Havana.** London declined to back the strike, Trump claimed frequent Rubio contact, and senators want the administration's intelligence and legal case in writing by January 4. [Council record](https://main.un.org/securitycouncil/en/events/2026/12/29/1000/10314th-meeting-threats-international-peace-and-security) · [UK statement](https://www.gov.uk/government/speeches/the-united-kingdom-is-concerned-by-developments-in-cuba-uk-statement-at-the-un-security-council) · [Trump's remarks](https://www.cbsnews.com/live-updates/cuba-us-strikes-trump-un-world-response/#post-update-a6f30b50) · [Senate letter](https://www.hickenlooper.senate.gov/wp-content/uploads/2026/12/Hickenlooper-Cuba-Military-Action-Letter.pdf)
+- **Kyiv came under attack ahead of the New Year pause.** The 48-hour pause is scheduled to start at 16:01 Eastern today. Russia's negotiator also confirmed a planned prisoner exchange over two days. [Kyiv reporting](https://www.theguardian.com/world/2026/dec/30/ukraine-war-briefing-russian-air-strikes-hit-kyiv-ahead-of-new-year-ceasefire) · [Revised timetable](https://ukranews.com/en/amp/news/1195805-arakhamia-releases-revised-timeline-for-ceasefire-with-russia) · [AP on the exchange](https://apnews.com/article/russia-ukraine-war-prisoners-swap-0623d819e8b66487020f87b498a89173)
+- **A tanker reported a new hit in Hormuz, and Seoul widened its naval mandate.** The tanker warning identifies neither the ship nor the projectile. South Korea approved operations in waters south of Oman, drawing an Iranian objection. [Tanker warning](https://www.defconlevel.com/alert/2026-12-29-ukmto-tanker-struck-by-unknown-projectile-in-strait-of-hormuz) · [Reuters on the vote](https://www.investing.com/news/world-news/south-korean-parliament-approves-expanded-naval-mission-near-hormuz-5105780)
+- **Baghdad ordered two formations out of Al-Nujaba's command.** The government's account establishes a start to implementation on the 12th Brigade. The actual chain of command and weapons custody are still open. [Order](https://shafaq.com/en/Iraq/Al-Zaidi-places-Harakat-Al-Nujaba-units-under-PMF-authority) · [Government account](https://www.shafaq.com/en/Iraq/Government-Al-Nujaba-complies-with-PMF-brigade-order)
 
 ## MAJOR DEVELOPMENTS
 
-### 1. The US strikes Havana and Cuba announces a diplomatic break
+### 1. The Council adjourns on Cuba as Congress seeks the strike record
 
-**What happened** The US struck at the Port of Havana before dawn Monday. AP documented damage to a naval shipyard. Cuban Foreign Minister Bruno Rodríguez announced the break in relations and said Cuba would set a departure deadline for US diplomatic staff. Cuba requested emergency meetings of both the Security Council and the General Assembly. [White House account](https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-trump-takes-decisive-action-to-eliminate-cubas-drone-and-missile-threat-to-the-american-homeland/) · [AP from Havana](https://abcnews.com/US/wireStory/trump-us-launched-strikes-cubas-drone-missile-program-139204916) · [Rodríguez's announcement](https://efe.com/mundo/2026-12-28/cuba-relaciones-diplomaticas-eeuu-ataque-militar-habana/) · [Cuba's UN request](https://www.investing.com/news/world-news/cuba-calls-for-emergency-meeting-of-un-security-council-after-us-strikes-5104876)
+**What happened** US Ambassador Mike Waltz defended the Havana strike as a response to a growing offensive threat and alleged Iranian assistance. Cuba denied developing or buying offensive weapons to attack the US. The UK said it had seen insufficient evidence to support the strike, France objected on legal grounds, and the Council adjourned without a vote. [US statement](https://usun.usmission.gov/remarks-at-a-un-security-council-meeting-on-cuba/) · [UN replay and transcript](https://transcripts.un.org/en/sc/10314) · [UK statement](https://www.gov.uk/government/speeches/the-united-kingdom-is-concerned-by-developments-in-cuba-uk-statement-at-the-un-security-council) · [Axios on France](https://www.axios.com/2026/12/29/trump-cuba-strikes-un-security-council-mike-waltz) · [Council record](https://main.un.org/securitycouncil/en/events/2026/12/29/1000/10314th-meeting-threats-international-peace-and-security)
 
-**Why it matters** Cuba and the US now have to manage a military confrontation while the future of their direct diplomatic channel is in question. CARICOM renewed its offer to help the governments talk. Canada, Brazil and Mexico jointly urged restraint and called for space for diplomacy. [CARICOM statement via Antigua Observer](https://antiguaobserver.com/caricom-expresses-grave-concern-over-us-military-strikes-on-cuba/) · [Joint ministerial statement](https://www.canada.ca/en/global-affairs/news/2026/12/joint-statement-by-the-foreign-ministers-of-canada-brazil-and-mexico-on-the-situation-in-cuba.html)
+**The diplomatic track** Trump said Rubio was in frequent contact with Cuba. Cuba's UN ambassador said earlier Tuesday there had been no talks immediately before or after the strike. Bloomberg, citing a person familiar with the call, reported Rubio spoke Monday with Raúl Guillermo Rodríguez Castro, a grandson of Raúl Castro. Rubio declined to identify his contacts publicly. [CBS evening entry](https://www.cbsnews.com/live-updates/cuba-us-strikes-trump-un-world-response/#post-update-a6f30b50) · [AP interview](https://www.mysanantonio.com/news/article/the-latest-un-to-hold-emergency-meeting-over-us-22601065.php) · [Bloomberg on the reported call](https://www.bloomberglinea.com/2026/12/30/marco-rubio-habla-con-nieto-de-raul-castro-sobre-una-posible-negociacion-politica-tras-ataque-a-cuba/)
 
-**Watch next** Whether Cuba sets the embassy deadline, whether either government takes up mediation, and what evidence Washington provides for its threat assessment. Trump says Congress received advance notice. Some lawmakers dispute that account or describe being contacted after the operation began. Check who was told what and when. [Axios on the notice dispute](https://www.axios.com/2026/12/28/trump-cuba-congress-war-powers)
+**Why it matters** An intermediary call could carry terms or warnings even if formal talks are stalled. Separately, Senate Democrats asked for the intelligence, legal basis and objectives behind the strike. Their letter sets a January 4 response date and identifies December 30 for the administration's separate War Powers report. [Signed request](https://www.hickenlooper.senate.gov/wp-content/uploads/2026/12/Hickenlooper-Cuba-Military-Action-Letter.pdf) · [Reporting statute](https://uscode.house.gov/us/usc/119-118/t50/s1543/)
 
-**Confidence** High on the strike and Cuba's announcement. The scope of the damage to the program and the underlying threat remain open.
+**Watch next** Whether both governments identify a negotiating channel and whether the administration provides evidence about the systems' origin, reach and readiness.
 
-### 2. Iran confirms the overture and puts sanctions and the blockade on the agenda
+**Confidence** High on the Council proceeding and oversight demand. One call has credible reporting. The asserted frequency of contact and the threat assessment remain open.
 
-**What happened** Foreign Ministry spokesperson Esmaeil Baghaei confirmed Monday that the US had proposed direct talks earlier in December. Axios reviewed a message from Vice President JD Vance and Treasury Secretary Scott Bessent. Baghaei said Washington wanted talks while excluding sanctions and the blockade, and said Iran had conveyed its position to intermediaries. [Axios on the message](https://www.axios.com/2026/12/27/vance-bessent-iran-direct-talks) · [Reuters on Baghaei's briefing](https://gcaptain.com/iran-says-no-talks-with-washington-until-naval-blockade-ends/) · [Baghaei's wording in Persian coverage](https://gofteman-ma.ir/news/88252/%D8%A8%D9%82%D8%A7%DB%8C%DB%8C-%D9%86%D8%A7%D9%85%D9%87-%D8%A7%D8%B2-%D8%A2%D9%85%D8%B1%DB%8C%DA%A9%D8%A7-%D9%86%DA%AF%D8%B1%D9%81%D8%AA%DB%8C%D9%85-%D9%BE%DB%8C%D8%A7%D9%85-%D8%A8%D9%88%D8%AF-%D9%88-%D9%BE%D8%A7%D8%B3%D8%AE-%D8%AF%D8%A7%D8%AF%DB%8C%D9%85)
+### 2. Kyiv comes under attack before a planned pause and prisoner swap
 
-**Why it matters** The obstacle is now clearer. Iran wants sanctions relief and the blockade addressed, while the US proposal as described by Baghaei leaves both out. An intermediary can test whether the governments would at least agree to discuss them. That would still leave the timing and terms of any relief to negotiate.
+**What happened** AFP journalists heard explosions shortly after midnight in Kyiv. The mayor reported a hit on a social-services building and debris damage at a garage complex. Hours earlier the city said power strain had forced it to suspend most surface electric transport, with six routes still running. [The Guardian with AFP](https://www.theguardian.com/world/2026/dec/30/ukraine-war-briefing-russian-air-strikes-hit-kyiv-ahead-of-new-year-ceasefire) · [City account via the Kyiv Independent](https://kyivindependent.com/kyiv-halts-most-electric-public-transport-services-as-russian-strikes-strain-power-supply/)
 
-**Watch next** An acknowledged reply, named negotiators, an agreed agenda or a meeting date.
+**Why it matters** A quiet window would give repair crews time to work. The prisoner exchange offers a separate measure of whether the parties can carry out a limited agreement while fighting continues. Russia's Vladimir Medinsky confirmed a two-day process. Trump said it would run December 30–31 in Belarus, with 700 prisoners from each side due to return. [AP on both parties' statements](https://apnews.com/article/russia-ukraine-war-prisoners-swap-0623d819e8b66487020f87b498a89173) · [Trump's December 29 post](https://www.trumpstruth.org/statuses/44116)
 
-**Confidence** High on the overture and what Tehran said publicly. Moderate on what intermediaries received or passed along.
+**Watch next** Actual return counts from both sides, transport restoration and incident reporting within the 48-hour window. The revised timetable places the start at 16:01 Eastern today. [Revised timetable](https://ukranews.com/en/amp/news/1195805-arakhamia-releases-revised-timeline-for-ceasefire-with-russia) · [Russian timetable via NV](https://english.nv.ua/nation/european-leaders-call-for-extending-christmas-ceasefire-between-ukraine-and-russia-50670777.html)
 
-### 3. Putin acknowledges the Finland incursion and blames a malfunction
+**Confidence** High on an attack in Kyiv and the scheduled pause. The early reports leave the scale of the overnight attack and the exchange tranches open.
 
-**What happened** Putin acknowledged on a Monday call with Finnish President Alexander Stubb that the cruise missile Finland shot down on December 23 was Russian. He attributed the crossing to a technical malfunction. Stubb requested a full account and Russian cooperation. Finland's investigation continues. [Finnish presidency readout](https://www.presidentti.fi/en/president-stubb-in-telephone-conversation-with-president-putin/) · [AP on Putin's public remarks after the call](https://abcnews.com/International/wireStory/putin-confirms-russian-missile-crossed-finland-week-unintentional-139215568)
+### 3. A new Hormuz tanker warning leaves the weapon unidentified
 
-**Why it matters** Agreement on whose missile it was gives Helsinki and Moscow a starting point for the investigation. Finland can press for evidence of how it crossed the border and decide with EU and NATO partners whether further measures are warranted. A repeat could make the diplomatic value of Monday's admission short-lived. [Finnish readout on national and allied decisions](https://www.presidentti.fi/en/president-stubb-in-telephone-conversation-with-president-putin/)
+**What happened** A December 29 UK Maritime Trade Operations warning reported that an unidentified projectile struck an unnamed tanker entering the strait at 15:30 Eastern. The crew was reported safe. A separate warning recorded an outbound tanker hit the previous day, while Qatar's Nakilat disclosed damage to its LNG carrier *Bu Samra* on December 28. The outbound report gives no ship name to check against Nakilat's disclosure. [Inbound warning, reproduced in full](https://www.defconlevel.com/alert/2026-12-29-ukmto-tanker-struck-by-unknown-projectile-in-strait-of-hormuz) · [Delayed outbound warning](https://www.defconlevel.com/alert/2026-12-29-ukmto-tanker-reports-projectile-strike-in-strait-of-hormuz) · [Nakilat statement](https://nakilat.com/bu-samra-vessel-incident-in-the-strait-of-hormuz/) · [December 29 coverage](https://www.aljazeera.com/news/2026/12/29/qatari-gas-carrier-struck-by-unidentified-objects-in-strait-of-hormuz)
 
-**Watch next** Whether Russia shares material Finland can test and whether Finland issues a new technical finding.
+**Why it matters** The fresh report adds to the evidence of transit risk. Ship identity and the cause matter for judging whether operators face repeated hits on the same route or different risks across the strait.
 
-**Confidence** High on the missile's origin and the acknowledgement. The precise cause remains open.
+**Watch next** Named vessels, warning revisions, operator findings and changes to shipping instructions. Iran's three-tanker mine claim has no confirmed vessel-level match in these reports. [Iranian claim via Tasnim](https://tasnimnews.ir/en/news/2026/12/29/3783739/three-tankers-hit-mines-in-strait-of-hormuz)
 
-### 4. Ukraine warns of a possible strike before the New Year pause
+**Confidence** Medium on the reported hit. Weapon, perpetrator and total distinct vessels are unresolved.
 
-**What happened** Zelenskyy said Monday that Ukrainian intelligence assessed Russia was preparing a possible large strike involving around 70 missiles, primarily against infrastructure in his account. Kremlin spokesperson Dmitry Peskov said Russia was preparing for the next truce. The revised timetable puts it from December 30 at 16:01 Eastern to January 1 at 16:01 Eastern. [Zelenskyy's warning](https://aa.com.tr/en/eurasia/zelenskyy-says-russia-preparing-new-massive-strike-on-ukraine-involving-around-70-missiles/4173730) · [Peskov's remarks](https://english.nv.ua/nation/kremlin-prepares-new-year-ceasefire-after-christmas-truce-50671296.html) · [Revised timetable](https://ukranews.com/en/amp/news/1195805-arakhamia-releases-revised-timeline-for-ceasefire-with-russia)
+### 4. South Korea authorizes a wider naval mission south of Oman
 
-**Why it matters** There are two tests this week. One is whether the warned-about strike occurs and when. The other is whether activity falls during the scheduled pause. The parties can each claim compliance if there is no shared way to log incidents. Peskov described the Christmas pause as having held despite violations. Ukraine's military reported thousands of Russian violations. Those accounts offer no common count. [Kremlin's characterization](https://english.nv.ua/nation/kremlin-prepares-new-year-ceasefire-after-christmas-truce-50671296.html) · [Ukraine's military tally](https://armyinform.com.ua/en/2026/12/28/general-staff-russia-violated-the-48-hour-ceasefire-7383-times/)
+**What happened** South Korea's National Assembly extended the Cheonghae mission through December 2027 and expanded its operating area to waters south of Oman. The vote was 215 in favor, 14 against and five abstentions among 234 members present. Iran's foreign ministry objected that the move would aid Washington. [Reuters](https://www.investing.com/news/world-news/south-korean-parliament-approves-expanded-naval-mission-near-hormuz-5105780) · [YTN floor report](https://www.ytn.co.kr/_ln/0101_202612291559421891)
 
-**Watch next** Time-stamped reports of strikes and damage against the revised truce clock. Look for corroboration across sources that use comparable definitions.
+**Why it matters** The vote gives Seoul latitude to expand maritime-security work closer to Hormuz. Reuters reports accompanying calls to stay out of interstate fighting and describes those conditions as nonbinding. Seoul's exposure depends on the orders it issues and where its forces actually operate. [Reported mandate and conditions](https://www.investing.com/news/world-news/south-korean-parliament-approves-expanded-naval-mission-near-hormuz-5105780) · [Defense ministry response via Newsis](https://nwww.newsis.com/view/NISX20261230_0003929244)
 
-**Confidence** High that Kyiv issued the warning. The planned scale, exact timing and compliance remain unverified.
+**Watch next** Where Seoul assigns new assets, what tasks it announces and whether it seeks any further authority.
 
-### 5. The Pentagon files a notice removing CXMT from its military-company list
+**Confidence** High on the vote and geographic scope. Medium on detailed implementation because operational orders were unavailable.
 
-**What happened** A Federal Register notice made public Monday records a Pentagon decision to remove Chinese memory-chip maker ChangXin Memory Technologies from the Section 1260H list. The notice cites the separate Hesai court case and expressly leaves open relisting on additional grounds. Its scheduled publication date was December 29. [Filed notice and publication schedule](https://public-inspection.federalregister.gov/2026-26493.pdf) · [D.C. Circuit's Hesai ruling](https://media.cadc.uscourts.gov/opinions/docs/2026/08/25-5256-2188737.pdf)
+### 5. Baghdad orders two Al-Nujaba-linked formations under direct PMF oversight
 
-**Why it matters** The company could benefit where its listing was the deciding factor. Suppliers still have to check the authority that governs each deal. A separate federal semiconductor procurement proposal explicitly names CXMT. The removal notice does not decide the fate of that proposal. [Separate purchasing proposal](https://www.federalregister.gov/documents/2026/02/17/2026-03065/federal-acquisition-regulation-prohibition-on-certain-semiconductor-products-and-services)
+**What happened** A directive disclosed December 29 orders the Baghdad Belt Operations Command and the 12th Brigade to sever ties with Al-Nujaba and report to the Popular Mobilization Forces Commission. Government spokesman Saad Maan said the group had complied with the 12th Brigade decision and implementation had begun. [Document-based report](https://shafaq.com/en/Iraq/Al-Zaidi-places-Harakat-Al-Nujaba-units-under-PMF-authority) · [AFP on the directive](https://www.arabnews.com/middle-east/iraq-pm-orders-dismantling-of-iran-backed-brigade-3018180) · [Maan's account](https://www.shafaq.com/en/Iraq/Government-Al-Nujaba-complies-with-PMF-brigade-order)
 
-**Watch next** Formal publication, purchasing guidance and any follow-up designation.
+**Why it matters** Baghdad has a written mechanism to change who gives orders to the two formations. Its practical authority will depend on command appointments, custody of weapons and whether orders from the commission are followed.
 
-**Confidence** High on the filed decision and its scope. Commercial effects depend on implementation.
+**Watch next** Named commanders, confirmed transfer records and evidence from both formations.
 
-### 6. The Sudan–Ethiopia border briefing moves behind closed doors
+**Confidence** High on the directive. Medium on the government's account of initial compliance.
 
-**What happened** A planned public Security Council briefing was switched to a closed format, according to Egyptian Gazette reporting on the Council programme. Sudan's UN ambassador publicly objected. Khartoum alleges that attacks originated from Ethiopian territory and that Ethiopia backed them. Addis Ababa denies the allegation. [Format change and Ethiopia's denial](https://egyptian-gazette.com/world/un-security-council-changes-sudan-ethiopia-border-meeting-to-closed-session/) · [Sudan Tribune on the ambassador's remarks](https://sudantribune.com/article/322883) · [Sudan's letter to the Council](https://suna.sd/posts/statement-by-sudans-permanent-mission-to-the-un-president-of-the-security-council)
+### 6. Taipei pushes back on Trump's Taiwan language
 
-**Why it matters** A closed discussion may leave more room for quiet diplomacy. It gives outsiders less to check about how Council members assessed Sudan's allegations. The African Union has urged restraint and dialogue. [AU statement](https://www.au.int/en/pressreleases/20261227/auc-chairperson-escalation-tensions-between-ethiopia-and-sudan)
+**What happened** Taiwan's foreign ministry said Trump's remarks undermined joint efforts to maintain semiconductor supply-chain leadership. President Lai Ching-te reiterated Taiwan's position in a meeting with US Rep. Young Kim. The response followed reporting on a message sent on Trump's behalf that described Taiwan as part of China. [AP in Taipei](https://abcnews.com/International/wireStory/taiwan-pushes-back-trumps-repeated-suggestions-island-part-139228994) · [Taiwan MOFA](https://en.mofa.gov.tw/News_Content.aspx?n=1328&s=123686&sms=273) · [Axios on the message](https://www.axios.com/2026/12/27/trump-china-taiwan-invasion)
 
-**Watch next** A Council statement, a specific mediation mechanism or evidence that independently ties government actors to the fighting.
+**Why it matters** Presidents can send signals that affect how allies and rivals gauge US intentions. The published US communiqué recognizes Beijing as the government of China and acknowledges Beijing's position on Taiwan. The reviewed record leaves any formal policy shift unestablished. [US communiqué in AIT archive](https://web-archive-2022.ait.org.tw/our-relationship/policy-history/key-u-s-foreign-policy-documents-region/u-s-prc-joint-communique-1982/index.html)
 
-**Confidence** Moderate on the reported format change. Ethiopian state direction remains unverified.
+**Watch next** How US agencies describe Taiwan and whether decisions about practical ties or semiconductor cooperation change.
 
-### 7. Hasina turns back without entering Bangladesh
+**Confidence** High on Taipei's public response. Medium on the strategic signal.
 
-**What happened** Former Bangladeshi prime minister Sheikh Hasina went to the Petrapole crossing on Monday and returned without entering Bangladesh. She said Bangladeshi authorities prevented her entry. Prothom Alo's review of border CCTV shows her stopping on the Indian side near the zero line and turning back without approaching Bangladesh immigration. [AP's account and Hasina's statement](https://www.wral.com/news/ap/0792f-bangladeshs-ousted-pm-hasina-vows-return-despite-death-sentence/) · [Prothom Alo's CCTV reporting](https://en.prothomalo.com/bangladesh/es9djy84z9)
+### 7. Kim puts a January date on a claimed missile readiness step
 
-**Why it matters** Hasina faces a death sentence handed down in absentia. Her appearance puts pressure on both governments to decide who would take responsibility for her custody and through what process. The CCTV resolves where she went. Any instructions or decisions before she arrived remain harder to pin down. [AP on the sentence and extradition dispute](https://www.wral.com/news/ap/0792f-bangladeshs-ousted-pm-hasina-vows-return-despite-death-sentence/)
+**What happened** In a speech to North Korea's legislature, Kim Jong Un said two new units operating mobile intercontinental ballistic missiles would go on alert in January, AP reported from the North's state-media account. Kim cited the Cuba strike to justify his nuclear buildup and reiterated his demand that Washington drop denuclearization as a precondition for talks. [AP, timestamped edition](https://www.washingtonpost.com/world/2026/12/29/north-korea-kim-us-nuclear-cuba/778d25da-03e0-11f2-8f0a-79edf4db0f21_story.html)
 
-**Watch next** A formal response to Bangladesh's extradition request or arrangements for a documented handover.
+**Why it matters** January gives outside observers a date against which to test the readiness claim. The speech also lays out the price Pyongyang is publicly asking Washington to accept before talks.
 
-**Confidence** High she turned back. A formal Bangladeshi immigration refusal remains unverified.
+**Watch next** Independent evidence of operational readiness and any change in either side's conditions for engagement.
 
-### 8. Serbia's later count confirms the scale of Saičić's preliminary lead
+**Confidence** Medium on the reported announcement. Low on actual readiness.
 
-**What happened** Serbia's election commission reported Radomir Saičić at 84.82% of 2,122,879 processed ballots, including invalid ballots in that denominator. Its December 28 evening snapshot covered 8,235 of 8,307 polling stations. ODIHR described professional administration alongside a limited candidate field, an opposition boycott call, polarized coverage and persistent distrust of the voter register. [Election commission snapshot](https://www.rik.parlament.gov.rs/vest/926459/102-sednica-republicke-izborne-komisije.php) · [English readout with ballot totals](https://www.srbija.gov.rs/vest/en/292596/preliminary-presidential-election-results-announced.php) · [ODIHR preliminary findings](https://odihr.osce.org/odihr/671175)
+### 8. Warsaw identifies the drone that crashed in Poland as Russian
 
-**Why it matters** Saičić's lead is clear in the processed ballots. Independent monitor CRTA estimated turnout at 33.2%, with a margin of error of 1.2 percentage points, and found no systemic irregularities on election day. The size of the win and the breadth of participation bear on different questions about political support. [CRTA monitoring and turnout estimate](https://crta.rs/en/preliminary-assessment-of-election-day-2/)
+**What happened** Prime Minister Donald Tusk said Polish services concluded that the drone that crashed in southeastern Poland on December 26 was Russian. He said Putin disagreed and Poland would send Moscow supporting evidence. A Lublin prosecutor told WP a specialist had preliminarily identified a Geran-5 and that examination of the wreckage was continuing. [Polish Radio on Tusk](https://www.polskieradio.pl/395/7784/Artykul/3768299,pm-tusk-says-poland-has-confirmed-crashed-drone-was-russian-will-send-evidence-to-moscow) · [Prosecutor's interview](https://wiadomosci.wp.pl/putin-wypiera-sie-rosyjskiego-drona-jest-reakcja-polskiej-prokuratury-7366840064645536a)
 
-**Watch next** Certification, any challenges and Saičić's first concrete foreign-policy commitments.
+**Why it matters** A credible technical identification gives allies a basis for consultation. The launch point, operator and intent would matter for their response and are still open in the public record. [Prosecutor's account of what remains under examination](https://wiadomosci.wp.pl/putin-wypiera-sie-rosyjskiego-drona-jest-reakcja-polskiej-prokuratury-7366840064645536a)
 
-**Confidence** High on the preliminary lead and reported station coverage.
+**Watch next** Released forensic findings, a reconstructed flight track or an allied response.
+
+**Confidence** High that Warsaw made the attribution. Medium on the preliminary type and Russian association, with intent unresolved.
 
 ## RAPID FIRE
 
-- **Slovakia** Robert Fico met Putin in Moscow and called for direct EU–Russia talks, more ceasefires and more prisoner exchanges in Ukraine. He also discussed energy supplies with Putin. It was a Slovak initiative. [Reuters from Moscow](https://theprint.in/world/slovak-pm-fico-meets-putin-in-kremlin-calls-for-more-ceasefires-in-ukraine/3138728/) · [TASR on Fico's account](https://newsnow.tasr.sk/fico-im-interested-in-normalised-relations-with-russia/)
-- **Thailand and Cambodia** The two prime ministers met China's Li Qiang in Guilin and discussed groundwork for technical meetings under their existing border mechanisms. Separately, the six-member Mekong meeting adopted statements on water, cross-border crime and air quality. [Thai readout on border talks](https://www.mfa.go.th/en/content/thai-cambodia-china-trilateral-meeting-mlc-2026?cate=5d5bcb4e15e39c306000683e) · [Thai readout on the Mekong meeting](https://www.mfa.go.th/en/content/dpmfm-sihasak-pm-mlc-leaders-meeting-2026-en?menu=5d5bd3dd15e39c306002ab1d&page=5d5bd3da15e39c306002aaf9)
-- **Pakistan and Afghanistan** Islamabad said it remains open to dialogue and wants action on militant threats. Kabul's foreign minister said some Pakistani demands were unacceptable and also left the door open to talks. The two statements leave the terms of a deal unsettled. [Pakistan's foreign ministry position via Radio Pakistan](https://www.radio.gov.pk/28-12-2026/pakistan-remains-committed-to-dialogue-diplomacy-fo) · [Al Jazeera on Kabul's position](https://www.aljazeera.com/news/2026/12/27/afghan-foreign-minister-says-pakistans-demands-unacceptable)
+- **Sudan–Ethiopia.** Two residents told Reuters they heard explosions near an Ethiopian military camp. Neither could tell whether the camp was hit. The Arab League ministerial council backed Sudan and condemned what it called Ethiopian attacks. [Reuters witness accounts](https://www.internazionale.it/ultime-notizie-reuters/2026/12/29/explosions-heard-near-ethiopian-military-camp-close-to-sudanese-border-witnesses-say) · [Sudan Tribune on the meeting](https://sudantribune.com/article/322905)
+- **Spain.** King Felipe VI nominated Alberto Núñez Feijóo for prime minister. Vox pledged to back him in the confidence vote, with the terms of cooperation still open. [Royal Household](https://www.casareal.es/ES/Actividades/Paginas/actividades_actividades_detalle.aspx?data=17206) · [Reuters](https://www.streetinsider.com/Reuters/Spanish%2Bking%2Bnominates%2Bconservative%2BFeijoo%2Bfor%2Bpremiership%2Bbid/27520778.html)
+- **Haiti.** Côte d'Ivoire began sending personnel to the UN-backed anti-gang force, Reuters reported. Around 750 is the planned contingent size, and the size of the first group was unclear. [Reuters from Abidjan](https://new.streetinsider.com/Reuters/Ivory%2BCoast%2Bsends%2B750%2Btroops%2Bto%2BHaiti%2Bfor%2Banti-gang%2Bforce/27520379.html)
+- **US–China chips.** The Federal Register published the decision to drop ChangXin Memory Technologies from the Pentagon's latest Section 1260H list. The notice had been publicly filed on December 28 and reserves the possibility of a future designation. [Filed notice](https://public-inspection.federalregister.gov/2026-26493.pdf) · [December 29 issue, p. 86986](https://www.govinfo.gov/content/pkg/FR-2026-12-29/pdf/FR-2026-12-29.pdf#page=192)
+- **Lebanon.** The UNIFIL commander briefed President Joseph Aoun on the drawdown. The mission expects to continue limited work with Lebanon's army during withdrawal. [Mission briefing via Madar](https://eng.madar.mr/news/unifil-briefs-lebanon-president-aoun-drawdown-orderly-withdrawal-early-2027-resolution-2844-demining-20261229) · [Security Council mandate](https://mandates.un.org/mandate/S/RES/2790%282025%29?budget_location=%5B%22entity%22%2C%22UNIFIL%22%5D)
 
 ## CONTESTED CLAIMS / NARRATIVES
 
-### Cuba had drones that could reach the US within minutes
+### Iran supplied Cuba with drones that could directly threaten the US mainland
 
-**Evidence** Trump made that claim at his Monday press conference. The White House specifically alleged a threat to sites in Florida. Cuban officials denied the targeted facilities held weapons meant for strikes on the US. Public images establish damage at the shipyard and show only part of what would be needed to assess Cuba's capabilities. [Trump's statement and reporting from Havana](https://abcnews.com/US/wireStory/trump-us-launched-strikes-cubas-drone-missile-program-139204916) · [White House threat assessment](https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-trump-takes-decisive-action-to-eliminate-cubas-drone-and-missile-threat-to-the-american-homeland/) · [Cuba's denial](https://efe.com/mundo/2026-12-28/cuba-relaciones-diplomaticas-eeuu-ataque-militar-habana/)
+**Who is making it** Washington argues the Cuban program threatened the US. Waltz alleged Iranian assistance.  
+**Evidence supporting it** Reuters reports Trump received an Israeli intelligence briefing on alleged transfers and cites a July State Department report that referred to intelligence suggesting acquisition. [US mission](https://usun.usmission.gov/remarks-at-a-un-security-council-meeting-on-cuba/) · [Reuters](https://www.investing.com/news/world-news/exclusivetrump-was-briefed-on-israeli-intelligence-asserting-a-cuba-drone-threatsources-say-5106634)  
+**Evidence against or missing** Reuters sources say US intelligence did not corroborate the original account or confirm delivery. An expert found little evidence of imminent mainland danger in the published images, whose time and location Reuters could not verify. [Intelligence account](https://www.investing.com/news/world-news/exclusivetrump-was-briefed-on-israeli-intelligence-asserting-a-cuba-drone-threatsources-say-5106634) · [Expert interview](https://www.abs-cbn.com/news/world/2026/12/29/expert-questions-threat-posed-by-cuban-drones-after-us-strikes-1512)  
+**Assessment** Unclear. The public record leaves delivery, the systems' ability to reach the mainland and imminence unresolved.
 
-**Assessment** Unsupported on the public evidence, with high confidence in that limit. Even documented range would leave readiness, intent and imminence to establish.
+### Rubio was in hourly contact with Cuban officials after the strikes
 
-### Iran never responded to the US invitation
+**Who is making it** Trump.  
+**Evidence supporting it** Bloomberg and the NYT reported a single Monday call with an intermediary. [Bloomberg](https://www.bloomberglinea.com/2026/12/30/marco-rubio-habla-con-nieto-de-raul-castro-sobre-una-posible-negociacion-politica-tras-ataque-a-cuba/) · [CBS on Trump's claim and the earlier NYT account](https://www.cbsnews.com/live-updates/cuba-us-strikes-trump-un-world-response/#post-update-a6f30b50)  
+**Evidence against or missing** Cuba's UN ambassador denied talks earlier Tuesday, and Rubio did not publicly name his contacts. A channel for passing messages could operate outside formal negotiations. [AP interview](https://www.mysanantonio.com/news/article/the-latest-un-to-hold-emergency-meeting-over-us-22601065.php) · [CBS](https://www.cbsnews.com/live-updates/cuba-us-strikes-trump-un-world-response/#post-update-a6f30b50)  
+**Assessment** Unclear. One call has credible reporting, while hourly contact and formal negotiations remain unconfirmed.
 
-**Evidence** An unnamed Iranian official told Reuters on Sunday that Tehran had yet to reply. On Monday Baghaei said Tehran promptly conveyed its position through intermediaries. No text or acknowledged receipt of that response surfaced in the checked material. [Reuters's Sunday account](https://www.investing.com/news/commodities-news/us-asked-iran-for-direct-talks-says-senior-iranian-official-5104236) · [Baghaei's Monday account](https://gofteman-ma.ir/news/88252/%D8%A8%D9%82%D8%A7%DB%8C%DB%8C-%D9%86%D8%A7%D9%85%D9%87-%D8%A7%D8%B2-%D8%A2%D9%85%D8%B1%DB%8C%DA%A9%D8%A7-%D9%86%DA%AF%D8%B1%D9%81%D8%AA%DB%8C%D9%85-%D9%BE%DB%8C%D8%A7%D9%85-%D8%A8%D9%88%D8%AF-%D9%88-%D9%BE%D8%A7%D8%B3%D8%AE-%D8%AF%D8%A7%D8%AF%DB%8C%D9%85)
+### Three oil tankers hit mines under US aerial cover
 
-**Assessment** A categorical claim of silence is unsupported. Tehran says a position was relayed. Receipt of a formal response remains unresolved.
+**Who is making it** Iran's Revolutionary Guard Navy.  
+**Evidence supporting it** The Iranian statement describes three hits and claims US aircraft covered the ships. [Tasnim](https://tasnimnews.ir/en/news/2026/12/29/3783739/three-tankers-hit-mines-in-strait-of-hormuz)  
+**Evidence against or missing** The available shipping notices and operator account identify damage or report hits and leave the mechanism open. The fresh inbound notice concerns an event after Iran's morning claim. [Inbound notice](https://www.defconlevel.com/alert/2026-12-29-ukmto-tanker-struck-by-unknown-projectile-in-strait-of-hormuz) · [Outbound notice](https://www.defconlevel.com/alert/2026-12-29-ukmto-tanker-reports-projectile-strike-in-strait-of-hormuz) · [Nakilat](https://nakilat.com/bu-samra-vessel-incident-in-the-strait-of-hormuz/)  
+**Assessment** Unsupported at the stated scope. The count, cause and aerial cover remain unverified.
 
-### A malfunction caused the Finnish incursion
+### Al-Nujaba finished transferring both formations to the state
 
-**Evidence** Putin gave that explanation publicly. Stubb had previously said he had seen no reason at that point to believe the missile was deliberately directed at Finland. Finland is continuing its inquiry and has asked Russia for a full explanation. [Both leaders' public accounts](https://abcnews.com/International/wireStory/putin-confirms-russian-missile-crossed-finland-week-unintentional-139215568) · [Finnish investigation and request](https://www.presidentti.fi/en/president-stubb-in-telephone-conversation-with-president-putin/)
+**Evidence supporting it** The order names both units, and the government said implementation had started and reported compliance on the 12th Brigade. [Directive](https://shafaq.com/en/Iraq/Al-Zaidi-places-Harakat-Al-Nujaba-units-under-PMF-authority) · [Maan's account](https://www.shafaq.com/en/Iraq/Government-Al-Nujaba-complies-with-PMF-brigade-order)  
+**Evidence against or missing** The inspected record lacks public confirmation of full transfers of commanders, weapons and authority covering both formations.  
+**Assessment** Unclear. The order and reported start stand. Completion remains open.
 
-**Assessment** Plausible, with moderate confidence. The evidence confirming Russian origin leaves the specific cause open.
+### Trump's wording formally changed US recognition policy on Taiwan
 
-### Russia had a confirmed order to fire roughly 70 missiles
-
-**Evidence** Zelenskyy described an intelligence assessment of a possible strike and gave a conditional estimate of around 70 missiles. This accounts for the warning. The public record at cutoff supplies no verified order or launch count. [Zelenskyy's wording](https://aa.com.tr/en/eurasia/zelenskyy-says-russia-preparing-new-massive-strike-on-ukraine-involving-around-70-missiles/4173730) · [Kyiv Independent on the intelligence warning](https://kyivindependent.com/russia-preparing-another-massive-strike-ukraines-military-intelligence-warns-as-new-year-ceasefire-approaches/)
-
-**Assessment** The specific order and number are unsupported. The estimate is an attributed warning.
-
-### Serbia had counted 99.13% of all votes
-
-**Evidence** The commission processed results from 8,235 of 8,307 polling stations and disclosed a separate subtotal of ballots. [Commission results](https://www.rik.parlament.gov.rs/vest/926459/102-sednica-republicke-izborne-komisije.php) · [English readout with both denominators](https://www.srbija.gov.rs/vest/en/292596/preliminary-presidential-election-results-announced.php)
-
-**Assessment** False as stated, with high confidence. The percentage described stations. It tells us how much of the polling-station count had reported.
+**Evidence supporting it** The reported message to lawmakers and Trump's public remarks lend weight to the interpretation that he was signaling a shift. [Axios on the message](https://www.axios.com/2026/12/27/trump-china-taiwan-invasion) · [AP on the public remarks](https://abcnews.com/International/wireStory/taiwan-pushes-back-trumps-repeated-suggestions-island-part-139228994)  
+**Evidence against or missing** The extant communiqué uses specific legal and diplomatic wording. No formal change was established in the record reviewed by cutoff. [AIT archive](https://web-archive-2022.ait.org.tw/our-relationship/policy-history/key-u-s-foreign-policy-documents-region/u-s-prc-joint-communique-1982/index.html)  
+**Assessment** Unsupported as a claim of formal change. The language can still influence expectations.
 
 ## UPCOMING EVENTS
 
-Seven-day calendar, December 29 through January 4 Eastern. Dates reflect schedules available at cutoff.
+Seven-day calendar, December 30 through January 5. Hours are Eastern unless stated. Future actions reflect schedules, announcements or requests available at cutoff.
 
-- **December 29, 10:00 Eastern** Security Council emergency meeting on Cuba, according to the Russian UN mission. [Timing via Ahram](https://english.ahram.org.eg/UI/Front/Inner.aspx?NewsContentID=586881)
-- **December 29** Federal Register publication scheduled for the CXMT removal notice. [Publication date in the filed notice](https://public-inspection.federalregister.gov/2026-26493.pdf)
-- **December 30, 16:01 Eastern to January 1, 16:01 Eastern** Russia–Ukraine New Year pause scheduled for 48 hours. [Revised timetable](https://ukranews.com/en/amp/news/1195805-arakhamia-releases-revised-timeline-for-ceasefire-with-russia) · [Kremlin on preparations](https://english.nv.ua/nation/kremlin-prepares-new-year-ceasefire-after-christmas-truce-50671296.html)
-- **December 31** UNIFIL's operational mandate expires and a staged drawdown is due to start. [Security Council mandate](https://mandates.un.org/mandate/S/RES/2790%282025%29?budget_location=%5B%22entity%22%2C%22UNIFIL%22%5D)
-- **January 1** Catherine Pollard begins a two-month term as caretaker UN secretary-general. [UN appointment notice](https://caribbean.un.org/en/328080-un-general-assembly-appoints-catherine-pollard-caretaker-secretary-general)
-- **Start of January** EU phaseout of Russian LNG imports reaches its scheduled endpoint. The Council puts the pipeline gas endpoint later in 2027. [Council timetable](https://www.consilium.europa.eu/en/press/press-releases/2026/01/26/russian-gas-imports-council-gives-final-greenlight-to-a-stepwise-ban/)
-- **January 2–4, Haiti local time** Electoral offices are scheduled to hear candidacy disputes January 2–3 and post decisions January 4. [Electoral council timetable via HaitiLibre](https://www.haitilibre.com/en/news-49021-haiti-flash-changes-to-certain-deadlines-in-the-electoral-calendar-official.html)
-- **January 3, noon Eastern** The US Senate convenes for the 120th Congress. [Senate Daily Press schedule](https://www.dailypress.senate.gov/?gsid=2c60e00c-4824-4279-a249-e3cf2179790d)
+- **2026-12-30** Senators identify this as the War Powers report date for the Cuba strike. [Letter](https://www.hickenlooper.senate.gov/wp-content/uploads/2026/12/Hickenlooper-Cuba-Military-Action-Letter.pdf) · [US Code](https://uscode.house.gov/us/usc/119-118/t50/s1543/)
+- **2026-12-30 to 2026-12-31** Planned Russia–Ukraine prisoner exchange. The announced total is 700 from each side over the exchange. [AP](https://apnews.com/article/russia-ukraine-war-prisoners-swap-0623d819e8b66487020f87b498a89173) · [Trump's post](https://www.trumpstruth.org/statuses/44116)
+- **2026-12-30, 16:01 to 2027-01-01, 16:01** Scheduled 48-hour Russia–Ukraine New Year pause. [Revised timetable](https://ukranews.com/en/amp/news/1195805-arakhamia-releases-revised-timeline-for-ceasefire-with-russia) · [Start time corroboration](https://www.theguardian.com/world/2026/dec/30/ukraine-war-briefing-russian-air-strikes-hit-kyiv-ahead-of-new-year-ceasefire)
+- **2026-12-31** UNIFIL's operational mandate expires, ahead of an orderly drawdown with limited duties continuing during withdrawal. [UN mandate](https://mandates.un.org/mandate/S/RES/2790%282025%29?budget_location=%5B%22entity%22%2C%22UNIFIL%22%5D) · [Mission briefing](https://eng.madar.mr/news/unifil-briefs-lebanon-president-aoun-drawdown-orderly-withdrawal-early-2027-resolution-2844-demining-20261229)
+- **2027-01-01** Catherine Pollard begins a two-month caretaker UN term, and Lithuania takes the six-month presidency of the Council of the EU. [UN appointment](https://caribbean.un.org/en/328080-un-general-assembly-appoints-catherine-pollard-caretaker-secretary-general) · [EU Council presidency dates](https://lithuanian-presidency.consilium.europa.eu/en/about-this-site/)
+- **2027-01-02 to 2027-01-05, Haiti local dates** Electoral offices are due to hear initial candidacy challenges January 2–3, post decisions January 4 and start national hearings on appeals January 5. [Election calendar](https://www.haitilibre.com/en/news-49021-haiti-flash-changes-to-certain-deadlines-in-the-electoral-calendar-official.html)
+- **2027-01-03, noon** The US Senate convenes for the 120th Congress. [Senate Daily Press](https://www.dailypress.senate.gov/?gsid=2c60e00c-4824-4279-a249-e3cf2179790d)
+- **2027-01-04** Senate Democrats' requested date for written answers on the Havana strike. [Senate letter](https://www.hickenlooper.senate.gov/wp-content/uploads/2026/12/Hickenlooper-Cuba-Military-Action-Letter.pdf)
+- **2027-01-05, 16:01** The next Russia–Ukraine pause is scheduled to start ahead of Orthodox Christmas. [Revised timetable](https://ukranews.com/en/amp/news/1195805-arakhamia-releases-revised-timeline-for-ceasefire-with-russia) · [Reported Russian timetable](https://english.nv.ua/nation/european-leaders-call-for-extending-christmas-ceasefire-between-ukraine-and-russia-50670777.html)
 
 ## SHOW FODDER
 
-### What evidence should Washington show after a strike it says addressed a threat to Florida?
+### How much of a preventive strike case should the public see?
 
-**Central question** How much of the threat assessment does Congress need to evaluate further operations, and how much can reasonably stay classified?
+**Central question** What evidence of capability and timing would justify using force before an attack?  
+**Competing interpretations** Washington may have acted on intelligence that cannot be released in full. Its critics can reasonably demand public support for the specific threat and an explanation of why other options could not address it.  
+**Key fact** Reuters describes both a briefing alleging Iranian delivery and accounts that US reporting did not corroborate it. [Reuters](https://www.investing.com/news/world-news/exclusivetrump-was-briefed-on-israeli-intelligence-asserting-a-cuba-drone-threatsources-say-5106634)  
+**Bad argument to avoid** Treating the existence of any drone program as sufficient proof that an attack was imminent.
 
-**Competing interpretations** The timing of a genuine threat might limit what can be publicly disclosed. Withholding basic evidence after a strike can also make it difficult to distinguish a concrete threat from a general case for preventive force.
+### Can a good prisoner deal coexist with a failing ceasefire?
 
-**Key fact** The released material establishes a strike and its stated target. The claim of mainland reach within minutes calls for separate evidence about capabilities. [White House justification](https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-trump-takes-decisive-action-to-eliminate-cubas-drone-and-missile-threat-to-the-american-homeland/) · [AP on the damage and stated threat](https://abcnews.com/US/wireStory/trump-us-launched-strikes-cubas-drone-missile-program-139204916)
+**Central question** Which outcomes would make today a genuine diplomatic gain even if fighting resumes at the end of the scheduled pause?  
+**Competing interpretations** Repeatable, verifiable exchanges can build a working channel. They can also deliver humanitarian relief while the war's central disputes stay frozen.  
+**Key fact** The swap has a planned count and timetable, and the ceasefire has its own 48-hour clock. Each can be checked separately. [AP on the swap](https://apnews.com/article/russia-ukraine-war-prisoners-swap-0623d819e8b66487020f87b498a89173) · [Revised pause schedule](https://ukranews.com/en/amp/news/1195805-arakhamia-releases-revised-timeline-for-ceasefire-with-russia)  
+**Bad argument to avoid** Treating one successful handover as evidence that either side has accepted a durable settlement.
 
-**Bad argument to avoid** If a government struck a target, the target must have posed the threat the government described.
+### When do presidential words begin to change deterrence?
 
-### Should getting Iran to the table require putting sanctions and the blockade on the agenda?
-
-**Central question** Would naming those issues up front make a first meeting possible, or give Tehran leverage without a reciprocal commitment?
-
-**Competing interpretations** A narrow meeting lets Washington test who can deliver commitments. A wider agenda could make it worthwhile for Tehran to show up and reveal which conditions are negotiable.
-
-**Key fact** Baghaei says Washington excluded sanctions and the blockade, while Tehran insists those issues have to be addressed. [Reuters on the negotiating positions](https://gcaptain.com/iran-says-no-talks-with-washington-until-naval-blockade-ends/)
-
-**Bad argument to avoid** Agreeing to discuss sanctions commits a government to lifting them.
-
-### What should Finland require after Russia acknowledges the missile was its own?
-
-**Central question** What evidence or commitment would let Finland treat the incident as resolved with its allies?
-
-**Competing interpretations** The admission can create room for technical cooperation. Finland still has reason to demand a verifiable account before calibrating its response.
-
-**Key fact** The Finnish presidency records both Putin's acknowledgement of origin and Stubb's demand for evidence and cooperation. [Finnish presidency readout](https://www.presidentti.fi/en/president-stubb-in-telephone-conversation-with-president-putin/)
-
-**Bad argument to avoid** Agreement about where a missile came from settles why it crossed the border.
+**Central question** What should Taipei or Beijing consider a meaningful change in US posture before any agency announces one?  
+**Competing interpretations** Repeated wording may alter expectations on its own. Actions on security ties, diplomacy and semiconductor policy offer sturdier measures of where the government is headed.  
+**Key fact** In the US communiqué, acknowledgment of Beijing's position and recognition of Beijing as China's government apply to different propositions. [AIT archive](https://web-archive-2022.ait.org.tw/our-relationship/policy-history/key-u-s-foreign-policy-documents-region/u-s-prc-joint-communique-1982/index.html)  
+**Bad argument to avoid** Reading the word acknowledged as US endorsement of Beijing's sovereignty claim.
