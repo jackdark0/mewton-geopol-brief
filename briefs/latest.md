@@ -1,178 +1,200 @@
-# GEOPOLITICS DAILY - 2026-12-31
+# GEOPOLITICS DAILY - 2027-01-01
 
-**Research cutoff** 2026-12-31 02:00:00 America/New_York (07:00:00 UTC)  
-**Research window** 2026-12-29 20:00:00 through 2026-12-31 02:00:00 America/New_York (30 hours)
+**Research cutoff** 2027-01-01 02:00:00 America/New_York (07:00:00 UTC)
+
+**Research window** 2026-12-30 20:00:00 through 2027-01-01 02:00:00 America/New_York (30 hours)
 
 ## BLUF
 
-- **Congress has the Havana strike notice.** Reuters reports US intelligence had yet to establish the missile program Trump cited. The Shield declaration acknowledges US concerns about reported capabilities, and Chile stayed off the text. [ABC on the notice](https://abcnews.com/amp/Politics/white-house-sends-war-powers-notification-cuba-congress/story?id=139264663) · [Reuters on the intelligence](https://www.investing.com/news/world-news/us-intelligence-has-not-found-that-cuba-is-developing-missiles-cited-by-trump-sources-say-5108462) · [Joint declaration](https://www.whitehouse.gov/presidential-actions/2026/12/joint-declaration-by-the-shield-of-the-americas-on-cuba/)
-- **The first Russia–Ukraine handover is countable.** The UAE reported 350 releases from each side on December 30. Kyiv announced the start of the separate 48-hour pause. A second tranche was still expected in the cutoff-safe reporting. [UAE count](https://www.mofa.gov.ae/en/MediaHub/News/2026/12/30/uae-Russia) · [RFE/RL on the swap and pause](https://www.rferl.org/amp/russia-attacks-ukraine-ahead-of-ceasefire-and-pow-exchange/33930537.html)
-- **Two shipping warnings, two incidents.** A tanker was reported hit at Jizan on the Red Sea. A separate report described a vehicle carrier fire off Fujairah. The specific weapons and attackers remain open. [UKMTO Jizan notice](https://www.ukmto.org/-/media/ukmto/products/20261230-ukmto_warning_280_26.pdf) · [UKMTO Fujairah notice](https://www.ukmto.org/-/media/ukmto/products/20261230-ukmto_warning_281_26-1.pdf?rev=17d3716e12e945ab91d51e48628c9abf)
-- **Ankara says the S-400s are out.** The US process for an F-35 waiver still turns on joint certification to Congress and a waiting period. Watch for the certification and a documented transfer of custody. [AP on Ankara's announcement](https://abcnews.com/amp/US/wireStory/turkey-russian-400s-left-country-clearing-key-hurdle-139255175) · [US law, §1245](https://www.govinfo.gov/content/pkg/PLAW-116publ92/html/PLAW-116publ92.htm)
+- **Trump signs a 35% Canadian auto duty with a separate start notice.** The new rate covers listed passenger vehicles and core parts. For qualifying North American trade entries, it applies to documented non-US content. [Signed proclamation](https://www.whitehouse.gov/presidential-actions/2026/12/strengthening-actions-taken-to-adjust-imports-of-automobiles-and-their-parts-into-the-united-states/)
+- **Trump says he's still weighing major strikes on Iran.** Tehran threatens retaliation and plans regional talks. There is no public confirmation of a new US strike decision. [Axios interview](https://www.axios.com/2026/12/31/trump-iran-war-major-combat-decision) · [Reuters on Tehran's positions](https://www.streetinsider.com/Reuters/Iran%2Bsays%2Bnew%2BUS%2Battack%2Bwould%2Bthreaten%2Bthe%2Bwhole%2Bregion/27528848.html)
+- **Russia and Ukraine deliver the second swap.** Each side released 350 on December 31, taking the two-day total to 1,400. Both militaries allege breaches of the separate New Year truce. [UAE mediator](https://www.mofa.gov.ae/en/MediaHub/News/2026/12/31/UAE-Russia-Ukraine) · [Accounts from both sides](https://www.aljazeera.com/news/2026/12/31/russia-ukraine-accuse-each-other-of-truce-breaches-swap-700-prisoners)
+- **Congo and the FRN agree to a month-long humanitarian pause.** The terms set a local start time, named aid priorities and a monitoring mechanism. Access on the ground is the test. [Joint text](https://www.state.gov/releases/office-of-the-spokesman/2026/12/joint-statement-by-the-representatives-of-the-government-of-the-democratic-republic-of-the-congo-and-of-the-front-for-the-refoundation-of-the-nation-on-a-humanitarian-pause/)
 
 ## MAJOR DEVELOPMENTS
 
-### 1. Trump sends Congress his Havana strike account
+### 1. Trump signs higher Canadian auto duties
 
-**What happened** Trump sent a written notice to Congress about the December 28 strike on Havana's naval shipyard. The letter says US forces remain positioned to defend the embassy and Guantanamo Bay if Cuba escalates. Reuters separately reports that US intelligence agencies had yet to establish the missile development program Trump cited, according to three people familiar with the assessments. [ABC's account of the War Powers notice](https://abcnews.com/amp/Politics/white-house-sends-war-powers-notification-cuba-congress/story?id=139264663) · [AP's account of the letter](https://abcnews.com/US/wireStory/trump-formally-notified-congress-cuba-strikes-calls-attack-139270358) · [Reuters on the missile assessment](https://www.investing.com/news/world-news/us-intelligence-has-not-found-that-cuba-is-developing-missiles-cited-by-trump-sources-say-5108462)
+**What happened** Trump's December 31 proclamation raises the additional duty on covered Canadian passenger vehicles from 25% to 35% and imposes a 35% duty on listed core parts. For vehicles and parts eligible for USMCA preference, importers can apply the duty to the value of non-US content by documenting the US share. Commerce must set the start date in a Federal Register notice. The duty applies from 00:01 Eastern on the specified date, no later than a week after the notice appears. [Signed text, clauses 1–4](https://www.whitehouse.gov/presidential-actions/2026/12/strengthening-actions-taken-to-adjust-imports-of-automobiles-and-their-parts-into-the-united-states/) · [Axios on the rate change](https://www.axios.com/2026/12/31/trump-trade-canada-autos)
 
-**Why it matters** Congress has an account to question before any further use of force. The regional Shield declaration recognizes US concerns about reported drone and missile capabilities. Chile did not sign. The White House cited time constraints, and Chile's spokesperson said the text failed to reflect its view of the bloc. The US embassy also urged Americans in Cuba to consider leaving. [War Powers reporting statute](https://uscode.house.gov/us/usc/119-118/t50/s1543/) · [Declaration and signatures](https://www.whitehouse.gov/presidential-actions/2026/12/joint-declaration-by-the-shield-of-the-americas-on-cuba/) · [Chile's account via T13](https://www.t13.cl/amp/noticia/politica/escudo-las-americas-asegura-chile-no-firmo-declaracion-conjunta-sobre-ataque-cu-30-12-2026) · [US Embassy alert](https://cu.usembassy.gov/es/alerta-de-seguridad-embajada-de-los-estados-unidos-en-la-habana-cuba-30-de-diciembre-de-2026/)
+**Why it matters** The measure puts a higher price on using Canadian production while rewarding documented US content. How much a particular shipment costs depends on its eligibility and production mix. Canadian Prime Minister Mark Carney says the measure violates the trade agreement and says he's still open to a deal. [Proclamation and scope](https://www.whitehouse.gov/presidential-actions/2026/12/strengthening-actions-taken-to-adjust-imports-of-automobiles-and-their-parts-into-the-united-states/) · [Canadian Press on Carney's response](https://ottawa.citynews.ca/2026/12/31/auto-sector-braces-for-impact-as-u-s-tariff-deadline-approaches/) · [Axios on the negotiations](https://www.axios.com/2026/12/31/trump-trade-canada-autos)
 
-**Watch next** Senators want written answers by January 4. Look for an identified missile, evidence of its reach and the administration's stated authority for any further operation. [Senators' letter](https://www.hickenlooper.senate.gov/wp-content/uploads/2026/12/Hickenlooper-Cuba-Military-Action-Letter.pdf)
+**Watch next** Commerce's implementing notice, Customs instructions on proving US content and any formal Canadian challenge or negotiated modification.
 
-**Confidence** High on the notice and declaration. Medium on the intelligence reporting. The underlying assessment remains unavailable.
+**Confidence** High on the signed policy. The start date and incidence on individual buyers remain open.
 
-### 2. Russia and Ukraine return 350 each, then the New Year pause starts
+### 2. Trump publicly leaves renewed Iran strikes undecided
 
-**What happened** The UAE mediator confirmed 700 prisoners released in the December 30 tranche, 350 from each side. Kyiv and Moscow announced matching counts. Ukraine's Defense Ministry said the 48-hour pause started at 16:01 Eastern. The second December handover was still scheduled in the cutoff-safe record. [UAE mediator's count](https://www.mofa.gov.ae/en/MediaHub/News/2026/12/30/uae-Russia) · [Zelenskyy's announcement via RBC-Ukraine](https://newsukraine.rbc.ua/news/ukraine-and-russia-conduct-third-phase-of-1798643522.html) · [RFE/RL on the parties' accounts and Kyiv's activation notice](https://www.rferl.org/amp/russia-attacks-ukraine-ahead-of-ceasefire-and-pow-exchange/33930537.html)
+**What happened** Trump told Axios on December 31 that he had made no decision on renewed major strikes. Axios and Reuters report that his national security team discussed options. Iran's foreign minister warned of retaliation if the US attacks, and Tehran announced plans to bring regional foreign ministers together. [Trump's direct interview](https://www.axios.com/2026/12/31/trump-iran-war-major-combat-decision) · [Reuters on the deliberations and Iran's response](https://www.streetinsider.com/Reuters/Iran%2Bsays%2Bnew%2BUS%2Battack%2Bwould%2Bthreaten%2Bthe%2Bwhole%2Bregion/27528848.html) · [Iran International on the proposed meeting](https://www.iranintl.com/en/202612314329)
 
-**Why it matters** The handover shows the channel can deliver a result both sides can count. The pause gives the mediators another test. Can both militaries observe it and handle disputed incidents for the full 48 hours?
+**Why it matters** Regional governments still have an opportunity to put a proposal in front of both sides. The belligerents are simultaneously signaling a willingness to use force. A meeting matters most if the attendees agree on terms that Washington and Tehran will discuss. [Reuters on both channels](https://www.streetinsider.com/Reuters/Iran%2Bsays%2Bnew%2BUS%2Battack%2Bwould%2Bthreaten%2Bthe%2Bwhole%2Bregion/27528848.html)
 
-**Watch next** The next handover's time and count, and incident reports that pin down when and where any breach occurred.
+**Watch next** Who attends the proposed January 3 meeting, whether participants issue a joint statement and whether either government confirms a concrete proposal.
 
-**Confidence** High on the first count. Medium on activation as announced. The first hours of compliance remain unresolved.
+**Confidence** High on the public statements. An internal US decision and attendance in Tehran remain unconfirmed.
 
-### 3. Maritime monitors report hits on ships at Jizan and off Fujairah
+### 3. The second Russia–Ukraine swap lands amid truce allegations
 
-**What happened** UKMTO reported an unidentified projectile hit a tanker at the Saudi Jizan refinery. It said the crew was safe and no environmental impact had been identified at that point. A separate corrected warning relayed a third party's report that an unidentified projectile hit a vehicle carrier off Fujairah and started a fire. [Jizan warning](https://www.ukmto.org/-/media/ukmto/products/20261230-ukmto_warning_280_26.pdf) · [Reuters on the refinery incident](https://ca.investing.com/news/commodities-news/saudi-arabia-lifts-jazan-alert-ukmto-says-tanker-hit-at-refinery-5031690) · [Corrected Fujairah warning](https://www.ukmto.org/-/media/ukmto/products/20261230-ukmto_warning_281_26-1.pdf?rev=17d3716e12e945ab91d51e48628c9abf)
+**What happened** Russia and Ukraine released 350 prisoners each on December 31, matching December 30's tranche. The UAE puts the combined total at 1,400 releases, or 700 from each side over two days. US European Command says it's supporting the mechanism monitoring the separate 48-hour pause. Both militaries alleged violations. [UAE mediator](https://www.mofa.gov.ae/en/MediaHub/News/2026/12/31/UAE-Russia-Ukraine) · [Ukrainian phase table](https://mod.gov.ua/en/news/prisoner-exchanges-in-2026-3-681-ukrainians-brought-home) · [Reuters on the second swap](https://uk.marketscreener.com/news/new-year-ceasefire-begins-as-russia-ukraine-swap-pows-ce7959d9da8ef327) · [Reported US monitoring role](https://www.pravda.com.ua/eng/news/2026/12/31/8070178/) · [Party allegations](https://www.aljazeera.com/news/2026/12/31/russia-ukraine-accuse-each-other-of-truce-breaches-swap-700-prisoners)
 
-**Why it matters** Pipelines let some oil bypass Hormuz, and the ships carrying it still need access to ports. EIA puts shipments linked to bypass pipelines through Yanbu, Fujairah and Ceyhan at about 5.5 million barrels a day from March through November 2026, compared with about 2.4 million in 2025. The series includes some domestic Saudi shipments and predates these incidents. Jizan is a separate port from all three. [EIA shipment data and scope note](https://www.eia.gov/todayinenergy/detail.php?id=68684)
+**Why it matters** The parties have now used the same channel to deliver two closely spaced handovers. That's a concrete precedent for the next swap. It tells us less about whether they can settle disputes over a drone flight or strike. That requires shared definitions, timestamps and evidence. [Mediator's account](https://www.mofa.gov.ae/en/MediaHub/News/2026/12/31/UAE-Russia-Ukraine) · [Reporting on the pause](https://www.aljazeera.com/news/2026/12/31/russia-ukraine-accuse-each-other-of-truce-breaches-swap-700-prisoners)
 
-**Watch next** Vessel operators' accounts, loading notices and any refinery or port disruption supported by operating data.
+**Watch next** The January 1 scheduled end at 16:01 Eastern, any publishable monitor findings and matching start notices for the proposed Orthodox Christmas pause. [USEUCOM's timetable](https://www.pravda.com.ua/eng/news/2026/12/31/8070178/) · [Revised Ukrainian schedule](https://ukranews.com/en/amp/news/1195805-arakhamia-releases-revised-timeline-for-ceasefire-with-russia)
 
-**Confidence** Medium on the reported incidents. Responsibility for either hit and effects on loadings remain open.
+**Confidence** High on the handover. Low on the exact number and attribution of ceasefire breaches.
 
-### 4. Trump officials weigh renewed strikes on Iran
+### 4. Havana signals room for talks after the US strike
 
-**What happened** Reuters reports senior US national-security aides gathered at Mar-a-Lago on December 30 to review next steps, including possible military action. Axios reports Trump took part and cites one official saying he had yet to decide. Both accounts rely on unnamed sources. [Reuters on the meeting and agenda](https://new.streetinsider.com/Reuters/Trump%2Baides%2Bmeet%2Bon%2BIran%2Bnext%2Bsteps%2C%2Bpossibly%2BCuba%2C%2Bsources%2Bsay/27528439.html) · [Axios on Trump's participation and decision status](https://www.axios.com/2026/12/30/trump-iran-meeting-national-security-team)
+**What happened** Cuban Deputy Foreign Minister Carlos Fernández de Cossío told AP on December 31 that structured dialogue was possible if Washington was willing to engage and respected Cuba and international law. AP observed a limited increase in soldiers and military vehicles in Havana that day. Cossío had acknowledged ordinary communications while denying a formal negotiation process. [AP interview and Havana reporting](https://www.wral.com/news/ap/16aac-cuban-military-increases-havana-presence-days-after-trump-ordered-strikes/) · [dpa on the two governments' accounts](https://gna.org.gh/2026/12/cuba-denies-formal-talks-with-us-following-military-strike/)
 
-**Why it matters** Washington could use the prospect of strikes to raise pressure on Tehran. An official cited by Axios described the meeting as part of a series of similar discussions, leaving room for a routine options review. [Axios on the earlier deliberations](https://www.axios.com/2026/12/30/trump-iran-meeting-national-security-team)
+**Why it matters** Even limited contact can help manage a crisis. How much it can accomplish depends on whom each side empowers to make commitments. The White House added another avenue for pressure on December 31 by directing the attorney general to assess potential liability under the Communist Control Act and prioritize appropriate enforcement. [Reported positions](https://gna.org.gh/2026/12/cuba-denies-formal-talks-with-us-following-military-strike/) · [Presidential memorandum, §§2–3](https://www.whitehouse.gov/presidential-actions/2026/12/investigation-and-enforcement-of-the-communist-control-act-against-persons-and-organizations-involved-with-the-communist-cuban-regime/)
 
-**Watch next** An attributable US decision, a revised diplomatic offer or an Iranian response with terms that can be checked.
+**Watch next** Named negotiators, an agreed agenda and the administration's written response on the strike, which senators requested by January 4. [Signed Senate request](https://www.hickenlooper.senate.gov/wp-content/uploads/2026/12/Hickenlooper-Cuba-Military-Action-Letter.pdf)
 
-**Confidence** Medium on deliberation. An order and timetable remain unconfirmed.
+**Confidence** High on the public positions and published memorandum. The scope and frequency of private contacts remain unclear.
 
-### 5. Türkiye says its S-400s have left the country
+### 5. Iran puts its Hormuz mine claim at nine tankers
 
-**What happened** Türkiye's defense ministry said its Russian-built S-400 systems had departed and that Ankara sent a letter to the US defense secretary. It left the destination unspecified. Under the F-35 waiver provision in the FY2020 defense act, the secretaries of state and defense must certify specified conditions to Congress, including on possession. The law sets a 90-day wait after that submission for a waiver. [Ministry statement via Anadolu](https://www.aa.com.tr/tr/gundem/msb-s-400-uzun-menzilli-hava-ve-fuze-savunma-sistemleri-ulkemizden-ayrildi/4175401) · [AP on the announcement](https://abcnews.com/amp/US/wireStory/turkey-russian-400s-left-country-clearing-key-hurdle-139255175) · [Public Law 116-92, §1245](https://www.govinfo.gov/content/pkg/PLAW-116publ92/html/PLAW-116publ92.htm)
+**What happened** Iran's regular navy said seven tankers caught fire after hitting mines late December 30 and claimed two more on December 31. The Joint Maritime Information Center's December 31 advisory logged recent Strait hits by unknown projectiles and attributed a separate cumulative total of 22 vessels struck in December to official sources. Its information cutoff preceded the two later alleged incidents. The monitor had no confirmation of the Iranian mine claims in its reporting window. [Iranian navy accounts via Anadolu](https://aa.com.tr/en/middle-east/iranian-navy-says-2-more-tankers-hit-sea-mines-in-eastern-strait-of-hormuz/4177156) · [JMIC advisory, §§1–2](https://www.ukmto.org/-/media/ukmto/products/update-127-jmic-advisory-31-dec.pdf?rev=b0f6f546dbb547918393696e5a1ca8dc)
 
-**Why it matters** A verified transfer of custody could reopen a practical path to fighter deliveries. US certification would give Congress a way to test whether Ankara has actually relinquished the systems.
+**Why it matters** Mines would carry a different risk for later voyages than an isolated projectile attack. Operators already face a restricted passage. The advisory records 157 US-facilitated transits over December 27–30 and zero observed passages in its separate tracking series for non-facilitated, AIS-on cargo vessels above 1,000 deadweight tons. Neither series tells us the number of ships struck by mines. [JMIC transit data and scope, §§2B and 4C](https://www.ukmto.org/-/media/ukmto/products/update-127-jmic-advisory-31-dec.pdf?rev=b0f6f546dbb547918393696e5a1ca8dc)
 
-**Watch next** A documented recipient or transfer of custody, submission of the joint certification and any separate US decisions about sanctions or program participation.
+**Watch next** Ship operator or flag-state records with matching vessel identifiers, credible evidence on damage and weapon type, and movement in like-for-like transit data.
 
-**Confidence** High on Ankara's announcement and the text of the waiver provision. Custody and transfer clearance remain open.
+**Confidence** High on what the navy and monitor published. Low on the mine attribution and independent vessel count.
 
-### 6. Britain places the Gedaref offensive's origin in Ethiopia
+### 6. Eastern Congo gets a one-month humanitarian agreement
 
-**What happened** Foreign Secretary Ed Miliband said the Rapid Support Forces offensive into Sudan's Gedaref state came from Ethiopian territory. Addis Ababa disputes Sudan's charge that it allowed attacks from its territory and denies striking Sudan. AP, citing the UN migration agency, reports more than 10,000 people displaced from two Gedaref districts since December 5. [UK Foreign Office statement](https://www.gov.uk/government/news/foreign-secretary-statement-on-the-rapid-support-forces-offensive-into-sudan-from-ethiopian-territory) · [AP on the dispute and IOM estimate](https://apnews.com/article/ab66da704291e699f00a6cb680a9f368) · [Ethiopian denial via Sudan Tribune](https://sudantribune.com/article/322923)
+**What happened** Congo's government and the Front for the Refoundation of the Nation agreed to a renewable one-month humanitarian pause. Their joint text set the start for December 31 at 22:00 eastern Congo time, or 20:00 UTC and 15:00 Eastern. It commits the parties and their allies to stop hostilities on active fronts and facilitate aid and civilian movement. [Joint statement](https://www.state.gov/releases/office-of-the-spokesman/2026/12/joint-statement-by-the-representatives-of-the-government-of-the-democratic-republic-of-the-congo-and-of-the-front-for-the-refoundation-of-the-nation-on-a-humanitarian-pause/) · [Reuters on the agreement and clock](https://new.streetinsider.com/Reuters/Congo%2Band%2BRwanda-backed%2Brebels%2Bannounce%2Bone-month%2Bpause%2Bin%2Bfighting%2Bin%2Beast/27530746.html)
 
-**Why it matters** A cross-border route would put border monitoring and aid access on the diplomatic agenda. Evidence tying Ethiopian personnel or orders to the fighting would raise the stakes further.
+**Why it matters** The commitment gives monitors specific areas to check, including Minembwe and the Ruzizi Plain. The parties are to designate contacts for the UN aid coordination office. Repeated deliveries would provide a stronger test than the first convoy, especially if access differs across fronts. [Joint text](https://www.state.gov/releases/office-of-the-spokesman/2026/12/joint-statement-by-the-representatives-of-the-government-of-the-democratic-republic-of-the-congo-and-of-the-front-for-the-refoundation-of-the-nation-on-a-humanitarian-pause/) · [Radio Okapi on access and monitoring](https://www.radiookapi.net/2026/12/31/actualite/securite/guerre-dans-lest-de-la-rdc-le-gouvernement-et-le-frn-conviennent-dune)
 
-**Watch next** Independent evidence of launch locations, personnel or command. Track access for aid agencies and any agreed border monitoring.
+**Watch next** Acknowledged aid movements, a report from the verification mechanism and whether access lasts long enough to support renewal.
 
-**Confidence** High on what London and Addis Ababa said. Medium on the attributed displacement estimate. Ethiopian state participation remains unconfirmed.
+**Confidence** High on the signatories' terms and clock. Early compliance and aid deliveries remain open.
 
-### 7. Baghdad reports progress with Kataib Hezbollah on weapons control
+### 7. UNIFIL starts winding down in Lebanon
 
-**What happened** Iraqi officials said talks with Kataib Hezbollah advanced its integration under the state-backed Popular Mobilization Forces. Baghdad's goal is to bring the group's weapons under state control by the end of June 2027. The group publicly reaffirmed an earlier arms-regulation agreement. [Reuters on the government and militia accounts](https://www.arabnews.com/middle-east/iraq-says-progress-made-at-prime-ministers-crisis-talks-with-iran-backed-militia-3018229) · [AP on the talks and PMF](https://www.wral.com/news/ap/99940-iraqi-government-and-powerful-iran-backed-militia-ease-tensions-over-weapons-control/)
+**What happened** UNIFIL's regular mandate ended December 31. The UN announced a drawdown and withdrawal over the following year. The Security Council retained limited tasks during that phase, including engineering and demining support, selected maritime support and liaison tied to the withdrawal and residual functions. [Security Council resolution 2844, operative paragraphs 3–6](https://digitallibrary.un.org/record/4137248/files/S_RES_2844_%282026%29-AR.pdf#page=2) · [December 31 UN statement via Arab News](https://www.arabnews.com/middle-east/un-chief-calls-for-israeli-withdrawal-from-lebanon-as-peacekeeping-mandate-expires-after-48-years-3018355)
 
-**Why it matters** The talks give Baghdad a channel to contain tensions. The test is whether state authorities can appoint commanders, take custody of weapons and issue orders the units follow.
+**Why it matters** How quickly responsibility transfers will shape the ability to manage incidents as the UN presence shrinks. The Council aims to decide on future multilateral support by March 31. Lebanon has warned that a gap could open if peacekeepers leave before other arrangements can take over. [Resolution 2844](https://digitallibrary.un.org/record/4137248/files/S_RES_2844_%282026%29-AR.pdf#page=2) · [Reporting on Lebanon's position](https://www.arabnews.com/middle-east/un-chief-calls-for-israeli-withdrawal-from-lebanon-as-peacekeeping-mandate-expires-after-48-years-3018355)
 
-**Watch next** A written agreement, acknowledgment of weapons transfers and named appointments.
+**Watch next** Base handovers, evidence that liaison continues during the drawdown and a Council decision defining any successor support.
 
-**Confidence** High on the public statements. Low on the extent of any transfer already achieved.
+**Confidence** High on the mandate transition. Remaining coordination capacity depends on how the withdrawal proceeds.
 
-### 8. Washington puts dates on refined-copper tariffs
+### 8. Taiwan gets faster arms review while a larger package waits
 
-**What happened** Trump's December 30 proclamation sets a 15% duty on specified refined-copper imports beginning January 1, 2027, at 00:01 Eastern. It schedules 30% from January 1, 2028, subject to modification. The order also directs importers to provide information on where covered copper was smelted and cast. [Signed proclamation, operative clauses and annex](https://www.whitehouse.gov/presidential-actions/2026/12/further-strengthening-actions-taken-to-adjust-imports-of-copper-into-the-united-states/)
+**What happened** The White House confirmed the PORCUPINE Act's signature. The law puts qualifying arms transactions for Taiwan on a shorter congressional notice track, with 15 days instead of 30 in qualifying cases. It also commissions a study of expedited licensing for certain third-country transfers. Taipei separately expressed confidence in a reported $14 billion US package that CNA says still awaits presidential approval and formal congressional notice. [White House signing record](https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-103-congressional-bills-into-law-and-issued-3-vetoes/) · [Enrolled act, §§2–4](https://www.govinfo.gov/content/pkg/BILLS-119s1744enr/pdf/BILLS-119s1744enr.pdf) · [CNA on the law](https://focustaiwan.tw/politics/202612310005) · [CNA on the Cabinet briefing and pending package](https://focustaiwan.tw/politics/202612310016)
 
-**Why it matters** Importers now have dates and product lines to plan around. The country-of-origin rules and treatment tied to possible trade agreements will help determine which suppliers face the largest change in landed cost.
+**Why it matters** A shorter review clock gives Taipei more predictability once a transaction enters that process. The larger package still needs an executive decision. Actual capability depends on the eventual contract and delivery schedule. [Enrolled act](https://www.govinfo.gov/content/pkg/BILLS-119s1744enr/pdf/BILLS-119s1744enr.pdf) · [CNA on the remaining steps](https://focustaiwan.tw/politics/202612310016)
 
-**Watch next** Customs guidance, partner negotiations and actual prices and import volumes for the covered lines.
+**Watch next** Formal notice for the package and the State Department's study of the third-country licensing process.
 
-**Confidence** High on the schedule. The price and supply effects remain open.
+**Confidence** High on the procedural change. Medium on the package as reported, with formal approval and contents still open.
 
 ## RAPID FIRE
 
-- **AGOA.** A signed US proclamation ends Rwanda's and South Africa's beneficiary status under the African Growth and Opportunity Act effective January 1. [Proclamation, clauses 4–6](https://www.whitehouse.gov/presidential-actions/2026/12/to-take-certain-actions-under-the-african-growth-and-opportunity-act-and-for-other-purposes/)
-- **Connected vehicles.** Reuters reports Trump signed the Connected Vehicle Security Act. The enrolled text sets January 1 for main vehicle restrictions covering specified foreign entities and sources. Separate provisions govern software, hardware and existing authorizations. [Reuters on signature](https://www.investing.com/news/stock-market-news/trump-signs-legislation-to-ban-chinese-cars-through-at-least-2042-5108445) · [Enrolled text, §§4 and 11](https://www.govinfo.gov/content/pkg/BILLS-119hr8730enr/html/BILLS-119hr8730enr.htm)
-- **EU trade.** Main deforestation rules now apply for large and medium operators. The Commission gives a later date for eligible micro and small firms, with exceptions. [European Commission, application dates](https://trade.ec.europa.eu/access-to-markets/en/news/eudr-regulation-takes-effect-30-december-2026) · [Le Monde on implementation](https://www.lemonde.fr/en/environment/article/2026/12/30/europe-restricts-market-access-for-products-linked-to-deforestation-a-flagship-measure-of-the-green-deal_6816097_114.html)
-- **Myanmar.** At least three major armed groups sat out preliminary talks ahead of a planned February peace conference, Reuters reports. The Kachin Independence Army said it had received no formal invitation and did not intend to join. [Reuters on attendance and plans](https://www.internazionale.it/ultime-notizie-reuters/2026/12/30/powerful-rebel-armies-sit-out-myanmar-s-preliminary-peace-talks)
-- **Lebanon.** Israel said a bus it struck near Tripoli carried weapons meant for Hezbollah. Lebanon's military said an initial inspection found no weapons or ammunition. The cargo before the strike remains unresolved. [Reuters on both accounts](https://www.aol.com/articles/israeli-military-says-struck-weapons-154629000.html) · [Times of Israel, statements and scene image](https://www.timesofisrael.com/israel-strikes-bus-in-northern-lebanon-that-it-says-contained-hezbollah-arms-shipment/)
-- **China–Taiwan.** New coverage of the annual Pentagon assessment describes gains in Chinese military capabilities around Taiwan during 2025. The assessment's 2027 milestones concern capability. An invasion decision remains unestablished. [AP on the annual report](https://apnews.com/article/28b02624fff6da232ee2d16468519cfe) · [ThePrint on capability and intent](https://theprint.in/defence/china-preparing-for-taiwan-military-campaign-pentagon-raises-alarm-in-report-to-us-congress/3140404/)
-- **Chip controls.** Beijing criticized Taiwan's leadership over pending US advanced-chip legislation and predicted disruption to Taiwan's supply chain. The briefing announces no new retaliatory measure. [Taiwan Affairs Office briefing](https://www.gwytb.gov.cn/xwdt/xwfb/xwfbh/202612/t20261230_12835242.htm) · [Reuters via CNA](https://www.channelnewsasia.com/east-asia/china-blames-taiwan-over-us-semiconductor-chip-bill-6742456)
+- **Russian LNG in the EU.** January 1 is the EU's deadline for the transition exemption for eligible legacy long-term LNG import contracts. The Council gives a later timetable for qualifying legacy pipeline contracts. [Council timetable](https://www.consilium.europa.eu/en/policies/ending-russian-energy-imports/)
+- **OSCE leadership.** All 57 participating states agreed to a four-year sequence of chairs. Norway takes 2027, followed by Azerbaijan, Austria and Armenia. [OSCE announcement](https://www.osce.org/chairpersonship/671185)
+- **Connected vehicles.** The White House confirmed signature of the Connected Vehicle Security Act. Its main vehicle restrictions begin January 1, with separate hardware and software provisions. [Signature announcement](https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-7-congressional-bills-into-law/) · [Enrolled text, §4](https://www.govinfo.gov/content/pkg/BILLS-119hr8730enr/html/BILLS-119hr8730enr.htm)
+- **Copper duty.** The US 15% duty on covered refined copper began at 00:01 Eastern January 1. [Signed proclamation](https://www.whitehouse.gov/presidential-actions/2026/12/further-strengthening-actions-taken-to-adjust-imports-of-copper-into-the-united-states/)
+- **US trade preferences.** Rwanda and South Africa lose their AGOA beneficiary designations effective January 1. [Signed proclamation](https://www.whitehouse.gov/presidential-actions/2026/12/to-take-certain-actions-under-the-african-growth-and-opportunity-act-and-for-other-purposes/)
+- **Sudan–Ethiopia border.** Sudan rejected Ethiopia's allegation that Sudanese forces shelled Metema on December 27. Reuters reviewed images showing fire damage on both sides. The imagery leaves authorship and the alleged civilian toll open. [Reuters on the exchange and imagery](https://www.streetinsider.com/Reuters/Ethiopia%2Bsays%2BSudan%2Bshelling%2Bkilled%2Bscores%2Bof%2Bcivilians%2Bin%2Bborder%2Btown/27528858.html)
+- **Gedaref.** Al Jazeera cameraman Eltayib Hassan died in a drone strike on a hotel in eastern Sudan. The Committee to Protect Journalists called for an independent investigation. [CPJ account](https://cpj.org/2026/12/al-jazeera-cameraman-eltayib-hassan-killed-in-drone-strike-in-sudan/)
 
 ## CONTESTED CLAIMS / NARRATIVES
 
-### Cuba was developing missiles that could reach the US mainland
+### The 35% Canada duty applied immediately to every vehicle's full value
 
-**Claim and support** The White House said Cuban drone and missile capabilities threatened US territory. Its public fact sheet identifies no missile model or verified test. [White House fact sheet](https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-trump-takes-decisive-action-to-eliminate-cubas-drone-and-missile-threat-to-the-american-homeland/)
+**Who is making it** A reading of the December 31 tariff announcement that treats the announced rate as the charge on every shipment.
 
-**Counterevidence and assessment** Reuters reports that people familiar with US intelligence say agencies did not establish a missile development program. Cuba denies developing offensive weapons to attack US territory, and a satellite imagery specialist told Reuters he found no sites resembling missile production facilities. The public record leaves the specific missile claim unsupported. Confidence medium given the limited access to the intelligence. [Reuters on the assessments, imagery and denial](https://www.investing.com/news/world-news/us-intelligence-has-not-found-that-cuba-is-developing-missiles-cited-by-trump-sources-say-5108462)
+**Evidence supporting it** The president signed a 35% duty for the covered vehicles and core parts. [Proclamation, clauses 1–2](https://www.whitehouse.gov/presidential-actions/2026/12/strengthening-actions-taken-to-adjust-imports-of-automobiles-and-their-parts-into-the-united-states/)
 
-### All 1,400 prisoners had been exchanged by the cutoff
+**Evidence against / missing** Clause 4 ties collection to a Commerce notice. Clauses 2–3 preserve a non-US-content basis for entries qualifying for USMCA preference with the required declaration. [Proclamation, clauses 2–4](https://www.whitehouse.gov/presidential-actions/2026/12/strengthening-actions-taken-to-adjust-imports-of-automobiles-and-their-parts-into-the-united-states/)
 
-**Claim and support** A CBS/AP rendering describes full completion, and prior reporting expected 700 releases from each side over the two days. Trump's separate forecast put the coming tally at 1,404. [CBS/AP account](https://www.cbsnews.com/news/ukraine-russia-prisoner-of-war-exchange-deadly-strikes-ahead-of-truce/) · [Contemporaneous schedule](https://www.rferl.org/amp/russia-attacks-ukraine-ahead-of-ceasefire-and-pow-exchange/33930537.html) · [Trump's forecast via Axios](https://www.axios.com/2026/12/30/trump-putin-prisoner-exchange-ceasefire)
+**Assessment** False as a blanket statement. High confidence on the rule.
 
-**Counterevidence and assessment** The dated mediator release confirms 350 per side for December 30. RFE/RL still described a second delivery as expected. The CBS/AP account combines the Wednesday pause with a completion sequence that includes Thursday. Full completion by the cutoff is unsupported. Confidence high in the first-tranche count and medium on the unresolved completion status. [Dated UAE announcement](https://www.mofa.gov.ae/en/MediaHub/News/2026/12/30/uae-Russia) · [RFE/RL's December 30 update](https://www.rferl.org/amp/russia-attacks-ukraine-ahead-of-ceasefire-and-pow-exchange/33930537.html)
+### The US and Cuba had begun formal negotiations
 
-### Iran's six-tanker mine count is confirmed
+**Who is making it** An inference from Trump's account of frequent Rubio contacts after the strike.
 
-**Claim and support** Iran International relayed an Iranian naval claim of a sixth tanker hitting a mine east of Hormuz within 24 hours. Earlier accounts cited a regular-navy count and a separate Revolutionary Guard statement about explosions. [Timestamped Iranian claim](https://www.iranintl.com/en/202612303231) · [Earlier accounting](https://thedefensepost.com/2026/12/30/iran-hormuz-tankers-mines/)
+**Evidence supporting it** Trump described contacts and Cossío acknowledged ordinary communication. [dpa's account of both positions](https://gna.org.gh/2026/12/cuba-denies-formal-talks-with-us-following-military-strike/)
 
-**Counterevidence and assessment** The accounts give no hull identifiers for matching or deduplication. A separate earlier inbound tanker warning cited an unidentified projectile. The fire off Fujairah concerns a vehicle carrier. Six distinct oil tankers, fires on those hulls and mine causation remain unsupported. Confidence medium. [Earlier UKMTO tanker warning](https://www.ukmto.org/-/media/ukmto/products/20261229-ukmto_warning_279_26.pdf?rev=0a2db7c551c94303a03f6ac5969332c6#page=1) · [Fujairah warning](https://www.ukmto.org/-/media/ukmto/products/20261230-ukmto_warning_281_26-1.pdf?rev=17d3716e12e945ab91d51e48628c9abf)
+**Evidence against / missing** Cossío denied an organized process, and his later invitation described what might be possible. No common agenda or set of authorized negotiators had surfaced in the inspected reporting. [dpa](https://gna.org.gh/2026/12/cuba-denies-formal-talks-with-us-following-military-strike/) · [AP interview](https://www.wral.com/news/ap/16aac-cuban-military-increases-havana-presence-days-after-trump-ordered-strikes/)
 
-### The Houthis caused the Jizan refinery tanker hit
+**Assessment** Unclear. Medium confidence that the inspected public record supports contact and leaves formal negotiations unestablished.
 
-**Claim and support** Houthi officials claimed a strike at Jizan's economic port and on a tanker there. The Saudi-led coalition identified a Houthi projectile in the Al-Mawsim area. The claimed strike overlaps with the UKMTO refinery warning on general area and ship class. [Houthi statement via Anadolu](https://www.aa.com.tr/en/middle-east/houthis-claim-4-attacks-targeting-infrastructure-in-saudi-arabia/4176092) · [Coalition account](https://www.arabnews.com/saudi-arabia/houthi-projectile-lands-in-saudi-arabias-jazan-region-coalition-says-3018322) · [UKMTO refinery incident](https://www.ukmto.org/-/media/ukmto/products/20261230-ukmto_warning_280_26.pdf)
+### Nine distinct tankers hit mines and caught fire near Hormuz
 
-**Counterevidence and assessment** The accounts lack a common hull identifier or confirmed match for the projectile. The attacker behind the specific UKMTO report remains unresolved. Confidence medium in the attribution gap.
+**Who is making it** Iran's regular navy, through a seven-vessel claim and a second report of two more.
 
-### The S-400 announcement immediately cleared F-35 transfers
+**Evidence supporting it** The navy described two incident windows and attributed the damage to mines. [Anadolu on both windows](https://aa.com.tr/en/middle-east/iranian-navy-says-2-more-tankers-hit-sea-mines-in-eastern-strait-of-hormuz/4177156)
 
-**Claim and support** Ankara says it removed the systems, potentially addressing a major barrier to US approval. [AP on the announced removal](https://abcnews.com/amp/US/wireStory/turkey-russian-400s-left-country-clearing-key-hurdle-139255175)
+**Evidence against / missing** There is no reconciled vessel list or independent finding of mine damage in the opened evidence. JMIC's earlier snapshot describes unknown projectiles in separate reports and precedes the alleged later incidents. [JMIC §2B and time marker](https://www.ukmto.org/-/media/ukmto/products/update-127-jmic-advisory-31-dec.pdf?rev=b0f6f546dbb547918393696e5a1ca8dc)
 
-**Counterevidence and assessment** The US waiver procedure requires joint certification and a waiting period. The reviewed record has no qualifying US certification or waiver. Immediate clearance is unsupported. Confidence medium in that status. [§1245 waiver conditions](https://www.govinfo.gov/content/pkg/PLAW-116publ92/html/PLAW-116publ92.htm)
+**Assessment** Unclear. High confidence that the specific public count and cause remain unverified. Low confidence on what actually happened to the alleged vessels.
 
-### Ethiopian state forces conducted the attacks in Gedaref
+### Russia observed the truce in its opening hours while Ukraine broke it 420 times
 
-**Claim and support** A Gedaref official alleged Ethiopian soldiers were captured. Britain said the RSF offensive came from Ethiopian territory. [Gedaref official's allegation via Ahram](https://english.ahram.org.eg/NewsContent/2/1263/586999/World/War-in-Sudan/Sudanese-army-air-defences-engage-RSF-drones-over-.aspx) · [UK territorial attribution](https://www.gov.uk/government/news/foreign-secretary-statement-on-the-rapid-support-forces-offensive-into-sudan-from-ethiopian-territory)
+**Who is making it** Russia's Defense Ministry alleged 420 violations and asserted its own compliance.
 
-**Counterevidence and assessment** Addis Ababa denies striking Sudan. The reviewed accounts leave personnel identification, orders and state authorization unverified. Direct Ethiopian military action remains unsupported. Confidence medium. [Ethiopian ministry rebuttal](https://sudantribune.com/article/322923)
+**Evidence supporting it** The ministry's own tally and account support attributing the claim to Moscow. [Russian ministry statement as relayed by RT](https://rt-english.com/russia/650870-ukraine-violated-new-year-truce/)
+
+**Evidence against / missing** Ukraine alleged 3,940 violations by Russian forces. Neither tally provides a shared counting basis, and a US monitoring role does not validate either figure. [Reporting on both counts](https://www.aljazeera.com/news/2026/12/31/russia-ukraine-accuse-each-other-of-truce-breaches-swap-700-prisoners) · [Reported US monitoring role](https://www.pravda.com.ua/eng/news/2026/12/31/8070178/)
+
+**Assessment** Unclear. Low confidence on both counts and on any complete compliance claim.
+
+### Congo's humanitarian pause was scheduled for 22:00 GMT
+
+**Who is making it** A syndicated AP version labels the local time as GMT. [AP rendering](https://cmg-cmg-tv-10020-prod.web.arc-cdn.net/news/world/congo-rebel-groups/YDYRFA42JQ6IPOCDJI5MXXC2JE/)
+
+**Evidence supporting it** The agreement does give 22:00 as the start hour. [Joint text](https://www.state.gov/releases/office-of-the-spokesman/2026/12/joint-statement-by-the-representatives-of-the-government-of-the-democratic-republic-of-the-congo-and-of-the-front-for-the-refoundation-of-the-nation-on-a-humanitarian-pause/)
+
+**Evidence against / missing** It specifies eastern Congo time, UTC+2. Reuters gives the corresponding 20:00 GMT. [Joint text](https://www.state.gov/releases/office-of-the-spokesman/2026/12/joint-statement-by-the-representatives-of-the-government-of-the-democratic-republic-of-the-congo-and-of-the-front-for-the-refoundation-of-the-nation-on-a-humanitarian-pause/) · [Reuters time conversion](https://new.streetinsider.com/Reuters/Congo%2Band%2BRwanda-backed%2Brebels%2Bannounce%2Bone-month%2Bpause%2Bin%2Bfighting%2Bin%2Beast/27530746.html)
+
+**Assessment** False about the time zone. High confidence. The agreed start was 20:00 UTC.
 
 ## UPCOMING EVENTS
 
-December 31 through January 6. Times are Eastern unless stated. Entries reflect schedules, effective dates and requests available at cutoff.
+January 1–7, 2027. Times are Eastern unless indicated. Dates indicate schedules or requests available at cutoff.
 
-- **2026-12-31** Russia and Ukraine are expected to conduct the next handover of 350 prisoners per side. [Reported schedule](https://www.rferl.org/amp/russia-attacks-ukraine-ahead-of-ceasefire-and-pow-exchange/33930537.html)
-- **2026-12-31 to 2027-01-01** UNIFIL's final mandate extension ends December 31. The UN coordinator identifies January 1 as the start of withdrawal. [Mandate record](https://mandates.un.org/mandate/S/RES/2790%282025%29?budget_location=%5B%22entity%22%2C%22UNIFIL%22%5D) · [UN coordinator](https://lebanon.un.org/en/328198-end-year-message-oic-un-special-coordinator-lebanon-jean-arnault)
-- **2027-01-01** At 00:01 the US duty starts for covered refined copper. Rwanda and South Africa lose AGOA beneficiary status the same day. The enrolled connected-vehicle bill dates its principal vehicle restrictions to January 1. [Copper proclamation](https://www.whitehouse.gov/presidential-actions/2026/12/further-strengthening-actions-taken-to-adjust-imports-of-copper-into-the-united-states/) · [AGOA proclamation](https://www.whitehouse.gov/presidential-actions/2026/12/to-take-certain-actions-under-the-african-growth-and-opportunity-act-and-for-other-purposes/) · [Enrolled vehicle bill](https://www.govinfo.gov/content/pkg/BILLS-119hr8730enr/html/BILLS-119hr8730enr.htm) · [Reported signature](https://www.investing.com/news/stock-market-news/trump-signs-legislation-to-ban-chinese-cars-through-at-least-2042-5108445)
-- **2027-01-01** Catherine Pollard starts a two-month caretaker term at the UN. Lithuania starts its six-month presidency of the Council of the EU. [UN appointment](https://caribbean.un.org/en/328080-un-general-assembly-appoints-catherine-pollard-caretaker-secretary-general) · [Council presidency](https://lithuanian-presidency.consilium.europa.eu/en/about-this-site/)
-- **2027-01-01 at 16:01** Scheduled end of the 48-hour Russia–Ukraine pause. [Announced timetable](https://www.rferl.org/amp/russia-attacks-ukraine-ahead-of-ceasefire-and-pow-exchange/33930537.html)
-- **2027-01-02 to 2027-01-06, Haiti local dates** Hearings on initial candidacy challenges January 2–3, publication January 4 and national appeals hearings beginning January 5. [Reproduced electoral calendar](https://www.haitilibre.com/en/news-49021-haiti-flash-changes-to-certain-deadlines-in-the-electoral-calendar-official.html)
+- **2027-01-01 at 16:01** Scheduled end of the Russia–Ukraine New Year pause. Watch for an incident accounting from the monitoring channel. [Reported USEUCOM timetable](https://www.pravda.com.ua/eng/news/2026/12/31/8070178/)
+- **2027-01-02 to 2027-01-07, Haiti local dates** Initial election candidacy challenge hearings January 2–3, decisions scheduled January 4, and national appeal hearings January 5–7. [Published electoral timetable](https://www.haitilibre.com/en/news-49021-haiti-flash-changes-to-certain-deadlines-in-the-electoral-calendar-official.html)
 - **2027-01-03 at noon** The US Senate convenes for the 120th Congress. [Senate schedule](https://www.dailypress.senate.gov/?gsid=2c60e00c-4824-4279-a249-e3cf2179790d)
-- **2027-01-04** Senators' requested date for a written administration response on the Cuba strike. [Signed Senate letter](https://www.hickenlooper.senate.gov/wp-content/uploads/2026/12/Hickenlooper-Cuba-Military-Action-Letter.pdf)
-- **2027-01-05 at 16:01** Revised Ukrainian timetable for the Orthodox Christmas pause to start. Some accounts still give January 6–8, so watch for matching official start notices. [Revised Ukrainian timing](https://ukranews.com/en/amp/news/1195805-arakhamia-releases-revised-timeline-for-ceasefire-with-russia) · [January 6–8 account](https://www.axios.com/2026/12/30/trump-putin-prisoner-exchange-ceasefire)
+- **2027-01-03, Israel local date** The Cabinet is due to vote on a planning committee for the India–Middle East–Europe Economic Corridor. [Ministerial schedule via Reuters](https://uk.marketscreener.com/news/israel-aims-to-revive-india-middle-east-europe-economic-corridor-plan-ce7959d9da89f32d)
+- **2027-01-03, Tehran local date, provisional** Reported target for Iran's regional foreign ministers' meeting. Check attendance and whether participants agree on a proposal. [Spokesperson's announcement](https://www.iranintl.com/en/202612314329) · [Reported Sunday target](https://www.streetinsider.com/Reuters/Iran%2Bsays%2Bnew%2BUS%2Battack%2Bwould%2Bthreaten%2Bthe%2Bwhole%2Bregion/27528848.html)
+- **2027-01-04** Senators' requested date for a written administration response about the US strike on Cuba. [Signed letter](https://www.hickenlooper.senate.gov/wp-content/uploads/2026/12/Hickenlooper-Cuba-Military-Action-Letter.pdf)
+- **2027-01-05 at 16:01 to 2027-01-07 at 16:01, pending matching notices** The revised Ukrainian timetable sets a 48-hour Orthodox Christmas pause. Reuters also carried a January 6–8 rendering. [Revised Kyiv timetable](https://ukranews.com/en/amp/news/1195805-arakhamia-releases-revised-timeline-for-ceasefire-with-russia) · [Reuters account](https://uk.marketscreener.com/news/new-year-ceasefire-begins-as-russia-ukraine-swap-pows-ce7959d9da8ef327)
 
 ## SHOW FODDER
 
-### What should a president have to show after a preventive strike?
+### Who pays for a tariff on a cross-border supply chain?
 
-**Central question** What evidence of capability and imminence would justify action, and how much of it should Congress and the public see?  
-**Competing interpretations** The executive could have sources it cannot reveal publicly. Congress can still ask for the precise threat, who assessed it and what other steps were available.  
-**Key fact** The administration's fact sheet groups drones and missiles in its public account. Reuters describes a gap on the narrower missile development claim.  
-**Bad argument to avoid** Using geographic proximity as proof an identified weapon could reach its target. [White House fact sheet](https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-trump-takes-decisive-action-to-eliminate-cubas-drone-and-missile-threat-to-the-american-homeland/) · [Reuters](https://www.investing.com/news/world-news/us-intelligence-has-not-found-that-cuba-is-developing-missiles-cited-by-trump-sources-say-5108462) · [Senators' questions](https://www.hickenlooper.senate.gov/wp-content/uploads/2026/12/Hickenlooper-Cuba-Military-Action-Letter.pdf)
+**Central question** Does the 35% duty give Washington bargaining power, or does it mainly raise costs for companies that rely on Canadian production?
 
-### How much trust should a prisoner swap buy?
+**Competing interpretations** Firms may move sourcing to the US or press Ottawa to settle. They could also absorb or pass through the added cost before they can change suppliers.
 
-**Central question** How many verified releases or hours of observance would make you expect either side to honor a more consequential deal?  
-**Competing interpretations** A verified handover can build confidence in a negotiating channel. It can also deliver humanitarian relief while each side preserves its bargaining position on the war.  
-**Key fact** The December 30 handover has a mediator count. The separate pause needs its own compliance record.  
-**Bad argument to avoid** Using either side's scheduled prisoner total to declare the whole handover complete. [UAE count](https://www.mofa.gov.ae/en/MediaHub/News/2026/12/30/uae-Russia) · [Exchange and ceasefire timeline](https://www.rferl.org/amp/russia-attacks-ukraine-ahead-of-ceasefire-and-pow-exchange/33930537.html)
+**Key fact** For qualifying entries, the duty applies to documented non-US value, and the collection date depends on Commerce's notice. [Proclamation, clauses 2–4](https://www.whitehouse.gov/presidential-actions/2026/12/strengthening-actions-taken-to-adjust-imports-of-automobiles-and-their-parts-into-the-united-states/)
 
-### Who gives the orders after a militia joins the state?
+**Bad argument to avoid** A 35% customs rate means every covered vehicle's retail price rises by 35%.
 
-**Central question** What evidence would persuade you that Baghdad controls a formation's weapons and operations?  
-**Competing interpretations** Integration can bring state pay, oversight and appointments. It can also formalize an armed group's place in the bureaucracy while informal commanders keep effective control.  
-**Key fact** Baghdad described progress on integration. The militia's public statement reaffirmed an earlier commitment on arms regulation.  
-**Bad argument to avoid** Treating the name of a brigade's parent organization as evidence of who actually controls its weapons. [Reuters on both accounts](https://www.arabnews.com/middle-east/iraq-says-progress-made-at-prime-ministers-crisis-talks-with-iran-backed-militia-3018229) · [AP on PMF command and government aims](https://www.wral.com/news/ap/99940-iraqi-government-and-powerful-iran-backed-militia-ease-tensions-over-weapons-control/)
+### How much trust should a successful prisoner swap buy?
+
+**Central question** Can demonstrated cooperation over prisoners build enough trust to help a ceasefire, or can the two successes and failures remain compartmentalized?
+
+**Competing interpretations** Repeated delivery gives mediators credibility and a channel to widen talks. A handover has an observable count, while ceasefire violations need a common method that the public record lacks.
+
+**Key fact** Mediators confirmed 1,400 total releases across two days. The combatants provide competing breach counts without a common counting basis. [UAE verification](https://www.mofa.gov.ae/en/MediaHub/News/2026/12/31/UAE-Russia-Ukraine) · [Party claims](https://www.aljazeera.com/news/2026/12/31/russia-ukraine-accuse-each-other-of-truce-breaches-swap-700-prisoners)
+
+**Bad argument to avoid** An exchange proves a broader peace deal is close.
+
+### What evidence should count for a mine claim?
+
+**Central question** When should governments treat an alleged series of mine hits as established, and when should ship operators take precautions despite incomplete evidence?
+
+**Competing interpretations** The cost of missing a mine hazard justifies early caution. Public attribution and a cumulative mine count require vessel-level evidence.
+
+**Key fact** Iran's nine and the monitor's December total of 22 come from different records and answer different questions. [Iranian navy account](https://aa.com.tr/en/middle-east/iranian-navy-says-2-more-tankers-hit-sea-mines-in-eastern-strait-of-hormuz/4177156) · [JMIC advisory](https://www.ukmto.org/-/media/ukmto/products/update-127-jmic-advisory-31-dec.pdf?rev=b0f6f546dbb547918393696e5a1ca8dc)
+
+**Bad argument to avoid** A vessel fire by itself identifies the weapon.
